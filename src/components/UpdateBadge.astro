@@ -1,0 +1,17 @@
+---
+// バッジ表示の小さな部品（試作 2026-11-28）。条件分岐をページ側に散らさないための置き場。
+// - kind="freshness": サービスの updated から NEW／更新を判定する。updated が無い現状では何も描画しない（データ前提不足のため。これが正しい状態）。
+// - kind="label": レール等で文面が決まっているバッジ（確認済み／あとN日）をそのまま出す。
+import { freshnessBadge } from '../lib/freshness';
+import type { HubService } from '../data/services';
+
+interface Props {
+  service?: HubService;
+  label?: string;
+  badgeClass?: string;
+}
+const { service, label, badgeClass } = Astro.props;
+const fresh = service ? freshnessBadge(service) : null;
+const shown = fresh ?? (label ? { label, cls: badgeClass ?? 'b-check' } : null);
+---
+{shown && <span class={`badge ${shown.cls}`}>{shown.label}</span>}
