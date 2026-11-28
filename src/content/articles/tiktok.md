@@ -8,7 +8,7 @@ code: "284097117"
 url: "https://www.tiktok.com/d/2/ZS9f73DUaTHEE-3fczb/"
 dateModified: "2026-11-20"
 conditions: "招待経由で新規登録し、イベントに参加"
-image: "https://mea-poikatsu.github.io/mea-poikatsu-blog/images/banner-tiktok.jpg"
+image: "https://mea-poikatsu.github.io/poishirabe/images/banner-tiktok.jpg"
 ---
 
 ## TikTokとは

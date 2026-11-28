@@ -10,7 +10,7 @@ dateModified: "2026-11-23"
 conditions: "招待コードを入力して初回DL"
 verified: "2026-11-21"
 featured: true
-image: "https://mea-poikatsu.github.io/mea-poikatsu-blog/images/banner-freecash.jpg"
+image: "https://mea-poikatsu.github.io/poishirabe/images/banner-freecash-1200.webp"
 ---
 
 ## Freecashとは

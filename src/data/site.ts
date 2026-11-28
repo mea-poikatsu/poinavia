@@ -1,17 +1,17 @@
 // サイト共通の設定。GA4測定IDはユーザーから提供され次第ここに入れる。
 // 空のままならGA4スクリプトは出力されない。
 export const SITE = {
-  name: 'ポイ活ポータル',
+  name: 'POINAVIA（ポイナビア）',
   operator: 'メア',
-  siteUrl: 'https://mea-poikatsu.github.io/mea-poikatsu-media',
+  siteUrl: 'https://mea-poikatsu.github.io/poinavia',
   description:
-    'メアが集めた紹介コード・招待コードとポイ活情報をぎゅっとまとめた総合案内。Freecash・ワラウ・TikTok・TikTok Lite・モッピー・ハピタス・Muse・サンポ・ぶたまる・ミラポイ・トクエル・dipsファームの12サービス。ブログ・掲示板・note・Xへの入口はこちら。',
+    'メアが集めた紹介コード・招待コードとポイ活情報をぎゅっとまとめた総合案内。Freecash・ワラウ・ハピタス・モッピー・TikTok・TikTok Lite・楽天モバイル・PayPay・SMBC Olive・エアウォレット・メルカリ・オリくじ・ポケカツ・Muse・サンポ・ぶたまる・ミラポイ・トクエル・dipsファームの全19サービス。ブログ・掲示板・note・Xへの入口はこちら。',
   dateModified: '2026-11-26',
   gaMeasurementId: 'G-8BB8V3DRW8',
   xAccount: 'https://x.com/pppppuririn',
   noteUrl: 'https://note.com/k_n702',
-  boardUrl: 'https://mea-poikatsu.github.io/mea-keijiban/',
-  blogUrl: 'https://mea-poikatsu.github.io/mea-poikatsu-blog/',
+  boardUrl: 'https://mea-poikatsu.github.io/poilinka/',
+  blogUrl: 'https://mea-poikatsu.github.io/poishirabe/',
 } as const;
 
 // Astro 5ではcontent collectionのentry.idに拡張子（.md）が付くため、URL用スラッグに変換する
@@ -51,42 +51,42 @@ export const CATEGORY_NAMES: Record<string, string> = Object.fromEntries(
 // 姉妹ブログ（旧muse.ai URL。2026-11-21にGitHub Pagesの新URLへ更新済み）
 export const MEDIA_HOME = [
   {
-    name: 'ポイ活レビュー帖（メイン）',
+    name: 'POISHIRABE（ポイシラベ）',
     note: '気になるサービスを探して比べてみてね♪',
-    url: 'https://mea-poikatsu.github.io/mea-poikatsu-blog/',
+    url: 'https://mea-poikatsu.github.io/poishirabe/',
   },
   {
-    name: 'ポイランク',
+    name: 'POIKURABE（ポイクラベ）',
     note: 'おすすめ順に並べた紹介コード案内。',
-    url: 'https://mea-poikatsu.github.io/mea-ranking/',
+    url: 'https://mea-poikatsu.github.io/poikurabe/',
   },
   {
-    name: 'コードサーチ',
+    name: 'CODEMIKKE（コードミッケ）',
     note: '検索と絞り込みに特化。サービス名やカテゴリから紹介コードを素早く探せます。',
-    url: 'https://mea-poikatsu.github.io/mea-code-search/',
+    url: 'https://mea-poikatsu.github.io/codemikke/',
   },
 ] as const;
 
 export const MEDIA_BLOGS = [
   {
-    name: 'ポイレーダー',
+    name: 'POISIGNAL（ポイシグナル）',
     note: '読み物スタイルでじっくり紹介。特集記事のように読んでから登録したい方に。',
-    url: 'https://mea-poikatsu.github.io/mea-poikatsu-magazine/',
+    url: 'https://mea-poikatsu.github.io/poisignal/',
   },
   {
-    name: 'ポイ活のトリセツ',
+    name: 'POILEARNIA（ポイラニア）',
     note: 'ポイ活が初めての方にも分かりやすく、やさしく案内する初心者向けブログです。',
-    url: 'https://mea-poikatsu.github.io/mea-kantan-guide/',
+    url: 'https://mea-poikatsu.github.io/poilearnia/',
   },
   {
-    name: 'ポイゲークエスト',
+    name: 'POIGAMEQUEST（ポイゲームクエスト）',
     note: 'ゲームを遊んで稼ぐ案件が中心。Freecashなどゲーム系ポイ活を深掘りしています。',
-    url: 'https://mea-poikatsu.github.io/mea-game-poikatsu/',
+    url: 'https://mea-poikatsu.github.io/poigamequest/',
   },
   {
-    name: '招待コード図鑑',
+    name: 'POIRECORD（ポイレコード）',
     note: '全サービスの紹介コードを一覧でまとめたブログ。まとめて確認したい方に。',
-    url: 'https://mea-poikatsu.github.io/mea-code-matome/',
+    url: 'https://mea-poikatsu.github.io/poirecord/',
   },
 ] as const;
 
@@ -131,9 +131,6 @@ export const EXTERNAL_BLOGS = [
     note: 'お得情報への入口ブログ。',
     url: 'https://mea-poikatsu.blogspot.com',
   },
-  {
-    name: 'FC2ブログ',
-    note: '紹介コード表のサテライトブログ。',
-    url: 'https://meapoikatsu.blog.fc2.com/',
-  },
+  // FC2ブログ（meapoikatsu.blog.fc2.com）は2026-11-28の見直しで404（リンク切れ）を確認したため、
+  // 代替の正本がないのでリンクを除去した（hub-review-2026-11-28 CHECK-LINKS 参照）。
 ] as const;

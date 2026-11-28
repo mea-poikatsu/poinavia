@@ -1,28 +1,41 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
+import { SERVICES } from '../data/services';
+import { siteLastModified, fullJp } from '../lib/freshness';
+const lastModifiedLabel = fullJp(siteLastModified(SERVICES));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: `${SITE.name} トップ`, item: SITE.siteUrl + '/' },
+    { '@type': 'ListItem', position: 2, name: 'このメディアについて', item: `${SITE.siteUrl}/about/` },
+  ],
+};
 ---
 
 <BaseLayout
   title={`このメディアについて（運営者情報）｜${SITE.name}`}
-  description="ポイ活ポータルについて。運営者：メア。ブログ・掲示板・note・Xへの入口となる総合案内です。"
+  description="POINAVIA（ポイナビア）について。運営者：メア。ブログ・掲示板・note・Xへの入口となる総合案内です。"
   canonicalPath="/about/"
+  jsonLd={jsonLd}
 >
   <div class="wrap">
-    <p class="breadcrumb"><a href="/mea-poikatsu-media/">トップ</a> › このメディアについて</p>
+    <p class="breadcrumb"><a href="/poinavia/">トップ</a> › このメディアについて</p>
     <h1>🎀 このメディアについて</h1>
     <p>ポイ活が大好きなメアが、メアの媒体をまとめた総合案内だよ💖 ブログ・掲示板・note・Xはここからたどれるよ♪</p>
     <h2>運営者</h2>
     <p>メア（ポイ活メディア運営者）</p>
     <h2>このメディアの紹介コードについて</h2>
-    <p>掲載している紹介コード・紹介リンクは、メアが実際に使っているものだけです。特典額・条件は各サービスの公式キャンペーンに基づき、最終更新日（2026年11月20日）時点の内容を掲載しています。キャンペーンは予告なく変更・終了する場合があります。最新の条件は各公式ページでご確認ください。</p>
+    <p>掲載している紹介コード・紹介リンクは、メアが実際に使っているものだけです。特典額・条件は各サービスの公式キャンペーンに基づき、最終更新日（{lastModifiedLabel}）時点の内容を掲載しています。キャンペーンは予告なく変更・終了する場合があります。最新の条件は各公式ページでご確認ください。</p>
     <h2>ほかの媒体</h2>
     <ul>
-      <li><a href="https://mea-poikatsu.github.io/mea-poikatsu-blog/" target="_blank" rel="noopener">ポイ活レビュー帖（メイン）</a></li>
-      <li><a href={SITE.boardUrl} target="_blank" rel="noopener">ポイ活ひろば</a></li>
+      <li><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">POISHIRABE（ポイシラベ）</a></li>
+      <li><a href={SITE.boardUrl} target="_blank" rel="noopener">POILINKA（ポイリンカ）</a></li>
       <li><a href={SITE.noteUrl} target="_blank" rel="noopener">note（メア｜ポイ活・紹介コード）</a></li>
       <li><a href={SITE.xAccount} target="_blank" rel="noopener">X（@pppppuririn）</a></li>
     </ul>
-    <p><a href="/mea-poikatsu-media/">トップへ戻る →</a></p>
+    <p><a href="/poinavia/">トップへ戻る →</a></p>
   </div>
 </BaseLayout>

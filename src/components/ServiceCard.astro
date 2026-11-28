@@ -16,8 +16,8 @@ const HeadingTag = headingLevel === 2 ? 'h2' : 'h3';
 const { data } = article;
 const { Content } = await render(article);
 const slug = slugOf(article.id);
-const articleUrl = `/mea-poikatsu-media/articles/${slug}/`;
-const IMG_DIMS: Record<string, [number, number]> = {"/images/banner-muse.jpg": [2400, 800], "/images/banner-hapitas.jpg": [561, 129], "/images/banner-moppy.jpg": [234, 60], "/images/banner-warau.jpg": [234, 60], "/images/hero.jpg": [1179, 393], "https://mea-poikatsu.github.io/mea-poikatsu-blog/images/banner-rakuten.jpg": [2400, 800], "https://mea-poikatsu.github.io/mea-poikatsu-blog/images/banner-tiktok.jpg": [2400, 800], "https://mea-poikatsu.github.io/mea-poikatsu-blog/images/banner-freecash.jpg": [2400, 800], "/images/banner-tiktok-lite.jpg": [2400, 800], "/images/banner-sampo.jpg": [2400, 800], "/images/banner-butamaru.jpg": [2400, 800], "/images/banner-mirapoi.jpg": [2400, 800], "/images/banner-tokueru.jpg": [2400, 800], "/images/banner-dips.jpg": [2400, 800]};
+const articleUrl = `/poinavia/articles/${slug}/`;
+const IMG_DIMS: Record<string, [number, number]> = {"/images/banner-muse-1200.webp": [1200, 400], "/images/banner-hapitas-1200.webp": [1200, 276], "/images/banner-moppy-1200.webp": [1200, 308], "/images/banner-warau-1200.webp": [1200, 308], "/images/hero.jpg": [1179, 393], "https://mea-poikatsu.github.io/poishirabe/images/banner-rakuten.jpg": [2400, 800], "https://mea-poikatsu.github.io/poishirabe/images/banner-tiktok.jpg": [2400, 800], "https://mea-poikatsu.github.io/poishirabe/images/banner-freecash-1200.webp": [1200, 400], "/images/banner-tiktok-lite-1200.webp": [1200, 400], "/images/banner-sampo-1200.webp": [1200, 400], "/images/banner-butamaru-1200.webp": [1200, 400], "/images/banner-mirapoi-1200.webp": [1200, 400], "/images/banner-tokueru-1200.webp": [1200, 400], "/images/banner-dips-1200.webp": [1200, 400]};
 const imgSize = data.image ? IMG_DIMS[data.image] : undefined;
 ---
 
@@ -29,7 +29,7 @@ const imgSize = data.image ? IMG_DIMS[data.image] : undefined;
     <a href={`#${slug}`}>{data.service}</a>
   </HeadingTag>
   {data.image && (
-    <img class="banner" src={data.image.startsWith('http') ? data.image : '/mea-poikatsu-media' + data.image} alt={data.imageAlt ?? `${data.service}の紹介バナー`} loading="lazy" decoding="async" width={imgSize?.[0]} height={imgSize?.[1]} />
+    <img class="banner" src={data.image.startsWith('http') ? data.image : '/poinavia' + data.image} alt={data.imageAlt ?? `${data.service}の紹介バナー`} loading="lazy" decoding="async" width={imgSize?.[0]} height={imgSize?.[1]} />
   )}
   <p class="desc">{data.description}</p>
   <div class="benefit-badge">
@@ -64,7 +64,7 @@ const imgSize = data.image ? IMG_DIMS[data.image] : undefined;
       無料で登録する
     </a>
   ) : data.officialSite ? (
-    <a class="register-btn" href={data.officialSite} target="_blank" rel="noopener" data-service={slug} data-position={ctaPosition}>
+    <a class="register-btn" href={data.officialSite} target="_blank" rel="sponsored noopener" data-service={slug} data-position={ctaPosition}>
       公式サイトを見る
     </a>
   ) : (

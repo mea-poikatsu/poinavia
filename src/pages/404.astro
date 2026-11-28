@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title={`ページが見つかりません｜${SITE.name}`}
+  description="お探しのページは見つかりませんでした。POINAVIA（ポイナビア）のトップページから、紹介コード・ポイ活情報をお探しください。"
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <div class="wrap">
+    <section class="not-found">
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1>ページが見つかりませんでした</h1>
+      <p>
+        お探しのページは、移動したか、削除された可能性があります。<br />
+        URLをご確認のうえ、トップページからお探しください。
+      </p>
+      <p class="not-found-actions">
+        <a class="btn-primary" href="/poinavia/">トップページへ戻る</a>
+        <a class="btn-sub" href="/poinavia/search/">検索で探す</a>
+      </p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .not-found {
+    text-align: center;
+    padding: var(--space-7) var(--space-4);
+  }
+  .not-found-code {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--color-primary);
+    margin: 0 0 var(--space-3);
+  }
+  .not-found h1 {
+    color: var(--color-text);
+    margin: 0 0 var(--space-4);
+  }
+  .not-found p {
+    color: var(--color-text-muted);
+  }
+  .not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    justify-content: center;
+    margin-top: var(--space-5);
+  }
+  .not-found-actions .btn-primary {
+    display: inline-block;
+    background: var(--gradient-primary);
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-pill);
+  }
+  .not-found-actions .btn-sub {
+    display: inline-block;
+    background: var(--color-surface);
+    color: var(--color-primary-strong);
+    border: 1px solid var(--color-primary-line);
+    font-weight: 700;
+    text-decoration: none;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-pill);
+  }
+</style>

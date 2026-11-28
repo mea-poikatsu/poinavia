@@ -2,15 +2,25 @@
 import BaseLayout from './BaseLayout.astro';
 import { SITE } from '../data/site';
 const { frontmatter } = Astro.props;
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: `${SITE.name} トップ`, item: SITE.siteUrl + '/' },
+    { '@type': 'ListItem', position: 2, name: frontmatter.title, item: SITE.siteUrl + frontmatter.canonicalPath },
+  ],
+};
+const jsonLd = frontmatter.jsonLd ?? breadcrumbLd;
 ---
 
 <BaseLayout
   title={`${frontmatter.title}｜${SITE.name}`}
   description={frontmatter.description}
   canonicalPath={frontmatter.canonicalPath}
+  jsonLd={jsonLd}
 >
   <div class="wrap legal">
-    <p class="breadcrumb"><a href="/mea-poikatsu-media/">トップ</a> › {frontmatter.title}</p>
+    <p class="breadcrumb"><a href="/poinavia/">トップ</a> › {frontmatter.title}</p>
     <h1>{frontmatter.title}</h1>
     <slot />
   </div>
