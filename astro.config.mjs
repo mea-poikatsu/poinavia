@@ -33,3 +33,5 @@ export default defineConfig({
     }),
   ],
 });
+
+// deploy re-trigger 2026-11-29 (CI build failure investigation)
