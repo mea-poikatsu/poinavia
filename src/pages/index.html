@@ -360,6 +360,20 @@
   /* 締切詳細パネルの末尾に置く、コードの置き場所の案内 */
   .camp-code-note{margin:8px 0 0 !important;font-size:11.5px !important;color:var(--ink-faint) !important;line-height:1.6}
 
+  /* ===== 最近の更新レール（自動生成部品・freshness） ===== */
+  .rail-list{list-style:none;margin:0 0 14px;padding:0;border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+  .rail-list li{display:flex;gap:8px;align-items:center;padding:8px 11px;border-bottom:1px solid var(--line-soft);font-size:12.5px}
+  .rail-list li:last-child{border-bottom:0}
+  .rail-list .dt{font-family:var(--mono);font-weight:800;font-size:12px;color:var(--teal);flex:none}
+  :root[data-theme="dark"] .rail-list .dt{color:var(--cyan)}
+  .rail-list a{color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5;min-width:0}
+  .rail-list a:hover{text-decoration:underline}
+  .rail-badge{flex:none;margin-left:auto;font-size:10px;font-weight:900;line-height:1;padding:4px 7px;border-radius:6px;white-space:nowrap}
+  .rail-badge.check{background:var(--pale-navy);color:var(--ink);border:1px solid var(--line)}
+  .rail-badge.new{background:var(--gold-light);color:#0B2346}
+  .rail-badge.upd{background:var(--teal);color:#fff}
+  .rail-badge.limit{background:#C92418;color:#fff}
+
   /* ===== 更新 ===== */
   .upd-list{list-style:none;margin:0;padding:0;border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
   .upd-list li{display:flex;gap:10px;padding:8px 11px;border-bottom:1px solid var(--line-soft);align-items:flex-start}
@@ -654,6 +668,13 @@
     .search-tabs button,.search-tabs .tab-link{flex:1 1 0}
   }
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8BB8V3DRW8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8BB8V3DRW8');
+</script>
 </head>
 <body id="top">
 
@@ -1203,6 +1224,19 @@
       <img loading="lazy" src="assets/icon.webp" alt="" width="640" height="640" />
       <p>見つかりませんでした。サービス名か紹介コードで探してみてください。</p>
     </div>
+
+    <!-- freshness-rail:start（自動生成: tools/generate_freshness.py / 正本 services-data.json。手で編集しない） -->
+    <h2 class="band" id="recent-updates">最近の更新<span class="sub">掲載内容を確認・更新した記録です（自動生成）</span></h2>
+    <ul class="rail-list">
+      <li><span class="dt">11/23</span><a href="#svc-hapitas">ハピタスのキャンペーンは11月30日（月）まで</a><span class="rail-badge limit">あと1日</span></li>
+      <li><span class="dt">11/24</span><a href="#svc-airwallet">エアウォレットのキャンペーンは12月21日（月）まで</a><span class="rail-badge limit">あと22日</span></li>
+      <li><span class="dt">11/25</span><a href="#svc-warau">ワラウの特典・条件を確認しました</a><span class="rail-badge check">確認済み</span></li>
+      <li><span class="dt">11/25</span><a href="#svc-mirapoi">ミラポイの特典・条件を確認しました</a><span class="rail-badge check">確認済み</span></li>
+      <li><span class="dt">11/24</span><a href="#services">全14サービスの紹介コード・特典を確認しました</a><span class="rail-badge check">確認済み</span></li>
+      <li><span class="dt">11/23</span><a href="#svc-hapitas">ハピタスの特典・条件を確認しました</a><span class="rail-badge check">確認済み</span></li>
+      <li><span class="dt">11/23</span><a href="#svc-moppy">モッピーの特典・条件を確認しました</a><span class="rail-badge check">確認済み</span></li>
+    </ul>
+    <!-- freshness-rail:end -->
 
     <!-- 公式からの更新 -->
     <h2 class="band" id="updates">公式からの更新<span class="sub">出典と確認日は各項目の同じ位置に表示しています</span></h2>
