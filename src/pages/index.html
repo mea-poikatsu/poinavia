@@ -1,0 +1,1795 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="POINAVIA（ポイナビア）はポイ活の総合ポータル。登録済み19サービスの紹介コード・特典・締切を、公式確認情報とあわせて1ページに集約。2026年11月28日確認。" />
+<meta property="og:title" content="POINAVIA（ポイナビア）｜ポイ活ポータル" />
+<meta property="og:description" content="19サービスのコードと特典、締切が近い順のキャンペーン、公式からの更新をまとめたポイ活の玄関。" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://mea-poikatsu.github.io/poinavia/" />
+<meta property="og:image" content="https://mea-poikatsu.github.io/poinavia/images/ogp.jpg" />
+<meta property="og:image:width" content="2048" />
+<meta property="og:image:height" content="1152" />
+<meta property="og:image:alt" content="青いガラスの宝物と金の星コインが浮かぶポイナビアの世界観イラスト" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="POINAVIA（ポイナビア）｜ポイ活ポータル" />
+<meta name="twitter:description" content="POINAVIA（ポイナビア）はポイ活の総合ポータル。登録済み19サービスの紹介コード・特典・締切を、公式確認情報とあわせて1ページに集約。2026年11月28日確認。" />
+<meta name="twitter:image" content="https://mea-poikatsu.github.io/poinavia/images/ogp.jpg" />
+<link rel="canonical" href="https://mea-poikatsu.github.io/poinavia/" />
+<link rel="icon" type="image/webp" href="assets/icon.webp" />
+<title>POINAVIA（ポイナビア）｜ポイ活ポータル</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mea-poikatsu.github.io/poinavia/#organization",
+      "name": "MEAグループ",
+      "url": "https://mea-poikatsu.github.io/poinavia/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mea-poikatsu.github.io/poinavia/#website",
+      "name": "POINAVIA（ポイナビア）",
+      "alternateName": "POINAVIA",
+      "url": "https://mea-poikatsu.github.io/poinavia/",
+      "inLanguage": "ja",
+      "publisher": { "@id": "https://mea-poikatsu.github.io/poinavia/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mea-poikatsu.github.io/poinavia/#webpage",
+      "name": "POINAVIA（ポイナビア）｜ポイ活ポータル",
+      "description": "POINAVIA（ポイナビア）はポイ活の総合ポータル。登録済み19サービスの紹介コード・特典・締切を、公式確認情報とあわせて1ページに集約。2026年11月28日確認。",
+      "url": "https://mea-poikatsu.github.io/poinavia/",
+      "inLanguage": "ja",
+      "isPartOf": { "@id": "https://mea-poikatsu.github.io/poinavia/#website" },
+      "publisher": { "@id": "https://mea-poikatsu.github.io/poinavia/#organization" }
+    }
+  ]
+}
+</script>
+<script>
+  (function(){
+    // テーマの初回既定：保存値（localStorage 'poigame-theme'）がある場合だけ保存値を優先し、
+    // 保存値がない初回は端末の色設定（prefers-color-scheme）に追従する。
+    var saved = null;
+    try { saved = localStorage.getItem("poigame-theme"); } catch (e) {}
+    var t;
+    if (saved === "light" || saved === "dark") {
+      t = saved;
+    } else {
+      t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+    }
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<style>
+  *{box-sizing:border-box}
+  :root{
+    color-scheme:light;
+    --white:#FFFFFF; --navy:#0B2346; --deep:#0D3B76; --royal:#1D468C;
+    --brand:#1790A5; --teal:#0D8485; --cyan:#32B4B6; --hi:#71CCCB;
+    --gold:#DAA847; --gold-light:#F2CD72; --gold-deep:#BD8934;
+    --bg:#FFFFFF; --panel:#FFFFFF; --pale:#E7F3F6; --pale2:#D0E8ED; --pale-teal:#E6F2F2; --pale-navy:#E6E9EC; --gold-pale:#FBF6EC;
+    --ink:#0B2346; --ink-sub:#3D5878; --ink-faint:#5D728F;
+    --line:#C4DCE2; --line-soft:#E1EDF1;
+    --grad:linear-gradient(45deg,#0D3B76 0%,#1790A5 55%,#32B4B6 100%);
+    --shadow:0 1px 2px rgba(11,35,70,.06),0 10px 24px -16px rgba(11,35,70,.28);
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  :root[data-theme="dark"]{
+    color-scheme:dark;
+    --bg:#060E22; --panel:#0B2740; --pale:#0E3049; --pale2:#123C58; --pale-teal:#0E3049; --pale-navy:#0E2A44; --gold-pale:#2A2410;
+    --ink:#FFFFFF; --ink-sub:#C7DCE8; --ink-faint:#9DB8C9;
+    --line:#1E4A5F; --line-soft:#17394E;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 24px -16px rgba(0,0,0,.7);
+  }
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  /* overflow-x は hidden でなく clip にする：hidden はスクロールコンテナを生み、
+     iOS Safari でヘッダーの position:sticky（トップ追従）が効かなくなるため。
+     clip はスクロールコンテナを作らないので sticky が生きる。非対応環境向けに hidden を先に置く */
+  html,body{overflow-x:hidden;overflow-x:clip}
+  body{margin:0;color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:15px;line-height:1.65;background:var(--bg)}
+  :root[data-theme="dark"] body{background:linear-gradient(160deg,#060E22 0%,#003145 130%)}
+  a{color:var(--navy)}
+  :root[data-theme="dark"] a{color:var(--cyan)}
+  img{max-width:100%;height:auto;display:block}
+  :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  h1,h2,h3{text-wrap:balance;line-break:strict}
+  p,li{line-break:strict}
+  .hide{display:none !important}
+
+  /* ===== ヘッダー ===== */
+  .site-head{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid var(--line-soft);box-shadow:0 4px 12px -10px rgba(11,35,70,.35)}
+  :root[data-theme="dark"] .site-head{background:#060E22;border-bottom-color:var(--line)}
+  .site-head .in{max-width:1200px;margin:0 auto;padding:5px 12px;display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+  .head-nav{max-width:1200px;margin:0 auto;display:flex;background:var(--deep)}
+  .head-nav a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;color:#fff;font-size:12px;font-weight:700;text-decoration:none;padding:5px 2px;line-height:1.2;white-space:nowrap}
+  .head-nav a:hover{background:rgba(255,255,255,.14);text-decoration:underline}
+  /* 追従ヘッダーの開閉（スマホ幅のみ）。型は S07 部品の実証済み形に寄せる：
+     PARTS_SPEC §14 sticky-menu／§15 .topbar と同じく「transform:translateY でずらす＋transition .25s級 ease」
+     で開閉し、レイアウトの高さ（height／margin／padding）は一切変えない。
+     そのため開閉しても document の全高とスクロール位置は変わらず、判定への跳ね返り（振動）が起きない。
+     ロゴ行の高さは JS が実測して --logo-row-h に入れる（固定値の決め打ちにしない）。 */
+  @media (max-width:1023px){
+    .site-head{transition:transform .18s ease}
+    .site-head.is-compact{transform:translateY(calc(-1 * var(--logo-row-h,44px)))}
+    .site-head .in{visibility:visible;transition:visibility 0s linear 0s}
+    .site-head.is-compact .in{visibility:hidden;transition:visibility 0s linear .18s}
+  }
+  @media (max-width:1023px) and (prefers-reduced-motion:reduce){
+    .site-head{transition:none}
+    .site-head.is-compact .in{transition:none}
+  }
+  h2[id],h3[id],section[id]{scroll-margin-top:96px}
+  .site-logo{margin:0;padding:0;flex:none;display:flex;align-items:center;font-size:inherit;font-weight:inherit;line-height:1}
+  .logo-light{line-height:0;flex:none}
+  .logo-light img{height:34px;width:auto}
+  .logo-dark{display:none;align-items:center;gap:10px;text-decoration:none;flex:none}
+  .logo-dark img{width:34px;height:34px;border-radius:9px}
+  .logo-dark .lt{color:#fff;font-weight:900;line-height:1.2}
+  .logo-dark .lt .ja{display:block;font-size:16px;letter-spacing:.04em}
+  .logo-dark .lt .en{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--cyan)}
+  :root[data-theme="dark"] .logo-light{display:none}
+  :root[data-theme="dark"] .logo-dark{display:flex}
+  .head-links{display:flex;gap:4px 14px;flex-wrap:wrap;margin-left:8px}
+  .head-links a{font-size:12.5px;font-weight:700;text-decoration:none;color:var(--ink-sub)}
+  .head-links a:hover{color:var(--teal);text-decoration:underline}
+  /* テーマ切替：月／太陽アイコン＋「テーマ」文字の単体ボタン（現在のテーマと逆側のアイコンを見せ、タップで即切替） */
+  .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;margin-left:auto;height:48px;min-height:48px;padding:0 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;background:var(--panel);color:var(--ink-sub);font:inherit;font-size:12px;font-weight:800;letter-spacing:.02em;line-height:1;white-space:nowrap;box-shadow:none;transition:background .15s ease,color .15s ease,border-color .15s ease}
+  .theme-toggle:hover{background:var(--pale);border-color:var(--brand)}
+  .theme-toggle:active{background:var(--pale2)}
+  .theme-toggle svg{width:17px;height:17px;flex:none}
+  .theme-toggle .tt-icon-sun{display:none;color:var(--gold-deep)}
+  .theme-toggle .tt-icon-moon{display:block;color:var(--ink-sub)}
+  :root[data-theme="dark"] .theme-toggle .tt-icon-sun{display:block;color:var(--gold-light)}
+  :root[data-theme="dark"] .theme-toggle .tt-icon-moon{display:none}
+  .theme-toggle .tt-label{font-size:12px;font-weight:800;line-height:1}
+  @media (prefers-reduced-motion:reduce){
+    .theme-toggle{transition:none}
+  }
+  @media (max-width:420px){
+    .theme-toggle{padding:0 10px;gap:5px}
+    .theme-toggle svg{width:16px;height:16px}
+  }
+
+  /* ===== 検索ブロック ===== */
+  .search-zone{max-width:1200px;margin:0 auto;padding:8px 12px 2px}
+  .search-tabs{display:flex;gap:5px;flex-wrap:nowrap;overflow-x:auto;margin:0 0 6px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .search-tabs::-webkit-scrollbar{display:none}
+  .search-tabs button{flex:none;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:12px;font-weight:800;border-radius:999px;padding:0 11px;cursor:pointer;height:48px;min-height:48px;line-height:1;white-space:nowrap}
+  .search-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .search-row{display:flex;gap:8px;align-items:stretch}
+  .search-row input{flex:1;min-width:0;height:48px;font-size:16px;padding:0 12px;border:2px solid var(--brand);border-radius:12px;background:var(--panel);color:var(--ink);font-family:inherit}
+  .search-row input:focus{outline:none;box-shadow:0 0 0 3px rgba(50,180,182,.35)}
+  .search-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;border:0;border-radius:12px;font:inherit;font-size:14px;font-weight:900;padding:0 18px;cursor:pointer;height:48px;min-height:48px;line-height:1}
+  .search-scope{margin:4px 0 0;font-size:11.5px;color:var(--ink-faint)}
+  .search-count{margin:2px 0 0;font-size:12.5px;font-weight:800;color:var(--teal)}
+  .trend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0 0}
+  .trend .t-lab{font-size:11.5px;font-weight:900;color:var(--gold-deep);letter-spacing:.05em;flex:none}
+  :root[data-theme="dark"] .trend .t-lab{color:var(--gold-light)}
+  .chip{display:inline-flex;align-items:center;gap:5px;background:var(--gold-pale);border:1.5px solid var(--gold);color:var(--ink);font-size:12px;font-weight:800;border-radius:999px;padding:0 11px;text-decoration:none;height:44px;min-height:44px;line-height:1;white-space:nowrap}
+  .chip:hover{background:var(--gold-light)}
+  .chip .d{font-family:var(--mono);font-size:11px;color:#8A5A00}
+  :root[data-theme="dark"] .chip .d{color:#7A5200}
+
+  /* ===== キャンペーン1行バナー ===== */
+  .camp-banner{display:flex;align-items:center;min-height:44px;margin:6px 0 0;padding:6px 10px;background:var(--gold-pale);border:1px solid var(--gold);border-radius:10px;font-size:11.5px;font-weight:800;line-height:1.4;letter-spacing:0;white-space:nowrap;overflow:hidden;color:var(--ink);text-decoration:none}
+  .camp-banner:hover{text-decoration:underline}
+
+  /* 検索タブ列のリンク型タブ（お得・締切） */
+  .search-tabs .tab-link{flex:none;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #C92418;background:var(--panel);color:#C92418;font-size:12px;font-weight:900;border-radius:999px;padding:0 11px;height:48px;min-height:48px;line-height:1;white-space:nowrap;text-decoration:none}
+  :root[data-theme="dark"] .search-tabs .tab-link{color:#FF9A8D;border-color:#FF9A8D}
+  .search-tabs .tab-link:hover{text-decoration:underline}
+
+  /* ===== 姉妹・ジャンル案内の上部アイコン行 ===== */
+  .top-entry{max-width:1200px;margin:0 auto;padding:6px 12px 0}
+  .icon-row{display:flex;gap:4px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .icon-row::-webkit-scrollbar{display:none}
+  .icon-tile{flex:0 0 64px;width:64px;text-decoration:none;color:var(--ink);text-align:center}
+  .icon-tile .icon-box{display:grid;place-items:center;width:46px;height:46px;margin:0 auto;border-radius:14px;background:var(--grad);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+  .icon-tile .icon-box svg{width:23px;height:23px}
+  .icon-tile .icon-box.g-point{background:#0D8485}
+  .icon-tile .icon-box.g-sns{background:#C2432B}
+  .icon-tile .icon-box.g-pay{background:#A87B24}
+  .icon-tile .icon-box.g-app{background:#1D468C}
+  .icon-tile .icon-box.g-deadline{background:#C92418}
+  .icon-tile .icon-box.g-all{background:#0B2346}
+  .icon-tile .icon-label{display:block;margin-top:3px;font-size:10.5px;font-weight:800;line-height:1.25;min-height:2.5em}
+  .daily-strip{margin:2px 0 0;padding:5px 9px;background:var(--pale);border:1px solid var(--line-soft);border-radius:9px;font-size:11px;font-weight:700;color:var(--ink-sub);white-space:nowrap;overflow:hidden;line-height:1.5}
+  .daily-strip a{color:var(--teal);font-weight:900;text-decoration:none}
+  :root[data-theme="dark"] .daily-strip a{color:var(--cyan)}
+  .daily-strip a:hover{text-decoration:underline}
+  /* PR表記（広告・紹介リンクであることの明示） */
+  .pr-note{display:flex;gap:7px;align-items:flex-start;margin:6px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink-sub)}
+  .pr-note .pr-tag{flex:none;display:inline-flex;align-items:center;height:19px;padding:0 6px;border:1.5px solid var(--gold-deep);color:var(--gold-deep);border-radius:4px;font-size:10.5px;font-weight:900;letter-spacing:.08em;line-height:1}
+  :root[data-theme="dark"] .pr-note .pr-tag{border-color:var(--gold-light);color:var(--gold-light)}
+
+  /* サービスカードのキャンペーン添え行 */
+  .svc .s-camp{margin:5px 0 0;font-size:12px;font-weight:800;line-height:1.55;color:#C92418}
+  :root[data-theme="dark"] .svc .s-camp{color:#FF9A8D}
+
+  /* 索引行の「開催中」バッジ */
+  .idx-list .live{flex:0 0 auto;display:inline-flex;align-items:center;height:20px;padding:0 5px;background:#C92418;color:#fff;font-size:11px;font-weight:900;line-height:1;border-radius:5px;white-space:nowrap}
+
+  /* ジャンル見出しバー（h2の見出し帯より一段軽い帯） */
+  .svc-genre-bar{display:flex;align-items:center;gap:8px;background:var(--pale);border:1px solid var(--line-soft);border-radius:10px;padding:2px 8px 2px 12px;color:var(--ink);margin:10px 0 6px}
+  .svc-genre-bar .sg-name{flex:1;min-width:0}
+  .svc-genre-bar .sg-meta{display:inline-flex;align-items:center;gap:7px;flex:none}
+  .svc-genre-bar .sg-count{font-size:11.5px;font-weight:800;color:var(--ink-faint)}
+  .sg-list-btn{display:inline-flex;align-items:center;justify-content:center;height:44px;min-height:44px;font:inherit;font-size:11.5px;font-weight:900;color:var(--teal);background:var(--panel);border:1.5px solid var(--line);border-radius:999px;padding:0 12px;cursor:pointer;line-height:1.4;white-space:nowrap}
+  :root[data-theme="dark"] .sg-list-btn{color:var(--cyan)}
+  .sg-list-btn:hover{border-color:var(--brand)}
+
+  /* ===== レイアウト ===== */
+  .layout{max-width:1200px;margin:0 auto;padding:8px 12px 0;display:grid;grid-template-columns:220px minmax(0,1fr) 300px;gap:16px;align-items:start}
+  .col-main{min-width:0}
+  .col-side{min-width:0}
+
+  /* セクション見出し帯 */
+  h2.band{margin:16px 0 8px;background:var(--grad);color:#fff;font-size:16.5px;font-weight:900;line-height:1.35;border-radius:12px;padding:8px 14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+  h2.band:first-child{margin-top:2px}
+  h2.band .sub{display:block;font-size:11.5px;font-weight:700;color:#DFF6F7;margin-top:1px}
+  .side h2.band{font-size:14.5px;border-radius:11px;padding:7px 12px;margin:0 0 8px}
+  .side-sec{margin:0 0 16px}
+
+  /* ===== 索引 ===== */
+  .idx-group{margin:0 0 8px}
+  .idx-group h3{margin:0 0 3px;font-size:12px;font-weight:900;color:var(--teal);letter-spacing:.04em;border-bottom:2px solid var(--pale2);padding-bottom:3px}
+  .idx-list{list-style:none;margin:0;padding:0}
+  .idx-list li{border-bottom:1px solid var(--line-soft)}
+  .idx-list a{display:flex;align-items:center;gap:7px;padding:5px 4px;text-decoration:none;color:var(--ink);border-radius:8px;min-height:44px;flex-wrap:wrap}
+  .idx-list a:hover{background:var(--pale)}
+  .idx-list .nm{font-weight:800;font-size:13.5px;line-height:1.35;flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+  .idx-list .bn{margin-left:auto;flex:0 0 auto;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;min-width:96px;padding:0 8px;font-size:13px;font-weight:900;line-height:1;text-align:center;color:#7A5200;background:var(--gold-light);border-radius:7px;white-space:nowrap}
+  .idx-guide{list-style:none;margin:0;padding:0}
+  .idx-guide li{border-bottom:1px solid var(--line-soft)}
+  .idx-guide a{display:block;padding:5px 4px;text-decoration:none;color:var(--ink);border-radius:8px}
+  .idx-guide a:hover{background:var(--pale)}
+  .idx-guide .nm{font-weight:800;font-size:13.5px}
+  .idx-guide .rl{display:block;font-size:11.5px;color:var(--ink-sub);line-height:1.5}
+
+  /* ===== 特集 ===== */
+  .feature{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+  .feature .f-media{position:relative;aspect-ratio:16/9;overflow:hidden}
+  .feature .f-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+  .feature .f-body{padding:10px 13px 12px}
+  .feature .f-tag{display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;padding:0 10px;background:#C92418;color:#fff;font-size:11.5px;font-weight:900;line-height:1;border-radius:7px;white-space:nowrap}
+  .feature h3{margin:6px 0 0;font-size:clamp(17px,4.4vw,21px);font-weight:900;line-height:1.4}
+  .feature p{margin:5px 0 0;font-size:13.5px;color:var(--ink-sub);line-height:1.65}
+  .feature p b{color:var(--ink)}
+  .feature .f-note{background:var(--gold-pale);border:1px dashed var(--gold-deep);border-radius:10px;padding:7px 10px;font-size:12.5px;color:var(--ink);line-height:1.6}
+  .feature .f-src{font-size:11.5px;color:var(--ink-faint)}
+  /* コード操作行：コード行（チップ＋コピー）と公式ボタンは横並びにせず縦に積む。
+     公式ボタンは独立した次の行に全幅・最小高さ48px。コピーのラベルは絶対に潰れない指定にし、
+     コードは枠内で折り返してはみ出させない（DESIGN_STANDARDS §2.10準拠） */
+  .acts{display:flex;flex-direction:column;align-items:stretch;gap:7px;margin-top:9px;width:100%;max-width:100%;min-width:0}
+  .btn-go{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--grad);color:#fff !important;font-weight:900;font-size:12.5px;padding:10px 13px;border-radius:11px;height:auto;min-height:48px;line-height:1.35;text-align:center;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.45);width:100%;max-width:100%;min-width:0;overflow-wrap:anywhere}
+  .btn-go:hover{filter:brightness(1.1)}
+  .btn-sub{display:inline-flex;align-items:center;justify-content:center;height:48px;min-height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:11px;font-size:12.5px;font-weight:800;line-height:1.25;color:var(--ink);text-decoration:none;background:var(--panel);align-self:flex-start;max-width:100%}
+  .btn-copy{display:flex;align-items:center;gap:8px;border:1.5px dashed var(--brand);background:var(--pale);color:var(--ink);font:inherit;font-size:12.5px;font-weight:800;padding:6px 7px 6px 12px;cursor:pointer;height:auto;min-height:48px;line-height:1.3;border-radius:11px;width:100%;max-width:100%;min-width:0;text-align:left}
+  .btn-copy code{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:13px;flex:1 1 auto;min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word;text-align:left}
+  .btn-copy .copy-label{flex:0 0 auto;flex-shrink:0;white-space:nowrap;min-width:64px;display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 12px;border-radius:8px;background:var(--teal);color:#fff;font-size:12.5px;font-weight:900;line-height:1}
+  .btn-copy.copied{border-color:var(--gold-deep);background:var(--gold-light);color:#0B2346;border-style:solid;justify-content:center;text-align:center}
+  .copy-msg{font-size:12px;color:var(--teal);font-weight:800;margin:4px 0 0}
+  :root[data-theme="dark"] .copy-msg{color:var(--cyan)}
+
+  /* バッジ（全種で高さ・余白・最小幅を統一。特典バッジは太字・大きめで額を主役にする） */
+  .badge{display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;padding:0 8px;font-size:11px;font-weight:900;line-height:1;border-radius:6px;white-space:nowrap;vertical-align:middle;text-align:center;flex-shrink:0}
+  .badge.official{background:var(--teal);color:#fff}
+  .badge.data{background:var(--pale-navy);color:var(--ink);border:1px solid var(--line)}
+  .badge.benefit{background:var(--gold-light);color:#0B2346;font-size:13px;font-weight:900;min-width:96px}
+  .badge.deadline{background:#C92418;color:#fff}
+  .badge.new{background:var(--gold-light);color:#0B2346}
+  .badge.official,.badge.data,.badge.deadline,.badge.new{min-width:76px}
+  .svc .s-top .badge.deadline{flex:0 0 auto;margin-left:auto}
+  /* カード内バッジは1行・高さ28pxに固定し、折り返して高さが伸びないようにする */
+  .svc .s-top .badge{white-space:nowrap;height:28px;min-height:28px;line-height:1;padding-top:0;padding-bottom:0;flex-shrink:0}
+
+  /* ===== 締切 ===== */
+  .dl-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .dl-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .dl-card .im{position:relative;aspect-ratio:1/1;overflow:hidden}
+  .dl-card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .rank{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--gold-light);color:#0B2346;font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;border:2px solid #fff;box-shadow:var(--shadow)}
+  .dl-card .c-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:3px;flex:1;min-width:0;max-width:100%}
+  .dl-card .c-date{font-family:var(--mono);font-weight:900;font-size:13px;color:#C92418}
+  :root[data-theme="dark"] .dl-card .c-date{color:#FF9A8D}
+  .dl-card h3{margin:0;font-size:14.5px;font-weight:900;line-height:1.5}
+  .dl-card p{margin:0;font-size:12px;color:var(--ink-sub);line-height:1.65}
+  .dl-card .badges{margin-top:auto;padding-top:6px}
+  .dl-list{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+  .dl-list li{display:flex;gap:9px;align-items:flex-start;padding:8px 11px;border-bottom:1px solid var(--line-soft)}
+  .dl-list li:last-child{border-bottom:0}
+  .dl-list .no{flex:none;width:26px;height:26px;border-radius:50%;background:var(--pale2);color:var(--ink);font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;margin-top:2px}
+  .dl-list .tx{min-width:0;flex:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px}
+  .dl-list .tx b{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+  .dl-list .tx p{flex:1 1 100%}
+  .dl-list .tx b{font-size:14px;line-height:1.5}
+  .dl-list .tx .dt{font-family:var(--mono);font-weight:800;font-size:12px;color:#C92418;margin-right:7px}
+  :root[data-theme="dark"] .dl-list .tx .dt{color:#FF9A8D}
+  .dl-list .tx p{margin:1px 0 0;font-size:12px;color:var(--ink-sub);line-height:1.55}
+  .dl-note{margin:7px 0 0;font-size:12px;color:var(--ink-sub);background:var(--pale-teal);border-radius:10px;padding:7px 11px;line-height:1.6}
+
+  /* ===== サービス一覧 ===== */
+  .svc-genre{margin:0 0 4px;font-size:14px;font-weight:900;color:var(--teal);border-bottom:2px solid var(--pale2);padding-bottom:4px}
+  .svc-list{margin:0 0 12px;border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+  .svc{padding:8px 10px;border-bottom:1px solid var(--line-soft);scroll-margin-top:104px;display:flex;flex-direction:column}
+  .svc:last-child{border-bottom:0}
+  .svc .acts{margin-top:auto}
+  /* 長い説明文の畳み（3行まで＋トグルで全文）。付けるかどうかはJSが実描画の行数で判定する */
+  .clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .detail-toggle{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;height:48px;margin-top:5px;background:none;border:0;padding:12px 8px;color:var(--teal);font:inherit;font-size:12px;font-weight:800;cursor:pointer;text-decoration:underline}
+  :root[data-theme="dark"] .detail-toggle{color:var(--cyan)}
+  .feature .detail-toggle{margin:6px 0 2px}
+  /* PC：S07 .svc-cards 型の2列グリッド */
+  @media (min-width:1024px){
+    .svc-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;border-radius:0;overflow:visible;background:transparent;box-shadow:none}
+    .svc{border:1px solid var(--line-soft);border-radius:14px;background:var(--panel);box-shadow:var(--shadow)}
+    .svc .acts{flex-direction:column;flex-wrap:nowrap}
+    .svc .acts .btn-go,.svc .acts .btn-copy{width:100%}
+  }
+  /* サービスカード頭部：ロゴ枠（左・118×56px固定）＋名前・バッジ（右）＝S07 .svc-head と同じ組み方 */
+  .svc-head{display:flex;align-items:center;gap:8px}
+  .svc-head .s-top{flex:1;min-width:0}
+  /* ロゴ枠：assets/svc-<サービスID>.webp を置けば差し替わる。未配置の間は「情報提供待ち」の仮置き（地色は両テーマ共通の淡色・文字は濃紺） */
+  .svc-media{position:relative;width:84px;height:40px;flex:none;border-radius:7px;overflow:hidden;background:#E7F3F6;display:grid;place-items:center}
+  .svc-media-ph{font-size:11px;font-weight:900;color:var(--navy);line-height:1.3;letter-spacing:.02em;text-align:center;padding:0 3px}
+  .svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px}
+  /* ハピタスは白地ロゴのため、ブランドグリーンの面の上に置いて両テーマで沈まないようにする */
+  .svc-media--hapitas{background:#009944}
+  .svc-media img.is-missing{display:none}
+  .svc .s-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+  .svc h3{margin:0;font-size:14px;font-weight:900;line-height:1.35;min-width:0;overflow-wrap:anywhere}
+  .svc .s-cond{margin:5px 0 0;font-size:13px;color:var(--ink-sub);line-height:1.6}
+  .svc .s-meta{margin:4px 0 0;font-size:11.5px;color:var(--ink-faint);line-height:1.5}
+  .svc .s-meta b{color:var(--teal)}
+  :root[data-theme="dark"] .svc .s-meta b{color:var(--cyan)}
+  .svc .acts{padding-top:6px}
+  .svc .linkonly{font-size:12px;font-weight:800;color:var(--ink-faint)}
+  /* サービスカードの特典額：カード内で最大の文字にし、金系で強調する */
+  .s-benefit{margin:7px 0 0;padding:7px 11px;background:var(--gold-pale);border-radius:10px;font-size:23px;font-weight:900;line-height:1.35;color:#8A5A00;letter-spacing:.01em;overflow-wrap:anywhere}
+  :root[data-theme="dark"] .s-benefit{color:var(--gold-light)}
+  /* サービス一覧の先頭に置く紹介リンクの開示文 */
+  .svc-disclosure{margin:0 0 10px;font-size:12px;line-height:1.65;color:var(--ink-sub)}
+  /* 締切詳細パネルの末尾に置く、コードの置き場所の案内 */
+  .camp-code-note{margin:8px 0 0 !important;font-size:11.5px !important;color:var(--ink-faint) !important;line-height:1.6}
+
+  /* ===== 更新 ===== */
+  .upd-list{list-style:none;margin:0;padding:0;border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+  .upd-list li{display:flex;gap:10px;padding:8px 11px;border-bottom:1px solid var(--line-soft);align-items:flex-start}
+  .upd-list li:last-child{border-bottom:0}
+  .upd-list img{width:56px;height:56px;object-fit:cover;border-radius:10px;flex:none}
+  .upd-list .u-tx{min-width:0;flex:1}
+  .upd-list h3{margin:0;font-size:14.5px;font-weight:800;line-height:1.55}
+  .upd-list p{margin:3px 0 0;font-size:12.5px;color:var(--ink-sub);line-height:1.65}
+  .upd-list .u-src{margin-top:5px;font-size:11.5px;color:var(--ink-faint);font-weight:700}
+
+  /* ===== 始め方・早見表 ===== */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:st}
+  .steps li{display:flex;gap:10px;padding:7px 2px;border-bottom:1px dotted var(--line);align-items:flex-start}
+  .steps li:last-child{border-bottom:0}
+  .steps .no{counter-increment:st;flex:none;width:26px;height:26px;border-radius:50%;background:var(--grad);color:#fff;font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;margin-top:2px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+  .steps .no::before{content:counter(st)}
+  .steps .tx{min-width:0;font-size:13.5px;line-height:1.7}
+  .steps .tx b{display:block;font-size:14px}
+  .mini-note{font-size:12px;color:var(--ink-sub);line-height:1.7;margin:8px 0 0}
+  .tbl-wrap{border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:var(--panel)}
+  table.quick{border-collapse:collapse;width:100%;font-size:13px}
+  table.quick th,table.quick td{padding:10px 12px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top;line-height:1.6}
+  table.quick thead th{background:var(--pale);font-size:12px;font-weight:900;color:var(--ink)}
+  table.quick tbody th{font-weight:900;white-space:nowrap}
+  table.quick tbody tr:last-child td,table.quick tbody tr:last-child th{border-bottom:0}
+
+  /* ===== ジャンル別案内 ===== */
+  .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .guide{display:flex;gap:9px;align-items:center;background:var(--panel);border:1.5px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:9px 11px;text-decoration:none;color:var(--ink)}
+  .guide:hover{border-color:var(--brand);background:var(--pale)}
+  .guide .g-ic{width:34px;height:34px;border-radius:10px;flex:none;display:grid;place-items:center;background:var(--grad);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+  .guide .g-ic svg{width:19px;height:19px}
+  .guide .g-tx{min-width:0;flex:1}
+  .guide .g-tx b{display:block;font-size:13.5px;line-height:1.4}
+  .guide .g-tx span{font-size:11.5px;color:var(--ink-sub);line-height:1.5;display:block}
+  .guide .g-arr{margin-left:auto;color:var(--brand);font-weight:900;flex:none}
+
+  /* ===== ジャンル案内：収納式（初期は畳んだ状態） ===== */
+  h2.band.fold-head{padding:0}
+  .side h2.band.fold-head{padding:0}
+  .fold-toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin:0;padding:8px 14px;background:none;border:0;border-radius:inherit;color:inherit;font:inherit;text-align:left;cursor:pointer}
+  .side .fold-toggle{padding:7px 12px}
+  .fold-toggle .fold-tx{min-width:0}
+  .fold-chev{flex:none;width:18px;height:18px;transition:transform .2s ease}
+  .fold-toggle[aria-expanded="true"] .fold-chev{transform:rotate(180deg)}
+  .fold-panel[hidden]{display:none !important}
+  @media (prefers-reduced-motion:reduce){.fold-chev{transition:none}}
+
+  /* ===== 右カラム ===== */
+  .mini-list{list-style:none;margin:0;padding:0}
+  .mini-list li{display:flex;gap:8px;align-items:baseline;padding:4px 2px;border-bottom:1px solid var(--line-soft);font-size:12.5px}
+  .mini-list li:last-child{border-bottom:0}
+  .mini-list .dt{font-family:var(--mono);font-weight:800;font-size:12px;color:#C92418;flex:none}
+  :root[data-theme="dark"] .mini-list .dt{color:#FF9A8D}
+  .mini-list .rk{flex:none;width:26px;height:26px;border-radius:50%;background:var(--pale2);color:var(--ink);font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;align-self:center}
+  .mini-list .rk.top{background:var(--gold-light);color:#0B2346}
+  .mini-list .amt{margin-left:auto;font-weight:900;font-size:12.5px;white-space:nowrap}
+  .mini-list .vd{display:block;font-size:10.5px;color:var(--ink-faint)}
+  .news-list{list-style:none;margin:0;padding:0}
+  .news-list li{padding:5px 2px;border-bottom:1px solid var(--line-soft);font-size:12.5px;line-height:1.55}
+  .news-list li:last-child{border-bottom:0}
+  .news-list .nd{font-family:var(--mono);font-size:11.5px;font-weight:800;color:var(--ink-faint);margin-right:7px}
+  /* S07 .bar-row 型（名前＋横バー＋値） */
+  .bar-row{margin:6px 0}
+  .bar-name{font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:3px}
+  .bar-line{display:flex;align-items:center;gap:8px}
+  .bar-track{flex:1;background:var(--pale2);border-radius:4px;height:16px;overflow:hidden}
+  :root[data-theme="dark"] .bar-track{background:#17394E}
+  .bar-fill{height:100%;background:var(--royal);border-radius:4px}
+  .bar-fill.top{background:var(--gold)}
+  .bar-val{font-size:12px;font-weight:900;white-space:nowrap}
+  .bar-note{font-size:10.5px;color:var(--ink-faint);margin-top:2px}
+  /* 金貨モチーフは透過素材として、ニュースレターカード内の小さな装飾にだけ使う */
+  .nl-motif{width:118px;height:auto;flex:none;filter:drop-shadow(0 10px 14px rgba(11,35,70,.28))}
+  :root[data-theme="dark"] .nl-motif{filter:drop-shadow(0 10px 16px rgba(0,0,0,.55))}
+
+  /* ===== 広告 ===== */
+  .ad-slot{margin:0 0 14px}
+  .ad-label{margin:0 0 5px;font-size:10.5px;font-weight:700;color:var(--ink-faint);letter-spacing:.12em}
+  .ad-frame{border:1.5px dashed var(--line);border-radius:10px;background:var(--pale);color:var(--ink-faint);display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.08em;text-align:center;padding:6px;min-height:0;height:62px;max-width:340px;margin:0 auto;width:100%}
+  .ad-frame.wide{min-height:0;height:62px;max-width:340px}
+  .ad-center{margin:14px 0 0}
+
+  /* ===== 空状態 ===== */
+  .empty{display:none;border:1.5px dashed var(--line);border-radius:16px;padding:22px 16px;text-align:center;background:var(--panel)}
+  .empty.show{display:block}
+  .empty img{width:74px;height:74px;border-radius:16px;margin:0 auto 10px}
+  .empty p{margin:0;font-size:13.5px;color:var(--ink-sub);line-height:1.7}
+
+  /* ===== スマホ専用部品 ===== */
+  .quick-row{display:none}
+  .mobile-only{display:none}
+
+  /* ===== S07への案内特大枠（常時表示） ===== */
+  .game-banner{margin:12px 0 2px;background:var(--deep);border-radius:12px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:var(--shadow);color:#fff}
+  .game-banner .gb-ic{width:36px;height:36px;border-radius:10px;flex:none;display:grid;place-items:center;background:rgba(255,255,255,.18);color:#fff}
+  .game-banner .gb-ic svg{width:20px;height:20px}
+  /* 本文列には最低幅を持たせる：幅が足りなければボタンが先に次行へ落ち、本文が細い柱に潰れない */
+  .game-banner .gb-tx{min-width:0;flex:1 1 250px}
+  .game-banner h2{margin:0;font-size:15px;font-weight:900;line-height:1.45;color:#fff}
+  .game-banner p{margin:2px 0 0;font-size:12px;line-height:1.6;color:#DFF6F7}
+  .game-banner .gb-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;padding:0 14px;border-radius:10px;background:#fff;color:var(--navy) !important;font-size:13px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
+  .game-banner .gb-btn:hover{background:var(--gold-light)}
+
+  /* ===== ニュースレター登録カード ===== */
+  .newsletter-wrap{max-width:1200px;margin:0 auto;padding:16px 12px 0}
+  .newsletter{border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:var(--shadow);padding:14px;display:flex;gap:14px;align-items:center}
+  .newsletter .nl-tx{flex:1;min-width:0}
+  .newsletter h2{margin:0;font-size:19px;font-weight:900;line-height:1.5}
+  .newsletter p{margin:6px 0 0;font-size:13.5px;color:var(--ink-sub);line-height:1.75}
+  .nl-form{display:flex;gap:8px;align-items:stretch;margin-top:14px;flex-wrap:wrap}
+  .nl-form label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .nl-form input{flex:1;min-width:0;height:48px;font-size:16px;padding:0 14px;border:2px solid var(--brand);border-radius:12px;background:var(--panel);color:var(--ink);font-family:inherit}
+  .nl-form input:focus{outline:none;box-shadow:0 0 0 3px rgba(50,180,182,.35)}
+  .nl-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--grad);color:#fff;border:0;border-radius:12px;font:inherit;font-size:14.5px;font-weight:900;padding:0 24px;cursor:pointer;height:48px;min-height:48px;line-height:1;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+  .nl-btn:hover{filter:brightness(1.1)}
+  .nl-msg{font-size:12.5px;color:var(--teal);font-weight:800;min-height:1.2em;margin:8px 0 0}
+  :root[data-theme="dark"] .nl-msg{color:var(--cyan)}
+  .foot-updated{font-size:12px;color:#9FC6D2;margin:10px 0 0}
+
+  /* ===== 運営についてカード（案② 案内ページ形） ===== */
+  .about-wrap{max-width:1200px;margin:0 auto;padding:16px 12px 0}
+  .about-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--pale);box-shadow:var(--shadow)}
+  .about-head{background:var(--grad);color:#fff;padding:12px 18px;font-size:16px;font-weight:800}
+  .about-body{padding:16px 18px 18px}
+  .about-body p{margin:0 0 12px;font-size:13.5px;line-height:1.75;color:var(--ink)}
+  .about-body .who{font-weight:700}
+  .about-links{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+  .about-links a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+  .about-links a .arr{color:var(--teal);font-weight:700}
+  :root[data-theme="dark"] .about-links a .arr{color:var(--cyan)}
+  .about-links a small{display:block;font-weight:400;font-size:11.5px;color:var(--ink-sub);margin-top:2px}
+  @media (max-width:640px){
+    /* スマホでは縦積み：アイコン＋本文が全幅、ボタンは下段に全幅で置く */
+    .game-banner{padding:14px 16px;row-gap:10px}
+    .game-banner .gb-btn{width:100%;height:48px;min-height:48px}
+    .nl-motif{width:84px}
+    .nl-form{flex-direction:column}
+    .nl-form input,.nl-form .nl-btn{width:100%}
+  }
+
+  /* ===== フッター ===== */
+  footer{margin-top:20px;background:var(--deep);color:#D7EAF2}
+  :root[data-theme="dark"] footer{background:#04101F}
+  footer .in{max-width:1200px;margin:0 auto;padding:16px 12px 18px}
+  .foot-cols{display:grid;grid-template-columns:repeat(2,minmax(0,220px)) 1fr;gap:16px}
+  footer h3{margin:0 0 8px;font-size:13px;font-weight:900;color:#fff;letter-spacing:.04em}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{margin:0 0 3px;font-size:12.5px}
+  footer a{color:#BFE3EA;text-decoration:none}
+  footer a:hover{text-decoration:underline;color:#fff}
+  .foot-index{columns:3;column-gap:26px}
+  .foot-index li{break-inside:avoid}
+  .foot-bottom{margin-top:12px;border-top:1px solid rgba(255,255,255,.22);padding-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .foot-bottom img{width:34px;height:34px;border-radius:9px}
+  .foot-bottom .cr{font-size:12px;color:#9FC6D2}
+  .foot-note{font-size:11.5px;color:#9FC6D2;margin:10px 0 0;line-height:1.75}
+
+
+  /* ===== 枝分かれリンク（関連リンク行・詳細リンク・ジャンル近接案内） ===== */
+  .svc .rel-links{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:8px;padding-top:7px;border-top:1px dashed var(--line-soft)}
+  .svc .rel-links a{font-size:12px;font-weight:800;color:var(--teal);text-decoration:none;line-height:1.6}
+  :root[data-theme="dark"] .svc .rel-links a{color:var(--cyan)}
+  .svc .rel-links a:hover{text-decoration:underline}
+  .svc-link{display:inline-block;margin-top:6px;font-size:12px;font-weight:800;color:var(--teal);text-decoration:none;line-height:1.6}
+  :root[data-theme="dark"] .svc-link{color:var(--cyan)}
+  .svc-link:hover{text-decoration:underline}
+  .dl-list .svc-link{margin-top:3px}
+  .upd-list .u-link{display:inline-block;margin-top:5px;font-size:12px;font-weight:800;color:var(--teal);text-decoration:none;line-height:1.6}
+  :root[data-theme="dark"] .upd-list .u-link{color:var(--cyan)}
+  .upd-list .u-link:hover{text-decoration:underline}
+  .news-list a{color:var(--teal);font-weight:800;text-decoration:none;white-space:nowrap}
+  :root[data-theme="dark"] .news-list a{color:var(--cyan)}
+  .news-list a:hover{text-decoration:underline}
+  .mini-list a{color:inherit;text-decoration:none}
+  .mini-list a:hover{text-decoration:underline;color:var(--teal)}
+  :root[data-theme="dark"] .mini-list a:hover{color:var(--cyan)}
+  .bar-name a{color:inherit;text-decoration:none}
+  .bar-name a:hover{text-decoration:underline;color:var(--teal)}
+  :root[data-theme="dark"] .bar-name a:hover{color:var(--cyan)}
+  table.quick tbody th a{color:inherit;text-decoration:none}
+  table.quick tbody th a:hover{text-decoration:underline;color:var(--teal)}
+  :root[data-theme="dark"] table.quick tbody th a:hover{color:var(--cyan)}
+  .genre-guide{margin:0 0 8px;font-size:12px;color:var(--ink-sub);line-height:1.6}
+  .genre-guide a{color:var(--teal);font-weight:800;text-decoration:none;white-space:nowrap}
+  :root[data-theme="dark"] .genre-guide a{color:var(--cyan)}
+  .genre-guide a:hover{text-decoration:underline}
+  .game-banner .gb-links{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:4px 16px}
+  .game-banner .gb-links a{color:#BFE3EA;font-size:12px;font-weight:700;text-decoration:none;line-height:1.6}
+  .game-banner .gb-links a:hover{text-decoration:underline;color:#fff}
+
+
+  /* ===== 締切キャンペーンの詳細パネル ===== */
+  .camp-toggle{margin-top:4px}
+  .camp-panel{flex:1 1 100%;min-width:0;max-width:100%;margin-top:7px;border-top:1px dashed var(--line-soft);padding-top:8px;scroll-margin-top:110px;text-align:left}
+  .camp-panel[hidden]{display:none !important}
+  .camp-panel p{margin:0 0 6px;font-size:12.5px;color:var(--ink-sub);line-height:1.7}
+  .camp-panel p b{color:var(--ink)}
+  .camp-panel .acts{margin-top:7px}
+  .camp-panel .camp-src{font-size:11.5px;color:var(--ink-faint);margin:7px 0 0}
+  .camp-links{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:7px}
+  .camp-links a{font-size:12px;font-weight:800;color:var(--teal);text-decoration:none;line-height:1.6}
+  :root[data-theme="dark"] .camp-links a{color:var(--cyan)}
+  .camp-links a:hover{text-decoration:underline}
+
+
+  /* ===== B-02：機能リンクのタップ領域44px確保 ===== */
+  .head-links a{display:inline-flex;align-items:center;min-height:44px}
+  .logo-light,.logo-dark{min-height:44px;align-items:center}
+  .idx-guide a{min-height:44px;display:flex;flex-direction:column;justify-content:center}
+  .svc-link{display:inline-flex;align-items:center;min-height:44px}
+  .upd-list .u-link{display:inline-flex;align-items:center;min-height:44px}
+  .svc .rel-links a{display:inline-flex;align-items:center;min-height:44px}
+  .camp-links a{display:inline-flex;align-items:center;min-height:44px}
+  .genre-guide a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+  .daily-strip a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+  .news-list a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+  .mini-list a{display:inline-flex;align-items:center;min-height:44px}
+  .bar-name a{display:inline-flex;align-items:center;min-height:44px}
+  table.quick tbody th a{display:inline-flex;align-items:center;min-height:44px}
+  .game-banner .gb-links a{display:inline-flex;align-items:center;min-height:44px}
+  .dl-note a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
+  footer li a{display:inline-flex;align-items:center;min-height:44px}
+  .about-links a{min-height:44px}
+  .fold-toggle{min-height:44px}
+  .icon-tile{display:block;min-height:44px}
+  /* 索引行の短い説明（I-12） */
+  .idx-list .ds{flex:1 1 100%;order:3;font-size:11px;font-weight:600;color:var(--ink-faint);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* 早見の方法論（I-09） */
+  .method-note{margin:0 0 10px;padding:9px 11px;background:var(--pale);border:1px solid var(--line-soft);border-radius:11px}
+  .method-note p{margin:0;font-size:12.5px;line-height:1.7;color:var(--ink-sub)}
+  .method-note .btn-sub{margin-top:8px}
+  .quick-method-line{margin:8px 0 0;font-size:12px;color:var(--ink-sub);line-height:1.6}
+  /* 始め方パネル末尾の導線 */
+  .start-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+
+  /* ===== レスポンシブ ===== */
+  @media (max-width:1023px){
+    .layout{grid-template-columns:minmax(0,1fr)}
+    .col-left{display:none}
+    .col-right{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+    .mobile-only{display:block}
+    .quick-row{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .quick-row::-webkit-scrollbar{display:none}
+    .quick-card{flex:none;width:128px;border:1.5px solid var(--gold);background:var(--gold-pale);border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+    .quick-card .nm{display:block;font-weight:900;font-size:13.5px;line-height:1.4}
+    .quick-card .bn{display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;min-width:96px;max-width:100%;padding:0 8px;margin-top:4px;font-size:13px;font-weight:900;line-height:1;text-align:center;white-space:nowrap;color:#7A5200;background:var(--gold-light);border-radius:7px}
+    :root[data-theme="dark"] .quick-card .bn{color:#8A5A00}
+    .search-tabs{flex-wrap:wrap;overflow-x:visible}
+    .search-tabs button,.search-tabs .tab-link{flex:1 1 calc(33.333% - 6px);padding:0 6px;font-size:12px}
+    .search-zone{padding-top:10px;padding-bottom:8px}
+    .trend{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+    .trend::-webkit-scrollbar{display:none}
+    .trend .chip{flex:none}
+    .dl-cards{grid-template-columns:minmax(0,1fr);gap:6px}
+    .dl-card{flex-direction:row;align-items:flex-start;border-radius:12px}
+    .dl-card .im{flex:0 0 116px;width:116px;aspect-ratio:1/1;align-self:flex-start}
+    .dl-card .im img{position:absolute;inset:0}
+    .dl-card:nth-child(3){grid-column:auto}
+    .dl-card:nth-child(3) .im{aspect-ratio:1/1}
+    .dl-card .c-body{padding:7px 10px 8px}
+    .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+    .guide{flex-direction:column;align-items:flex-start;gap:6px;padding:8px 9px}
+    .guide .g-arr{display:none}
+    .foot-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .foot-cols>div:last-child{grid-column:1/-1}
+    .foot-index{columns:2;column-gap:16px}
+    .logo-light img{height:32px}
+    .head-nav a{font-size:11px;padding:5px 1px}
+    .svc .acts,.feature .acts{flex-direction:column;flex-wrap:nowrap;align-items:stretch}
+    .svc .acts .btn-go,.svc .acts .btn-copy,.feature .acts .btn-go,.feature .acts .btn-copy{flex:0 0 auto;width:100%;min-width:0}
+    .svc .acts .btn-sub,.feature .acts .btn-sub{flex:0 0 auto}
+    .quick-row{gap:7px;padding:2px 2px 6px}
+    .quick-card{width:112px;padding:7px 9px;border-radius:12px}
+    .search-zone{padding-top:8px;padding-bottom:4px}
+    /* 早見表はスマホでは横スクロールさせず、行ごとに積み重ねて全項目を表示する */
+    .tbl-wrap{overflow:visible}
+    table.quick{min-width:0}
+    table.quick thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    table.quick tbody tr{display:block;padding:8px 0 10px;border-bottom:1px solid var(--line-soft)}
+    table.quick tbody tr:last-child{border-bottom:0}
+    table.quick tbody th{display:block;padding:6px 12px 2px;border-bottom:0;white-space:normal}
+    table.quick td{display:flex;justify-content:space-between;gap:14px;padding:3px 12px;border-bottom:0;text-align:right}
+    table.quick td::before{content:attr(data-label);font-size:11.5px;font-weight:900;color:var(--ink-faint);text-align:left;flex:none;padding-top:2px}
+  }
+  @media (max-width:359px){
+    .search-tabs button,.search-tabs .tab-link{font-size:11px;padding:0 2px}
+  }
+  @media (min-width:1024px){
+    .col-right{position:sticky;top:14px}
+    .search-tabs{overflow-x:visible}
+    .search-tabs button,.search-tabs .tab-link{flex:1 1 0}
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="site-head">
+  <div class="in">
+    <h1 class="site-logo"><a class="logo-light" href="#top" aria-label="ポイナビア トップ"><img src="assets/logo.webp" alt="ポイナビア POINAVIA" width="1080" height="360" /></a><a class="logo-dark" href="#top" aria-label="ポイナビア トップ"><img src="assets/icon.webp" alt="" width="640" height="640" /><span class="lt"><span class="ja">ポイナビア</span><span class="en">POINAVIA</span></span></a></h1>
+    <button class="theme-toggle" type="button" id="themeToggle" aria-label="ダーク表示に切り替える" aria-pressed="false">
+      <svg class="tt-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="tt-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <span class="tt-label" id="themeToggleLabel">テーマ</span>
+    </button>
+  </div>
+  <nav class="head-nav" aria-label="主要セクション">
+    <a href="#services">サービス一覧</a>
+    <a href="#deadlines">締切が近い順</a>
+    <a href="#updates">公式からの更新</a>
+    <a href="#start">始め方</a>
+    <a href="#guide">ジャンル別案内</a>
+  </nav>
+</header>
+
+<!-- 検索ブロック -->
+<div class="search-zone" role="search">
+  <div class="search-tabs" role="group" aria-label="検索タブ">
+    <button type="button" data-tab="all" aria-pressed="true">すべて（19件）</button>
+    <button type="button" data-tab="point" aria-pressed="false">ポイントサイト（4件）</button>
+    <a class="tab-link" href="#deadlines">お得・締切（13件）</a>
+    <button type="button" data-tab="sns" aria-pressed="false">SNS・動画（2件）</button>
+    <button type="button" data-tab="pay" aria-pressed="false">決済・銀行・通信（5件）</button>
+    <button type="button" data-tab="app" aria-pressed="false">アプリ・その他（8件）</button>
+    <button type="button" data-tab="guide" aria-pressed="false">ジャンル案内（8件）</button>
+  </div>
+  <form class="search-row" id="searchForm">
+    <input type="search" id="searchInput" placeholder="サービス名・紹介コードで探す（例：ハピタス、INXAHV）" aria-label="サービス名・紹介コードで探す" autocomplete="off" />
+    <button class="search-btn" type="submit">検索</button>
+  </form>
+  <a class="camp-banner" href="#deadlines">11月30日まで｜ハピタス紹介キャンペーン 最大2,300P ＞</a>
+  <p class="search-scope">19サービスとジャンル案内（姉妹8サイト）から探せます</p>
+  <p class="search-count" id="searchCount" role="status"></p>
+  <div class="trend" aria-label="注目ワード">
+    <span class="t-lab">注目</span>
+    <a class="chip" href="#deadlines">締切間近 <span class="d">11/30まで多数</span></a>
+    <a class="chip" href="#svc-olive">SMBC Olive</a>
+    <a class="chip" href="#svc-hapitas">ハピタス</a>
+    <a class="chip" href="#svc-warau">ワラウ</a>
+    <a class="chip" href="#svc-mercari">超メルカリ市</a>
+    <a class="chip" href="#svc-airwallet">エアウォレット</a>
+  </div>
+</div>
+
+<!-- 姉妹・ジャンル案内の上部アイコン行＋日次フック帯 -->
+<div class="top-entry">
+  <nav class="icon-row" aria-label="姉妹サイトとジャンルへの案内">
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 2.1 3.2-.4 1 3.1 3 1.3-1.2 3 1.2 3-3 1.3-1 3.1-3.2-.4L12 21l-2.5-2.1-3.2.4-1-3.1-3-1.3L3.5 12 2.3 9l3-1.3 1-3.1 3.2.4z"/><path d="M9 12l2 2 4-4.5"/></svg></span><span class="icon-label">ポイシラベ</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><span class="icon-label">ポイクラベ</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><span class="icon-label">コードミッケ</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M19.1 4.9a10 10 0 0 1 0 14.2"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span><span class="icon-label">ポイシグナル</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span class="icon-label">ポイラニア</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poigamequest/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4.6c0 2-1.6 3.4-3.3 3.4-1 0-1.9-.5-2.6-1.3L14.5 14h-5l-1.6 1.7C7.2 16.5 6.3 17 5.3 17 3.6 17 2 15.6 2 13.6A4 4 0 0 1 6 9z"/><path d="M7 12v4M5 14h4"/><circle cx="16.5" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.5" cy="15" r=".6" fill="currentColor"/></svg></span><span class="icon-label">ポイゲームクエスト</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg></span><span class="icon-label">ポイレコード</span></a>
+    <a class="icon-tile" href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span class="icon-label">ポイリンカ</span></a>
+    <a class="icon-tile" href="#genre-point" data-genre-anchor><span class="icon-box g-point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></span><span class="icon-label">ポイントサイト</span></a>
+    <a class="icon-tile" href="#genre-sns" data-genre-anchor><span class="icon-box g-sns"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.3l4.8 2.7-4.8 2.7z" fill="currentColor" stroke="none"/></svg></span><span class="icon-label">SNS・動画</span></a>
+    <a class="icon-tile" href="#genre-pay" data-genre-anchor><span class="icon-box g-pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M6.5 15h4"/></svg></span><span class="icon-label">決済・銀行・通信</span></a>
+    <a class="icon-tile" href="#genre-app" data-genre-anchor><span class="icon-box g-app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span class="icon-label">アプリ・その他</span></a>
+    <a class="icon-tile" href="#deadlines"><span class="icon-box g-deadline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="icon-label">お得・締切</span></a>
+    <a class="icon-tile" href="#foot-index"><span class="icon-box g-all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1.1" fill="currentColor"/><circle cx="4" cy="12" r="1.1" fill="currentColor"/><circle cx="4" cy="18" r="1.1" fill="currentColor"/></svg></span><span class="icon-label">すべて</span></a>
+  </nav>
+  <p class="daily-strip">毎日チェック：<a href="#deadlines">締切が近い順</a>／<a href="#updates">公式からの更新（11月28日更新）</a></p>
+  <p class="pr-note"><span class="pr-tag">PR</span><span>このページは広告を含みます。各サービスの紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</span></p>
+</div>
+
+<div class="layout">
+
+  <!-- 左カラム：索引（PC） -->
+  <aside class="col-left" aria-label="サービス索引">
+    <div class="side">
+      <h2 class="band">サービス索引<span class="sub">全19サービス・常時表示</span></h2>
+      <div class="idx-group" data-idx-group>
+        <h3>ポイントサイト</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb"><a href="#svc-freecash"><span class="nm">Freecash</span><span class="ds">ゲームやタスクで貯めるポイントサイト</span><span class="bn">ルーレット特典</span></a></li>
+          <li data-svc data-genre="point" data-name="ワラウ わらう warau bes7"><a href="#svc-warau"><span class="nm">ワラウ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,500pt</span></a></li>
+          <li data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv"><a href="#svc-hapitas"><span class="nm">ハピタス</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,300P</span></a></li>
+          <li data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123"><a href="#svc-moppy"><span class="nm">モッピー</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大7,000P</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>SNS・動画</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="sns" data-name="tiktok ティックトック 284097117"><a href="#svc-tiktok"><span class="nm">TikTok</span><span class="ds">動画を見る・投稿するSNS</span><span class="bn">最大6,000円分</span></a></li>
+          <li data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647"><a href="#svc-tiktok-lite"><span class="nm">TikTok Lite</span><span class="ds">軽量版の動画アプリ</span><span class="bn">1,400円分</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>決済・銀行・通信・フリマ</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile"><a href="#svc-rakuten-mobile"><span class="nm">楽天モバイル</span><span class="ds">携帯電話の通信サービス</span><span class="bn">最大13,000pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8"><a href="#svc-paypay"><span class="nm">PayPay</span><span class="ds">スマホ決済サービス</span><span class="bn">300pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377"><a href="#svc-olive"><span class="nm">SMBC Olive</span><span class="ds">三井住友銀行の口座・決済サービス</span><span class="bn">Vポイント1,000pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k"><a href="#svc-airwallet"><span class="nm">エアウォレット</span><span class="ds">送金・決済のウォレットアプリ</span><span class="live">開催中</span><span class="bn">300円分</span></a></li>
+          <li data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm"><a href="#svc-mercari"><span class="nm">メルカリ</span><span class="ds">フリマアプリ</span><span class="live">開催中</span><span class="bn">500円分</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>アプリ・その他</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy"><a href="#svc-orikuji"><span class="nm">オリくじ</span><span class="ds">オンラインくじのサービス</span><span class="bn">500pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p"><a href="#svc-pokekatsu"><span class="nm">ポケカツ</span><span class="ds">ポケモンカードのオリパ・ガチャサービス</span><span class="live">開催中</span><span class="bn">初回チャージ割引</span></a></li>
+          <li data-svc data-genre="app" data-name="muse みゅーず wyka9y ai"><a href="#svc-muse"><span class="nm">Muse</span><span class="ds">AIチャットサービス</span><span class="bn">10億トークン</span></a></li>
+          <li data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数"><a href="#svc-sampo"><span class="nm">サンポ</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">4,000pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh"><a href="#svc-butamaru"><span class="nm">ぶたまる</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">500pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ミラポイ みらぽい mirapoi p3cqwg3"><a href="#svc-mirapoi"><span class="nm">ミラポイ</span><span class="ds">予想で貯めるポイントサービス</span><span class="bn">400pt</span></a></li>
+          <li data-svc data-genre="app" data-name="トクエル とくえる tokueru 9459gj 歩数"><a href="#svc-tokueru"><span class="nm">トクエル</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">5,000ポイント</span></a></li>
+          <li data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n"><a href="#svc-dips"><span class="nm">dipsファーム</span><span class="ds">農園ゲームアプリ</span><span class="bn">水＋高級肥料</span></a></li>
+        </ul>
+      </div>
+      <h2 class="band" style="margin-top:20px">ジャンル別案内<span class="sub">専門は姉妹サイトへ</span></h2>
+      <div id="guidePanelSide">
+      <ul class="idx-guide">
+        <li data-svc data-genre="guide" data-name="ポイシラベ ぽいしらべ poishirabe 評価 レビュー 検証"><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener"><span class="nm">ポイシラベ</span><span class="rl">評価・レビュー（検証）専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイクラベ ぽいくらべ poikurabe 比較 ランキング"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener"><span class="nm">ポイクラベ</span><span class="rl">比較・ランキング専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="コードミッケ こーどみっけ codemikke コード検索"><a href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener"><span class="nm">コードミッケ</span><span class="rl">コード検索専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイシグナル ぽいしぐなる poisignal 速報 締切 新着"><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener"><span class="nm">ポイシグナル</span><span class="rl">締切・新着の速報専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイラニア ぽいらにあ poilearnia 学び 始め方"><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener"><span class="nm">ポイラニア</span><span class="rl">学び・始め方ガイド専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイゲームクエスト ぽいげーむくえすと poigamequest ゲーム 攻略"><a href="https://mea-poikatsu.github.io/poigamequest/" target="_blank" rel="noopener"><span class="nm">ポイゲームクエスト</span><span class="rl">ゲーム攻略専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイレコード ぽいれこーど poirecord 記録 実績"><a href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener"><span class="nm">ポイレコード</span><span class="rl">記録・実績専門</span></a></li>
+        <li data-svc data-genre="guide" data-name="ポイリンカ ぽいりんか poilinka クチコミ 掲示板"><a href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener"><span class="nm">ポイリンカ</span><span class="rl">クチコミ掲示板</span></a></li>
+      </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 中央カラム -->
+  <main class="col-main">
+
+    <!-- スマホ：主要サービスの横スクロール行 -->
+    <div class="quick-row" aria-label="主要サービス">
+      <a class="quick-card" href="#svc-warau"><span class="nm">ワラウ</span><span class="bn">最大2,500pt</span></a>
+      <a class="quick-card" href="#svc-hapitas"><span class="nm">ハピタス</span><span class="bn">最大2,300P</span></a>
+      <a class="quick-card" href="#svc-moppy"><span class="nm">モッピー</span><span class="bn">最大7,000P</span></a>
+      <a class="quick-card" href="#svc-paypay"><span class="nm">PayPay</span><span class="bn">300pt</span></a>
+      <a class="quick-card" href="#svc-rakuten-mobile"><span class="nm">楽天モバイル</span><span class="bn">最大13,000pt</span></a>
+      <a class="quick-card" href="#svc-mercari"><span class="nm">メルカリ</span><span class="bn">500円分</span></a>
+      <a class="quick-card" href="#svc-tiktok"><span class="nm">TikTok</span><span class="bn">最大6,000円分</span></a>
+      <a class="quick-card" href="#svc-sampo"><span class="nm">サンポ</span><span class="bn">4,000pt</span></a>
+    </div>
+
+    <!-- 特集 -->
+    <h2 class="band">特集<span class="sub">締切間近の注目キャンペーン</span></h2>
+    <article class="feature">
+      <div class="f-media"><img src="assets/feature.webp" alt="青いガラスの宝物と金の星コインが浮かぶポイナビアの世界観イラスト" width="2048" height="1152" fetchpriority="high" /></div>
+      <div class="f-body">
+        <span class="f-tag">締切間近 ― 11月30日まで</span>
+        <h3>SMBC Olive ― 紹介プログラムの締切が迫っています</h3>
+        <p>本体の特典は <b>Vポイント1,000pt</b>。紹介コードを入力してエントリーし、Oliveアカウントを契約、契約日の翌月末時点で残高10,000円以上が条件です。同日締切の「Olive×ローソンキャンペーン第六弾」も公式で案内されています。</p>
+        <p class="f-note">増額分について：公式サイトに「すかいらーく増額」の表示があります（適用条件は要確認）。本体のVポイント1,000ptとは分けて表示しています。申し込み前に公式ページで適用条件をご確認ください。</p>
+        <div class="acts">
+          <a class="btn-go" href="https://www.smbc.co.jp/kojin/redirect/referral04/index.html" target="_blank" rel="noopener sponsored">SMBC Olive 公式で申し込む</a>
+          <a class="btn-sub" href="#svc-olive">詳細はサービスのカードへ</a>
+          <a class="btn-sub" href="#deadlines">締切が近い順へ</a>
+        </div>
+        <p class="f-src" style="margin-top:10px">出典：SMBC公式サイト／確認日：2026年11月28日</p>
+      </div>
+    </article>
+    <p class="copy-msg" id="featureCopyMsg" role="status"></p>
+
+    <!-- 締切が近い順 -->
+    <h2 class="band" id="deadlines">締切が近い順<span class="sub">公式確認と掲載データ由来をバッジで区別しています</span></h2>
+    <div class="dl-cards">
+      <article class="dl-card">
+        <div class="im"><img loading="lazy" src="assets/thumb-calendar.webp" alt="青いガラスのカレンダーと金の星コイン" width="1024" height="1024" /><span class="rank" aria-label="1位">1</span></div>
+        <div class="c-body">
+          <span class="c-date">2026-11-30 締切</span>
+          <h3>SMBC Olive ― すかいらーく増額キャンペーン</h3>
+          <p>公式サイトに増額の表示があります（適用条件は要確認）。本体のVポイント1,000ptとは分けてご確認ください。</p>
+          <div class="badges"><span class="badge official">公式確認</span></div>
+          <a class="svc-link" href="#svc-olive">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-olive-sukai">詳細を開く</button>
+<div class="camp-panel" id="camp-olive-sukai" hidden>
+<p><b>本体の特典：</b>Vポイント1,000pt。紹介コードを入力してエントリーし、Oliveアカウントを契約、契約日の翌月末時点で普通預金・定期預金の合計残高10,000円以上が条件です。エントリーは契約の前月から翌月末までに必要です。対象は三井住友銀行の口座を初めて開設する方、または口座開設済みでOliveアカウントに初めて契約する方。付与は手順を達成した翌月末までです。</p>
+<p><b>増額分について：</b>公式には期間限定の上乗せ（すかいらーくグループ1,000円分クーポンを双方へ。2026年9月1日〜11月30日、紹介された側は申込期限11月30日・開設期限12月9日・契約月の翌月末時点で残高5万円以上などの条件、上乗せは最大10名まで）が掲載されています。増額分が適用されるかどうかや条件などの詳細は、公式ページでご確認ください。</p>
+<div class="acts"><a class="btn-go" href="https://www.smbc.co.jp/kojin/redirect/referral04/index.html" target="_blank" rel="noopener sponsored">SMBC Olive 公式へ</a></div>
+<p class="camp-src">出典：三井住友銀行公式／確認日：2026年11月28日（増額分は確認中）</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-olive">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-olive-lawson">関連：ローソン第六弾の詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div>
+        </div>
+      </article>
+      <article class="dl-card">
+        <div class="im"><img loading="lazy" src="assets/thumb-gift.webp" alt="紺色のギフトボックスから金の星コインがあふれるイラスト" width="1024" height="1024" /><span class="rank" aria-label="2位">2</span></div>
+        <div class="c-body">
+          <span class="c-date">2026-11-30 締切</span>
+          <h3>SMBC Olive × ローソンキャンペーン第六弾</h3>
+          <p>はじめてOliveを申し込む方で、紹介コードでエントリーした方が対象の条件があります。</p>
+          <div class="badges"><span class="badge official">公式確認</span></div>
+          <a class="svc-link" href="#svc-olive">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-olive-lawson">詳細を開く</button>
+<div class="camp-panel" id="camp-olive-lawson" hidden>
+<p>はじめてOliveを申し込む方で、紹介コードでエントリーした方が対象の条件があります。紹介プログラム本体の特典はVポイント1,000ptで、条件は紹介コードを入力してエントリー＋Oliveアカウント契約＋契約日の翌月末時点で残高10,000円以上です。</p>
+<p>ローソンキャンペーン第六弾の対象条件の詳細は、公式ページでご確認ください。</p>
+<div class="acts"><a class="btn-go" href="https://www.smbc.co.jp/kojin/redirect/referral04/index.html" target="_blank" rel="noopener sponsored">SMBC Olive 公式へ</a></div>
+<p class="camp-src">出典：SMBC公式サイト／確認日：2026年11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-olive">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-olive-sukai">関連：すかいらーく増額の詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div>
+        </div>
+      </article>
+      <article class="dl-card">
+        <div class="im"><img loading="lazy" src="assets/thumb-sale.webp" alt="セールの旗と金の星コインのイラスト" width="1024" height="1024" /><span class="rank" aria-label="3位">3</span></div>
+        <div class="c-body">
+          <span class="c-date">2026-11-30 締切</span>
+          <h3>ハピタス ― 紹介キャンペーン 最大2,300P</h3>
+          <p>キャンペーンは2026年11月30日まで。内訳と条件は下のサービス一覧（ハピタス）をご覧ください。</p>
+          <div class="badges"><span class="badge data">掲載データ由来</span></div>
+          <a class="svc-link" href="#svc-hapitas">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-hapitas">詳細を開く</button>
+<div class="camp-panel" id="camp-hapitas" hidden>
+<p><b>特典の内訳（最大2,300P）：</b>新規登録＋メール認証＋3日連続ログインで100P／広告利用3,000pt以上が有効判定で1,000pt、5,000pt以上で追加400pt／新規登録者向けスタンプラリー最大500pt／ハピタススマート設定で300P（iOS限定）。1P＝1円、交換は300ptからです。</p>
+<p><b>参加方法：</b>紹介URLから登録するか、紹介コードを入力します。登録後48時間以内ならコードの後付けもできますが、キャンペーン対象にするには2026年11月30日 23:59までの紐づけ完了が必要です。広告利用分は2026年12月31日 23:59までに有効判定されることが条件です。</p>
+<p><b>付与時期：</b>登録・広告利用分は2027年1月中旬、スタンプラリー分は通帳記載日より1日程度、スマート設定分は1時間程度。キャンペーン終了後の通常紹介条件の固定額は、公式で未確認です。</p>
+<div class="acts"><a class="btn-go" href="https://hapitas.jp/appinvite?i=26164523" target="_blank" rel="noopener sponsored">ハピタス 公式へ</a></div>
+<p class="camp-src">出典：ハピタス公式特集・紹介案内／確認日：2026年11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-hapitas">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-olive-sukai">関連：同じ11月30日締切のSMBC Oliveの詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div>
+        </div>
+      </article>
+    </div>
+    <ol class="dl-list">
+      <li><span class="no" aria-hidden="true">4</span><div class="tx"><b><span class="dt">2026-11-30前後</span>サンポ ― 家事撮影の判定基準が切り替わります</b> <span class="badge official">公式確認</span><p>ヘッドマウント代サポートの判定基準が、11月30日提出分と12月1日以降で変わります。</p><a class="svc-link" href="#svc-sampo">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-sampo">詳細を開く</button>
+<div class="camp-panel" id="camp-sampo" hidden>
+<p><b>家事撮影スペシャルキャンペーン第1弾：</b>2026年11月7日開始。家事を一人称動画で撮影し、審査で承認された時間に応じてポイントが付与されます（承認1時間あたり1,000円分のサンポポイント、1人あたり最大100時間・10万円分まで）。対象は18歳以上・日本在住。ポイント付与は審査結果から原則5営業日以内。終了は、参加者全体の承認時間の合計が4,000時間に達し次第です。</p>
+<p><b>判定基準の切替：</b>ヘッドマウント代サポートの判定基準が、11月30日提出分と12月1日以降で変わります。</p>
+<p><b>紹介コード：</b>新規登録時に招待コードを入力すると、紹介された側・紹介した側の双方に4,000pt。コードは新規登録のときだけ入力できます。紹介URLはなく、アプリ内でコードを入力します。</p>
+
+<p class="camp-src">出典：サンポ公式ブログ・公式FAQ／確認日：2026年11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-sampo">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#svc-tokueru">関連サービス：トクエル（歩数アプリ）</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div></div></li>
+      <li><span class="no" aria-hidden="true">5</span><div class="tx"><b><span class="dt">2026-11-30 23:59</span>ワラウ ― じゃんけんちゃん ステップアップキャンペーン</b> <span class="badge official">公式確認</span><p>1日2回じゃんけんすると1日1ステップ進み、10日間で最大50コイン。エントリー必須です。</p><a class="svc-link" href="#svc-warau">サービスの詳細へ</a></div></li>
+      <li><span class="no" aria-hidden="true">6</span><div class="tx"><b><span class="dt">2026-11-30</span>ポケカツ ― ブラックフライデー</b> <span class="badge official">公式確認</span><p>期間は2026年11月23日〜11月30日。ミッションは11月30日23:59までです。</p><a class="svc-link" href="#svc-pokekatsu">サービスの詳細へ</a></div></li>
+      <li><span class="no" aria-hidden="true">7</span><div class="tx"><b><span class="dt">2026-11-30 23:59</span>エアウォレット ― QR・バーコード決済15%還元</b> <span class="badge official">公式確認</span><p>エントリーのうえ対象店舗でQR／バーコード決済すると、期間中の決済金額合計の15%を還元します（上限500円）。</p><a class="svc-link" href="#svc-airwallet">サービスの詳細へ</a></div></li>
+      <li><span class="no" aria-hidden="true">8</span><div class="tx"><b><span class="dt">2026-11-30</span>モッピー ― 友達紹介キャンペーン</b> <span class="badge official">公式確認</span><p>紹介で最大7,000P。登録締切は2026年11月30日です。</p><a class="svc-link" href="#svc-moppy">サービスの詳細へ</a></div></li>
+      <li><span class="no" aria-hidden="true">9</span><div class="tx"><b><span class="dt">2026-12-02 23:59</span>ワラウ ― Qoo10メガ割 第2弾</b> <span class="badge official">公式確認</span><p>最大1,840pt（条件の組み合わせで変わります）。先着1,380名で早期終了の場合があります。</p><a class="svc-link" href="#svc-warau">サービスの詳細へ</a></div></li>
+      <li><span class="no" aria-hidden="true">10</span><div class="tx"><b><span class="dt">2026-12-15</span>メルカリ ― 超メルカリ市 第五弾</b> <span class="badge official">公式確認</span><p>11月26日〜12月15日開催。土日のクーポン還元と出品の手数料還元が山場です。</p><a class="svc-link" href="#svc-mercari">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-mercari">詳細を開く</button>
+<div class="camp-panel" id="camp-mercari" hidden>
+<p><b>開催：</b>2026年11月26日 8:00〜12月15日 23:59（エントリー期間は11月19日 10:00〜12月13日 23:59。特典ごとに締切が異なるものがあります）。</p>
+<p><b>購入クーポン：</b>土日の3回（11/28〜29、12/05〜06、12/12〜13）に10%ポイント還元クーポン最大3枚、1枚につき最大400ポイント。対象は全カテゴリー（メルカリNFT、m departmentでは使用不可）。クーポンは1回の取引につき1枚のみで、購入時に選択が必要です。ポイント付与は取引完了後、有効期限は取引完了日を含めて14日目まで。</p>
+<p><b>販売手数料50%ポイント還元：</b>土日に新規出品し、売却期間内に売れると販売手数料の50%を還元。各回上限800ポイント、期間全体で2,400ポイントまで。新規会員登録から登録日を含めて7日以内に出品した商品は対象外です。</p>
+<p><b>配送料値引き：</b>期間中に購入された商品の発送が対象で、小型一律150円・大型一律750円、利用回数上限なし。複数の配送キャンペーンの値引きは併用できず、いずれか1つが自動適用されます。</p>
+<p><b>毎日くじ：</b>1日1回、1等10,000／2等1,000／3等100／4等10／5等1ポイント。付与時期は公式表記に差があります（プレスリリースでは「くじを引いた翌日午前9時に付与」、特設サイトでは「2日以内に順次付与」）。有効期間は付与から14日間です。</p>
+<p><b>あわせて：</b>ハピタス経由のメルカリ購入で0.5%還元もあります（ハピタス公式で確認）。超メルカリ市との重ね取りの公式明記は未確認です。</p>
+<p><b>紹介コード：</b>アプリをインストールして、登録時に招待コードを入力すると、招待した方・された方の双方に500円分。</p>
+<div class="acts"><a class="btn-go" href="https://link.jp.mercari.com/70tO/lpthbfqe" target="_blank" rel="noopener sponsored">メルカリ 公式へ</a></div>
+<p class="camp-src">出典：メルカリ公式／確認日：2026年11月28日（毎日くじの付与時期は公式の案内でご確認ください）</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-mercari">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#svc-hapitas">関連サービス：ハピタス（経由購入で0.5%還元）</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div></div></li>
+      <li><span class="no" aria-hidden="true">11</span><div class="tx"><b><span class="dt">2026-12-21</span>エアウォレット ― 新ラウンド</b> <span class="badge data">掲載データ由来</span><p>招待特典はCOIN+残高300円分。条件はサービス一覧（エアウォレット）をご覧ください。</p><a class="svc-link" href="#svc-airwallet">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-airwallet">詳細を開く</button>
+<div class="camp-panel" id="camp-airwallet" hidden>
+<p><b>特典：</b>招待コード入力で、招待する側・された側の双方にCOIN+残高300円分。加算は2027年1月下旬ごろ。COIN+残高は銀行口座へ手数料0円で出金できます。</p>
+<p><b>条件：</b>招待する側がキャンペーンにエントリーしていること、招待された側がリクルートID連携と本人確認を完了すること。招待される人として受け取れるのは1人1回のみ。招待する側の加算は最大100人までです。</p>
+<p><b>参加方法：</b>アプリで招待コードを入力します。入力を忘れた場合も、期間内ならアプリの「設定・アカウント」→「招待コード入力」から後付け入力ができます。対象外は、2026年11月24日 0:00より前に本人確認が完了している方への招待と、スマート口座開設アプリ経由でCOIN+アカウントを開設した方です。</p>
+<p><b>抽選：</b>10名以上招待した方の中から抽選で30名にCOIN+残高10万円（20名以上で当選確率5倍、30名以上で10倍）。</p>
+<p>紹介リンクはなく、アプリ内でコードを入力します。</p>
+
+<p class="camp-src">出典：リクルートID・ポイント公式（新ラウンド規約）／確認日：2026年11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-airwallet">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-mufg">関連：三菱UFJ銀行 COIN+企画の詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div></div></li>
+      <li><span class="no" aria-hidden="true">12</span><div class="tx"><b><span class="dt">2027-01-31</span>ワラウ ― キャンペーン期間の終了</b> <span class="badge data">掲載データ由来</span><p>紹介キャンペーンは2027年1月31日まで（個別条件は登録から60日以内に達成）。</p><a class="svc-link" href="#svc-warau">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-warau">詳細を開く</button>
+<div class="camp-panel" id="camp-warau" hidden>
+<p><b>特典の内訳（最大2,500pt）：</b>はじめての方限定500pt（紹介経由は初回ボーナスが通常300pt→500ptにアップ）／はじめてのお買い物500pt／アプリ広告最大500pt／あんしん保証1,000pt（あんしん保証対象広告3件以上承認・承認ポイント合計5,000pt以上で付与）。1pt＝1円、最低交換300ptからです。</p>
+<p><b>条件：</b>個別条件は登録から60日以内に達成します。紹介する側は、友達1人につき300pt（友達が登録後90日以内に広告利用で300pt以上獲得した場合）です。</p>
+<p><b>期限：</b>キャンペーンは2027年1月31日まで（あんしん保証の期間は2026年10月1日〜2027年1月31日）。なお、公式の紹介まとめでは「最大2,500pt」の会員登録期間が2026年10月1日〜11月30日と明記されており、12月以降の登録者向けに最大2,500ptの案内が公式に出ているかは未確認です。</p>
+<div class="acts"><a class="btn-go" href="https://www.warau.jp/friend/reg/bEs5" target="_blank" rel="noopener sponsored">ワラウ 公式へ</a></div>
+<p class="camp-src">出典：ワラウ公式（ログイン確認）／確認日：2026年11月25日・11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-warau">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-hapitas">関連：ハピタス紹介キャンペーンの詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div></div></li>
+      <li><span class="no" aria-hidden="true">13</span><div class="tx"><b><span class="dt">2027-03-31</span>三菱UFJ銀行 ― COIN+企画（エアウォレット関連）</b> <span class="badge official">公式確認</span><p>COIN+アカウント開設キャンペーンは2027年3月31日まで。初回チャージ企画は受付一時停止中です。</p><a class="svc-link" href="#svc-airwallet">サービスの詳細へ</a>
+<button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="camp-mufg">詳細を開く</button>
+<div class="camp-panel" id="camp-mufg" hidden>
+<p><b>COIN+アカウント開設キャンペーン：</b>2027年3月31日まで開催中です。</p>
+<p><b>三菱UFJ銀行からの初回チャージ企画：</b>企画期間2026年6月1日〜2027年3月31日。エントリーのうえ、エアウォレットアプリで三菱UFJ銀行口座から初回チャージした方が対象です（過去に同口座からチャージしたことがない方）。特典は初回チャージ額のみで判定され、3万円以上で5,000円相当／1万円〜3万円未満で2,000円相当／5千円〜1万円未満で1,000円相当のCOIN+残高。進呈は条件を満たした月の翌月末頃、1人1回限りです。</p>
+<p>リクルート主催の「エアウォレット チャージ企画」とは併用できません。2026年11月28日時点で、エントリー受付は一時停止中と公式に表示されています。</p>
+<p><b>関連する紹介コード：</b>エアウォレットの招待コード入力で双方にCOIN+残高300円分（新ラウンドは12月21日まで）。紹介リンクはなく、アプリ内でコードを入力します。</p>
+
+<p class="camp-src">出典：三菱UFJ銀行公式／確認日：2026年11月28日</p>
+<nav class="camp-links" aria-label="関連リンク"><a href="#svc-airwallet">サービスのカードへ</a><a href="#deadlines">締切が近い順</a><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a><a href="#camp-airwallet">関連：エアウォレット新ラウンドの詳細</a></nav>
+<p class="camp-code-note">紹介コードはサービスのカードでコピーできます</p>
+</div></div></li>
+    </ol>
+    <p class="dl-note">PayPayの友だち紹介特典は <b>終了日未定（定常）</b> のため、締切順のリストには入れていません。条件と手順はサービス一覧（PayPay）をご覧ください。</p>
+    <p class="dl-note"><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">締切・新着の速報はポイシグナルへ</a></p>
+
+    <!-- スマホ：サービス索引（全19件） -->
+    <div class="mobile-only">
+      <h2 class="band">サービス索引<span class="sub">全19サービス</span></h2>
+      <div class="idx-group" data-idx-group>
+        <h3>ポイントサイト</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb"><a href="#svc-freecash"><span class="nm">Freecash</span><span class="ds">ゲームやタスクで貯めるポイントサイト</span><span class="bn">ルーレット特典</span></a></li>
+          <li data-svc data-genre="point" data-name="ワラウ わらう warau bes7"><a href="#svc-warau"><span class="nm">ワラウ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,500pt</span></a></li>
+          <li data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv"><a href="#svc-hapitas"><span class="nm">ハピタス</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,300P</span></a></li>
+          <li data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123"><a href="#svc-moppy"><span class="nm">モッピー</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大7,000P</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>SNS・動画</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="sns" data-name="tiktok ティックトック 284097117"><a href="#svc-tiktok"><span class="nm">TikTok</span><span class="ds">動画を見る・投稿するSNS</span><span class="bn">最大6,000円分</span></a></li>
+          <li data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647"><a href="#svc-tiktok-lite"><span class="nm">TikTok Lite</span><span class="ds">軽量版の動画アプリ</span><span class="bn">1,400円分</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>決済・銀行・通信・フリマ</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile"><a href="#svc-rakuten-mobile"><span class="nm">楽天モバイル</span><span class="ds">携帯電話の通信サービス</span><span class="bn">最大13,000pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8"><a href="#svc-paypay"><span class="nm">PayPay</span><span class="ds">スマホ決済サービス</span><span class="bn">300pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377"><a href="#svc-olive"><span class="nm">SMBC Olive</span><span class="ds">三井住友銀行の口座・決済サービス</span><span class="bn">Vポイント1,000pt</span></a></li>
+          <li data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k"><a href="#svc-airwallet"><span class="nm">エアウォレット</span><span class="ds">送金・決済のウォレットアプリ</span><span class="live">開催中</span><span class="bn">300円分</span></a></li>
+          <li data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm"><a href="#svc-mercari"><span class="nm">メルカリ</span><span class="ds">フリマアプリ</span><span class="live">開催中</span><span class="bn">500円分</span></a></li>
+        </ul>
+      </div>
+      <div class="idx-group" data-idx-group>
+        <h3>アプリ・その他</h3>
+        <ul class="idx-list">
+          <li data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy"><a href="#svc-orikuji"><span class="nm">オリくじ</span><span class="ds">オンラインくじのサービス</span><span class="bn">500pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p"><a href="#svc-pokekatsu"><span class="nm">ポケカツ</span><span class="ds">ポケモンカードのオリパ・ガチャサービス</span><span class="live">開催中</span><span class="bn">初回チャージ割引</span></a></li>
+          <li data-svc data-genre="app" data-name="muse みゅーず wyka9y ai"><a href="#svc-muse"><span class="nm">Muse</span><span class="ds">AIチャットサービス</span><span class="bn">10億トークン</span></a></li>
+          <li data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数"><a href="#svc-sampo"><span class="nm">サンポ</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">4,000pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh"><a href="#svc-butamaru"><span class="nm">ぶたまる</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">500pt</span></a></li>
+          <li data-svc data-genre="app" data-name="ミラポイ みらぽい mirapoi p3cqwg3"><a href="#svc-mirapoi"><span class="nm">ミラポイ</span><span class="ds">予想で貯めるポイントサービス</span><span class="bn">400pt</span></a></li>
+          <li data-svc data-genre="app" data-name="トクエル とくえる tokueru 9459gj 歩数"><a href="#svc-tokueru"><span class="nm">トクエル</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">5,000ポイント</span></a></li>
+          <li data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n"><a href="#svc-dips"><span class="nm">dipsファーム</span><span class="ds">農園ゲームアプリ</span><span class="bn">水＋高級肥料</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- S07 ポイゲームクエストへの案内（特大枠・常時表示） -->
+    <section class="game-banner" aria-label="ポイゲームクエストへの案内">
+      <span class="gb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4.6c0 2-1.6 3.4-3.3 3.4-1 0-1.9-.5-2.6-1.3L14.5 14h-5l-1.6 1.7C7.2 16.5 6.3 17 5.3 17 3.6 17 2 15.6 2 13.6A4 4 0 0 1 6 9z"/><path d="M7 12v4M5 14h4"/><circle cx="16.5" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.5" cy="15" r=".6" fill="currentColor"/></svg></span>
+      <div class="gb-tx">
+        <h2>ゲームでポイ活・攻略を探すならポイゲームクエストへ</h2>
+        <p>ゲーム案件とゲーム別の攻略は、専門サイト「ポイゲームクエスト」でまとめています。ポイナビアは全体の玄関として、こちらへご案内します。</p>
+      </div>
+      <a class="gb-btn" href="https://mea-poikatsu.github.io/poigamequest/" target="_blank" rel="noopener">ポイゲームクエストへ →</a>
+      <div class="gb-links"><a href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener">ゲームの実績・記録はポイレコードへ</a><a href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener">体験談はポイリンカへ</a></div>
+    </section>
+
+    <!-- サービス一覧 -->
+    <h2 class="band" id="services">サービス一覧<span class="sub">登録済み19サービス全件 ― コードはタップでコピーできます</span></h2>
+    <p class="svc-disclosure">この一覧の紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</p>
+
+    <h3 class="svc-genre svc-genre-bar" id="genre-point" data-genre-head="point"><span class="sg-name">ポイントサイト</span><span class="sg-meta"><span class="sg-count">4件</span><button type="button" class="sg-list-btn" data-genre-list="point">一覧 ＞</button></span></h3>
+    <p class="genre-guide">このジャンルの話題：<a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比較はポイクラベ</a>／<a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証はポイシラベ</a></p>
+    <div class="svc-list">
+      <article class="svc" id="svc-freecash" data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-freecash.png" alt="" width="180" height="180" /></div><div class="s-top"><h3>Freecash</h3></div></div>
+        <p class="s-benefit">毎日のルーレットで無条件ボーナス</p>
+        <p class="s-cond">スマホで簡単に始められる／毎日のルーレットで無条件ボーナス／ゲームにログインするだけでもらえる報酬／高額案件が沢山。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="3BQLXB"><code>3BQLXB</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://freecash.com/r/3BQLXB" target="_blank" rel="noopener sponsored">Freecash 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-warau" data-svc data-genre="point" data-name="ワラウ わらう warau bes7">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-warau.png" alt="" width="1345" height="942" /></div><div class="s-top"><h3>ワラウ</h3></div></div>
+        <p class="s-benefit">最大2,500pt</p>
+        <p class="s-cond">1pt＝1円、最低交換300ptから。紹介経由なら初回ボーナスが300pt→500ptにアップ。最大2,500ptの内訳：はじめての方限定500pt＋はじめてのお買い物500pt＋アプリ広告最大500pt＋あんしん保証1,000pt。ワラウコインは別物で10コイン＝1pt。ポイントの有効期限は最終獲得から1年。※紹介コード（bEs7）と紹介URLの末尾（bEs5）が違うのが正しい表記です。</p>
+        <p class="s-camp">開催中：Qoo10メガ割 最大1,840pt（12月2日まで）</p>
+        <p class="s-meta">期限：<b>キャンペーンは2027年1月31日まで</b>（個別条件は登録から60日以内に達成）｜確認日：2026年11月25日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="bEs7"><code>bEs7</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://www.warau.jp/friend/reg/bEs5" target="_blank" rel="noopener sponsored">ワラウ 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-hapitas" data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv">
+        <div class="svc-head"><div class="svc-media svc-media--hapitas" aria-hidden="true"><img loading="lazy" src="assets/logo-hapitas.png" alt="" width="200" height="200" /></div><div class="s-top"><h3>ハピタス</h3><span class="badge deadline">11/30まで</span></div></div>
+        <p class="s-benefit">最大2,300P</p>
+        <p class="s-cond">新規登録＋メール認証＋3日連続ログインで100P／広告利用3,000pt以上で1,000pt、5,000pt以上で追加400pt（広告利用分は計最大1,400pt）／新規登録者向けスタンプラリー最大500pt／スマート設定で300P。利用した広告が2026年12月31日 23:59までに有効判定されることが条件。1P＝1円、交換は300ptから。紹介URLから登録すればコード入力は不要です。</p>
+        <p class="s-meta">期限：<b>キャンペーンは2026年11月30日まで</b>｜確認日：2026年11月23日（内訳は2026年11月27日確認）</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="INXAHV"><code>INXAHV</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://hapitas.jp/appinvite?i=26164523" target="_blank" rel="noopener sponsored">ハピタス 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-moppy" data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-moppy.png" alt="" width="1696" height="370" /></div><div class="s-top"><h3>モッピー</h3></div></div>
+        <p class="s-benefit">最大7,000P</p>
+        <p class="s-cond">対象広告5,000P以上の承認で紹介特典＋2,000P。達成期限は入会月の翌々月末まで。</p>
+        <p class="s-camp">友達紹介キャンペーン実施中（登録は11月30日まで）</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月23日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="7xaGA123"><code>7xaGA123</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://pc.moppy.jp/entry/invite.php?invite=7xaGA123" target="_blank" rel="noopener sponsored">モッピー 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+    </div>
+
+    <h3 class="svc-genre svc-genre-bar" id="genre-sns" data-genre-head="sns"><span class="sg-name">SNS・動画</span><span class="sg-meta"><span class="sg-count">2件</span><button type="button" class="sg-list-btn" data-genre-list="sns">一覧 ＞</button></span></h3>
+    <p class="genre-guide">このジャンルの話題：<a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">速報はポイシグナル</a></p>
+    <div class="svc-list">
+      <article class="svc" id="svc-tiktok" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-tiktok.jpg" alt="" width="512" height="512" /></div><div class="s-top"><h3>TikTok</h3></div></div>
+        <p class="s-benefit">最大6,000円分</p>
+        <p class="s-cond">新規登録＋条件達成で最大6,000円分の報酬獲得チャンス。登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開いてください。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="284097117"><code>284097117</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://www.tiktok.com/d/2/ZS9f73DUaTHEE-3fczb/" target="_blank" rel="noopener sponsored">TikTok 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-tiktok-lite" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-tiktok-lite.jpg" alt="" width="512" height="512" /></div><div class="s-top"><h3>TikTok Lite</h3></div></div>
+        <p class="s-benefit">1,400円分</p>
+        <p class="s-cond">新規登録で1,400円分の報酬獲得チャンス。登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開いてください。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="890270647"><code>890270647</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://lite.tiktok.com/t/ZS9f73unLbRXS-wsJMe/" target="_blank" rel="noopener sponsored">TikTok Lite 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+    </div>
+
+    <h3 class="svc-genre svc-genre-bar" id="genre-pay" data-genre-head="pay"><span class="sg-name">決済・銀行・通信・フリマ</span><span class="sg-meta"><span class="sg-count">5件</span><button type="button" class="sg-list-btn" data-genre-list="pay">一覧 ＞</button></span></h3>
+    <p class="genre-guide">このジャンルの話題：<a href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener">コード検索はコードミッケ</a>／<a href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener">記録はポイレコード</a></p>
+    <div class="svc-list">
+      <article class="svc" id="svc-rakuten-mobile" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><span class="svc-media-ph">情報提供待ち</span><img loading="lazy" src="assets/svc-rakuten-mobile.webp" alt="" width="236" height="112" /></div><div class="s-top"><h3>楽天モバイル</h3></div></div>
+        <p class="s-benefit">最大13,000pt（乗り換え）／12,000pt（新規）</p>
+        <p class="s-cond">初めてお申し込みされる方限定。紹介リンクから楽天IDでログインし、翌々月末日までに申し込み、利用開始後にRakuten Linkアプリから発信通話。ポイントは期間限定・6か月有効・3回分割で付与されます。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日｜コードなし・リンク型</p>
+        <div class="acts"><a class="btn-go" href="https://r10.to/hgZk3d" target="_blank" rel="noopener sponsored">楽天モバイル 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-paypay" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-paypay.png" alt="" width="450" height="450" /></div><div class="s-top"><h3>PayPay</h3></div></div>
+        <p class="s-benefit">300pt</p>
+        <p class="s-cond">紹介コード入力と1,000円以上の決済で300pt。コード入力と決済はどちらも新規登録から60日以内（期限は登録日時の59日23時間59分後）。手順は下の「PayPay ― 公式3ステップ」をご覧ください。</p>
+        <button class="detail-toggle camp-toggle" type="button" data-camp-toggle aria-expanded="false" aria-controls="paypay-steps">PayPay ― 公式3ステップ</button>
+        <div class="camp-panel" id="paypay-steps" hidden>
+    <ol class="steps">
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>リンクからアプリを入手し、登録画面で紹介コードを入力</b>上のPayPayの紹介リンクからアプリを入手し、新規登録画面で紹介コードを入力します。</div></li>
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>SMS認証コードで登録を完了</b>届いたSMS認証コードを入力して登録を完了します。</div></li>
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>60日以内に1回1,000円以上の決済</b>コード登録を確認してから、60日以内に1回で1,000円以上の決済をすると300ptが付与されます。</div></li>
+    </ol>
+    <p class="mini-note">コードを忘れても、登録後60日以内ならアプリ「アカウント → 友だち紹介特典 → 紹介を受けた方」から後入力できます。出典：PayPay公式「友だち紹介特典」／確認日：2026年11月28日。</p>
+        </div>
+        <p class="s-meta">期限：なし（終了日未定・定常）｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="02-49XLFP8"><code>02-49XLFP8</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://s.paypay.ne.jp/5HWsZW" target="_blank" rel="noopener sponsored">PayPay 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-olive" data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-olive.png" alt="" width="856" height="256" /></div><div class="s-top"><h3>SMBC Olive（三井住友銀行）</h3><span class="badge deadline">関連企画 11/30まで</span></div></div>
+        <p class="s-benefit">Vポイント1,000pt</p>
+        <p class="s-cond">紹介コードを入力してエントリー／Oliveアカウントを契約し、契約日の翌月末時点で残高10,000円以上。増額分の扱いは上の「特集」をご覧ください。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="FF89103-3439377"><code>FF89103-3439377</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://www.smbc.co.jp/kojin/redirect/referral04/index.html" target="_blank" rel="noopener sponsored">SMBC Olive 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-airwallet" data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-coinplus.png" alt="" width="680" height="246" /></div><div class="s-top"><h3>エアウォレット</h3></div></div>
+        <p class="s-benefit">COIN+残高300円分</p>
+        <p class="s-cond">招待する側がキャンペーンにエントリーしていること／招待された側がリクルートID連携と本人確認を完了することが条件です。</p>
+        <p class="s-camp">QR・バーコード決済15%還元も実施中（11月30日まで・上限500円）</p>
+        <p class="s-meta">期限：<b>新ラウンドは2026年12月21日まで</b>｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="6nzih9k"><code>6nzih9k</code><span class="copy-label">コピー</span></button></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-mercari" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-mercari.png" alt="" width="1108" height="310" /></div><div class="s-top"><h3>メルカリ</h3></div></div>
+        <p class="s-benefit">500円分</p>
+        <p class="s-cond">アプリをインストールして、登録時に招待コードを入力。「超メルカリ市 第五弾」は12月15日まで開催中です。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="HKRDNM"><code>HKRDNM</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://link.jp.mercari.com/70tO/lpthbfqe" target="_blank" rel="noopener sponsored">メルカリ 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+    </div>
+
+    <h3 class="svc-genre svc-genre-bar" id="genre-app" data-genre-head="app"><span class="sg-name">アプリ・その他</span><span class="sg-meta"><span class="sg-count">8件</span><button type="button" class="sg-list-btn" data-genre-list="app">一覧 ＞</button></span></h3>
+    <p class="genre-guide">このジャンルの話題：<a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方はポイラニア</a>／<a href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener">体験談はポイリンカ</a></p>
+    <div class="svc-list">
+      <article class="svc" id="svc-orikuji" data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-orikuji.png" alt="" width="650" height="175" /></div><div class="s-top"><h3>オリくじ</h3></div></div>
+        <p class="s-benefit">500pt</p>
+        <p class="s-cond">新規登録後24時間以内に招待コードを入力すると500pt。ショップで購入すると追加で引ける特典あり。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="AZ3pOY"><code>AZ3pOY</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://bit.ly/4fEUA8S" target="_blank" rel="noopener sponsored">オリくじ 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-pokekatsu" data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-pokekatsu.png" alt="" width="128" height="128" /></div><div class="s-top"><h3>ポケカツ</h3></div></div>
+        <p class="s-benefit">初回チャージ割引</p>
+        <p class="s-cond">登録は無料／7日間ガチャ実施中。割引率の数字は公式確認中のため表示していません。紹介URLはなく、登録画面でコードを入力します。</p>
+        <p class="s-camp">ブラックフライデー開催中（11月30日まで）</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月23日｜URLなし</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="2BGZ325P"><code>2BGZ325P</code><span class="copy-label">コピー</span></button></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-muse" data-svc data-genre="app" data-name="muse みゅーず wyka9y ai">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-muse.png" alt="" width="1600" height="1600" /></div><div class="s-top"><h3>Muse</h3></div></div>
+        <p class="s-benefit">10億Museトークン</p>
+        <p class="s-cond">参加後48時間以内に、設定で招待コードを入力。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="WYKA9Y"><code>WYKA9Y</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://muse.ai/join" target="_blank" rel="noopener sponsored">Muse 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-sampo" data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-sampo.png" alt="" width="1368" height="422" /></div><div class="s-top"><h3>サンポ</h3></div></div>
+        <p class="s-benefit">4,000pt</p>
+        <p class="s-cond">招待コード入力で4,000pt。1,000歩ごとに宝箱。交換は33,000ptからPayPay・楽天ポイント・Amazonギフト券など。紹介URLはなく、アプリ内でコードを入力します。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日｜URLなし</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="GTKZ6E"><code>GTKZ6E</code><span class="copy-label">コピー</span></button></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-butamaru" data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-butamaru.webp" alt="" width="1876" height="1876" /></div><div class="s-top"><h3>ぶたまる</h3></div></div>
+        <p class="s-benefit">500pt</p>
+        <p class="s-cond">招待コード入力＋ブタップ10回＋アカウント作成で500pt。交換は3,000ptから13種類。紹介コードは初回起動時のみ入力できるとされています。アプリを初めて開く前にコードを用意してください（確認中）。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="JUTN9FH"><code>JUTN9FH</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://app.moneypig.gy/friend_code?friend_code=JUTN9FH" target="_blank" rel="noopener sponsored">ぶたまる 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-mirapoi" data-svc data-genre="app" data-name="ミラポイ みらぽい mirapoi p3cqwg3">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-mirapoi.webp" alt="" width="411" height="156" /></div><div class="s-top"><h3>ミラポイ</h3></div></div>
+        <p class="s-benefit">招待コード入力で400ptゲット</p>
+        <p class="s-cond">招待コードは登録時に入力。登録時に100ptの入会ボーナス。予想的中でコインが貯まり、300コインからAmazonギフトカード・PayPayなどに交換できます。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月25日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="P3CQCWG3"><code>P3CQCWG3</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://mirapoi.go.link?adj_t=2582zjy0&amp;adj_deep_link=mirapoi%3A%2F%2Fref%3Fcode%3DP3CQCWG3&amp;adj_fallback=https%3A%2F%2Fmirapoi.jp%2F%3Fref%3DP3CQCWG3&amp;adj_redirect_macos=https%3A%2F%2Fmirapoi.jp%2F%3Fref%3DP3CQCWG3" target="_blank" rel="noopener sponsored">ミラポイ 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-tokueru" data-svc data-genre="app" data-name="トクエル とくえる tokueru 9459gj 歩数">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-tokueru.jpg" alt="" width="512" height="512" /></div><div class="s-top"><h3>トクエル</h3></div></div>
+        <p class="s-benefit">5,000ポイント</p>
+        <p class="s-cond">登録時に招待コードを入力すると5,000ポイント。18歳以上が対象。交換先はPayPayポイント・Amazonギフトカードなど。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="9459GJ"><code>9459GJ</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://tokueru.jp/invitations/9459GJ" target="_blank" rel="noopener sponsored">トクエル 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+      <article class="svc" id="svc-dips" data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n">
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/logo-dips.jpg" alt="" width="512" height="512" /></div><div class="s-top"><h3>dipsファーム</h3></div></div>
+        <p class="s-benefit">水1,000g＋高級肥料10個</p>
+        <p class="s-cond">メア特別コード（インフルエンサーコード）MEAPOIを登録から24時間以内に入力すると、水1,000g＋高級肥料10個。友達招待コード9RNR7Nを入力すると高級肥料5個。2つのコードは入力欄が別で、両方入力すると特典が両方もらえます。24時間以内の期限はMEAPOI側のみです。</p>
+        <p class="s-meta">期限：なし｜確認日：2026年11月24日｜コードは2つ併記</p>
+        <div class="acts"><button class="btn-copy" type="button" data-copy="MEAPOI"><code>MEAPOI</code><span class="copy-label">コピー</span></button><button class="btn-copy" type="button" data-copy="9RNR7N"><code>9RNR7N</code><span class="copy-label">コピー</span></button><a class="btn-go" href="https://dips.underduck.io/farm/invite" target="_blank" rel="noopener sponsored">dipsファーム 公式へ</a></div>
+              <nav class="rel-links" aria-label="関連リンク"><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">比べる</a><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">検証を見る</a><a href="#deadlines">締切</a><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">始め方</a></nav>
+      </article>
+    </div>
+    <p class="copy-msg" id="svcCopyMsg" role="status"></p>
+    <div class="empty" id="searchEmpty">
+      <img loading="lazy" src="assets/icon.webp" alt="" width="640" height="640" />
+      <p>見つかりませんでした。サービス名か紹介コードで探してみてください。</p>
+    </div>
+
+    <!-- 公式からの更新 -->
+    <h2 class="band" id="updates">公式からの更新<span class="sub">出典と確認日は各項目の同じ位置に表示しています</span></h2>
+    <ul class="upd-list">
+      <li><img loading="lazy" src="assets/thumb-flea.webp" alt="段ボール箱と出品物のイラスト" width="1024" height="1024" /><div class="u-tx"><h3>メルカリ「超メルカリ市 第五弾」開催中</h3><p>11月26日〜12月15日。土日10％ポイント還元クーポン、出品の販売手数料50％分ポイント還元など4大キャンペーン（エントリー制）。</p><p class="u-src">出典：メルカリ公式発表／確認日：2026年11月28日</p><a class="u-link" href="#svc-mercari">サービスの詳細へ</a></div></li>
+      <li><img loading="lazy" src="assets/thumb-walk.webp" alt="歩数の道とスニーカーのイラスト" width="1024" height="1024" /><div class="u-tx"><h3>サンポ「家事撮影スペシャルキャンペーン」</h3><p>家事を一人称動画で撮影し、審査で承認された時間に応じてポイント付与。判定基準の切替は「締切が近い順」をご覧ください。</p><p class="u-src">出典：サンポ公式ブログ／確認日：2026年11月28日</p><a class="u-link" href="#svc-sampo">サービスの詳細へ</a></div></li>
+      <li><img loading="lazy" src="assets/thumb-pay.webp" alt="スマホ決済と金の星コインのイラスト" width="1024" height="1024" /><div class="u-tx"><h3>PayPay「U18応援で上乗せ、合計500pt」</h3><p>12〜18歳の方は、通常条件に加えて本人確認を完了すると200ptが上乗せされ、合計500ptになります。</p><p class="u-src">出典：PayPay公式／確認日：2026年11月28日</p><a class="u-link" href="#svc-paypay">サービスの詳細へ</a></div></li>
+      <li><img loading="lazy" src="assets/thumb-news.webp" alt="メガホンと金の星コインのイラスト" width="1024" height="1024" /><div class="u-tx"><h3>三菱UFJ銀行「COIN+企画（〜2027年3月31日）」</h3><p>COIN+アカウント開設キャンペーン実施中。初回チャージ企画は受付一時停止中と公式に表示されています。</p><p class="u-src">出典：三菱UFJ銀行公式／確認日：2026年11月28日</p><a class="u-link" href="#svc-airwallet">サービスの詳細へ</a></div></li>
+      <li><img loading="lazy" src="assets/thumb-warau.webp" alt="紺色の買い物袋から金の星コインがあふれるイラスト" width="1600" height="1600" /><div class="u-tx"><h3>ワラウ「最大2,500円分のキャンペーン実施中」</h3><p>公式メディアで、新規登録後に条件達成すると最大2,500円分のポイントがもらえるキャンペーンの実施中が案内されています。</p><p class="u-src">出典：ワラウ公式メディア／確認日：2026年11月28日</p><a class="u-link" href="#svc-warau">サービスの詳細へ</a></div></li>
+    </ul>
+
+    <div class="ad-slot ad-center" aria-label="広告">
+      <p class="ad-label">広告</p>
+      <div class="ad-frame wide" aria-hidden="true">広告枠</div>
+    </div>
+
+    <!-- 始め方（収納式・初期は畳んだ状態） -->
+    <h2 class="band fold-head" id="start"><button class="fold-toggle" type="button" data-fold-toggle aria-expanded="false" aria-controls="startPanel"><span class="fold-tx">始め方<span class="sub">ポイ活の始め方の共通の流れです。サービスごとの具体的な手順は、各サービスの詳細（サービス一覧のカード）をご覧ください</span></span><svg class="fold-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h2>
+    <div class="fold-panel" id="startPanel" hidden>
+    <ol class="steps">
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>サービス一覧から始めるサービスを選ぶ</b></div></li>
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>サービスのカードの紹介リンク（公式）から登録する</b></div></li>
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>登録画面で紹介コードを入力する（コードはカードでタップしてコピーできます）</b></div></li>
+      <li><span class="no" aria-hidden="true"></span><div class="tx"><b>各サービスの条件（利用・購入・残高など）を期限までに達成する</b></div></li>
+    </ol>
+    <div class="start-links">
+      <a class="btn-sub" href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">詳しい始め方・登録手順・期限管理のコツはポイラニア（学び・始め方ガイド）へ</a>
+      <a class="btn-sub" href="#services">サービスごとの手順はサービス一覧のカードへ</a>
+    </div>
+    </div>
+
+    <!-- 早見表（収納式・初期は畳んだ状態） -->
+    <h2 class="band fold-head"><button class="fold-toggle" type="button" data-fold-toggle aria-expanded="false" aria-controls="quickPanel"><span class="fold-tx">早見表<span class="sub">交換レート・有効期限・最低交換額（公式確認分のみ）</span></span><svg class="fold-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h2>
+    <div class="fold-panel" id="quickPanel" hidden>
+    <div class="tbl-wrap">
+      <table class="quick">
+        <thead><tr><th scope="col">サービス</th><th scope="col">交換レート</th><th scope="col">ポイント有効期限</th><th scope="col">最低交換額</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="#svc-moppy">モッピー</a></th><td data-label="交換レート">1P＝1円相当</td><td data-label="ポイント有効期限">180日（獲得で延長）</td><td data-label="最低交換額">銀行300P〜</td></tr>
+          <tr><th scope="row"><a href="#svc-hapitas">ハピタス</a></th><td data-label="交換レート">1pt＝1円相当</td><td data-label="ポイント有効期限">180日（獲得とログイン）</td><td data-label="最低交換額">Amazonギフトカード490pt〜</td></tr>
+          <tr><th scope="row"><a href="#svc-warau">ワラウ</a></th><td data-label="交換レート">1pt＝1円相当（原則）</td><td data-label="ポイント有効期限">1年（獲得で延長）</td><td data-label="最低交換額">PayPayマネーライト315pt〜</td></tr>
+          <tr><th scope="row"><a href="#svc-sampo">サンポ</a></th><td data-label="交換レート">110pt＝1 JPYC</td><td data-label="ポイント有効期限">獲得活動が180日間ないと失効</td><td data-label="最低交換額">33,000pt〜</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mini-note">出典：モッピー公式「ポイ活ラボ」比較表（2026年9〜10月時点の公式明記）／サンポ公式ブログ。確認日：2026年11月28日。他のサービスは公式で確認でき次第追加します。</p>
+    <p class="quick-method-line">早見の並べ方と分け方は、右の「自社在庫の早見」とポイクラベをご覧ください。</p>
+    </div>
+
+    <!-- ジャンル別案内（収納式・初期は畳んだ状態） -->
+    <h2 class="band" id="guide">ジャンル別案内<span class="sub">専門の内容は姉妹サイトが担当します</span></h2>
+    <div id="guidePanelMain">
+    <div class="guide-grid">
+      <a class="guide" data-svc data-genre="guide" data-name="ポイシラベ ぽいしらべ poishirabe 評価 レビュー 検証" href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 2.1 3.2-.4 1 3.1 3 1.3-1.2 3 1.2 3-3 1.3-1 3.1-3.2-.4L12 21l-2.5-2.1-3.2.4-1-3.1-3-1.3L3.5 12 2.3 9l3-1.3 1-3.1 3.2.4z"/><path d="M9 12l2 2 4-4.5"/></svg></span><span class="g-tx"><b>ポイシラベ ― 評価・レビュー</b><span>特典が本当に付くか、条件の落とし穴を実登録で検証しています。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイクラベ ぽいくらべ poikurabe 比較 ランキング" href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><span class="g-tx"><b>ポイクラベ ― 比較・ランキング</b><span>「どの入口が得か」を数字で比べたい時は比較専門のこちらへ。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="コードミッケ こーどみっけ codemikke コード検索" href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><span class="g-tx"><b>コードミッケ ― コード検索</b><span>サービス名から招待コードを検索できる専門サイトです。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイシグナル ぽいしぐなる poisignal 速報 締切 新着" href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M19.1 4.9a10 10 0 0 1 0 14.2"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span><span class="g-tx"><b>ポイシグナル ― 締切・新着の速報</b><span>キャンペーンの開始・終了や条件変更の速報はこちらで。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイラニア ぽいらにあ poilearnia 学び 始め方" href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span class="g-tx"><b>ポイラニア ― 学び・始め方</b><span>ポイ活の始め方・登録手順・期限管理のコツを順番に学べます。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイゲームクエスト ぽいげーむくえすと poigamequest ゲーム 攻略" href="https://mea-poikatsu.github.io/poigamequest/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4.6c0 2-1.6 3.4-3.3 3.4-1 0-1.9-.5-2.6-1.3L14.5 14h-5l-1.6 1.7C7.2 16.5 6.3 17 5.3 17 3.6 17 2 15.6 2 13.6A4 4 0 0 1 6 9z"/><path d="M7 12v4M5 14h4"/><circle cx="16.5" cy="12.5" r=".6" fill="currentColor"/><circle cx="18.5" cy="15" r=".6" fill="currentColor"/></svg></span><span class="g-tx"><b>ポイゲームクエスト ― ゲーム攻略</b><span>ゲーム案件・ゲーム別の攻略は専門サイトへ。ポイナビアにはゲームの中身は作りません。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイレコード ぽいれこーど poirecord 記録 実績" href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg></span><span class="g-tx"><b>ポイレコード ― 記録・実績</b><span>特典の付与結果や日別のお得実績などの記録はこちらに残しています。</span></span><span class="g-arr">→</span></a>
+      <a class="guide" data-svc data-genre="guide" data-name="ポイリンカ ぽいりんか poilinka クチコミ 掲示板" href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span class="g-tx"><b>ポイリンカ ― クチコミ掲示板</b><span>「対象外になった」「こうすれば取れた」などの体験談は掲示板で読めます。</span></span><span class="g-arr">→</span></a>
+    </div>
+    </div>
+  </main>
+
+  <!-- 右カラム -->
+  <aside class="col-right" aria-label="補助情報">
+    <div class="side">
+      <section class="side-sec">
+        <h2 class="band">締切カレンダー</h2>
+        <ul class="mini-list">
+          <li><span class="dt">11/30</span><a href="#camp-olive-sukai">SMBC Olive 増額・ローソン第六弾</a></li>
+          <li><span class="dt">11/30</span><a href="#camp-hapitas">ハピタス紹介キャンペーン</a></li>
+          <li><span class="dt">11/30前後</span><a href="#camp-sampo">サンポ家事撮影の判定基準切替</a></li>
+          <li><span class="dt">12/15</span><a href="#camp-mercari">メルカリ 超メルカリ市 第五弾</a></li>
+          <li><span class="dt">12/21</span><a href="#camp-airwallet">エアウォレット新ラウンド</a></li>
+          <li><span class="dt">2027/1/31</span><a href="#camp-warau">ワラウ キャンペーン</a></li>
+          <li><span class="dt">2027/3/31</span><a href="#camp-mufg">三菱UFJ銀行 COIN+企画</a></li>
+        </ul>
+      </section>
+      <section class="side-sec">
+        <h2 class="band">自社在庫の早見<span class="sub">登録済み19サービスの特典が高い順</span></h2>
+        <div class="method-note"><p>この早見は、登録済み19サービスの紹介特典について、招待される側が得る額の大きさの順に並べたものです。額だけでは決めず、条件の軽さ・締切までの日数・併用できるか・公式で確認できているかをあわせて見ています。詳しい分け方（S／A／B／C の基準とサービスごとの評価）は、比較専門のポイクラベでご覧ください。</p><a class="btn-sub" href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">早見の分け方を見る（ポイクラベ）</a></div>
+        <div class="bars">
+          <div class="bar-row"><div class="bar-name"><a href="#svc-rakuten-mobile">1位：楽天モバイル</a></div><div class="bar-line"><div class="bar-track"><div class="bar-fill top" style="width:100%"></div></div><div class="bar-val">最大13,000pt</div></div><div class="bar-note">確認日：2026年11月24日</div></div>
+          <div class="bar-row"><div class="bar-name"><a href="#svc-moppy">2位：モッピー</a></div><div class="bar-line"><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><div class="bar-val">最大7,000P</div></div><div class="bar-note">確認日：2026年11月23日</div></div>
+          <div class="bar-row"><div class="bar-name"><a href="#svc-tiktok">3位：TikTok</a></div><div class="bar-line"><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div><div class="bar-val">最大6,000円分</div></div><div class="bar-note">確認日：2026年11月24日</div></div>
+          <div class="bar-row"><div class="bar-name"><a href="#svc-tokueru">4位：トクエル</a></div><div class="bar-line"><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><div class="bar-val">5,000ポイント</div></div><div class="bar-note">確認日：2026年11月24日</div></div>
+          <div class="bar-row"><div class="bar-name"><a href="#svc-sampo">5位：サンポ</a></div><div class="bar-line"><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div><div class="bar-val">4,000pt</div></div><div class="bar-note">確認日：2026年11月24日</div></div>
+        </div>
+      </section>
+      <div class="ad-slot" aria-label="広告">
+        <p class="ad-label">広告</p>
+        <div class="ad-frame" aria-hidden="true">広告枠</div>
+      </div>
+      <section class="side-sec" id="news">
+        <h2 class="band">お知らせ</h2>
+        <ul class="news-list">
+          <li><span class="nd">2026-11-28</span><span class="badge new">NEW</span> サイトをポイナビアとして作り直しました <a href="#guide">ジャンル別案内へ</a></li>
+          <li><span class="nd">2026-11-28</span>ハピタス紹介キャンペーンは11月30日まで <a href="#svc-hapitas">サービスの詳細へ</a>／<a href="#deadlines">締切を見る</a></li>
+          <li><span class="nd">2026-11-28</span>エアウォレット新ラウンドは12月21日まで <a href="#svc-airwallet">サービスの詳細へ</a></li>
+        </ul>
+      </section>
+    </div>
+  </aside>
+</div>
+
+<!-- ニュースレター登録カード（ページ末尾・フッター直前） -->
+<div class="newsletter-wrap">
+  <section class="newsletter" aria-label="週1回の無料ニュースレター">
+    <div class="nl-tx">
+      <h2>週1回の無料ニュースレター</h2>
+      <p>締切が近いキャンペーンや新着のお得情報を、週1回まとめてメールでお届けします。</p>
+      <form class="nl-form" id="nlForm">
+        <label for="nlEmail">メールアドレス</label>
+        <input type="email" id="nlEmail" name="email" placeholder="メールアドレス" autocomplete="email" required />
+        <button class="nl-btn" type="submit">登録する</button>
+      </form>
+      <p class="nl-msg" id="nlMsg" role="status"></p>
+    </div>
+    <img class="nl-motif" loading="lazy" src="assets/side-coin-motif.png" alt="" width="1307" height="1117" />
+  </section>
+</div>
+
+<!-- 運営についてカード（案② 案内ページ形・ページ末尾） -->
+<div class="about-wrap">
+  <section class="about-card" id="about" aria-label="運営について">
+    <div class="about-head">運営について</div>
+    <div class="about-body">
+      <p><span class="who">ポイナビアは、MEAグループが運営するポイ活の入口ポータルです。</span></p>
+      <p>ポイントサイトやキャンペーンのお得な情報を集めて、はじめての方でも迷わず選べるように整理してお届けしています。比較・コード検索・攻略など、ジャンルごとに特化した姉妹サイトとあわせてご利用ください。</p>
+      <div class="about-links">
+        <a href="https://mea-poikatsu.github.io/poinavia/contact/" target="_blank" rel="noopener">お問い合わせはこちら <span class="arr">›</span><small>ご意見・情報提供・掲載のご相談を受け付けています</small></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="in">
+    <div class="foot-cols">
+      <div>
+        <h3>サポート</h3>
+        <ul>
+          <li><a href="#services">サービス一覧（19サービス）</a></li>
+          <li><a href="#deadlines">締切が近い順</a></li>
+          <li><a href="#updates">公式からの更新</a></li>
+          <li><a href="#news">お知らせ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>運営者情報</h3>
+        <ul>
+          <li><a href="#about">運営について</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poinavia/contact/" target="_blank" rel="noopener">お問い合わせ</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poinavia/" target="_blank" rel="noopener">ポイナビア（総合案内）</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">ポイシグナル（速報）</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">ポイラニア（学び・始め方）</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener">ポイリンカ（掲示板）</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 id="foot-index">完全索引（19サービス＋姉妹8サイト）</h3>
+        <ul class="foot-index">
+          <li><a href="#svc-freecash">Freecash</a></li>
+          <li><a href="#svc-warau">ワラウ</a></li>
+          <li><a href="#svc-hapitas">ハピタス</a></li>
+          <li><a href="#svc-moppy">モッピー</a></li>
+          <li><a href="#svc-tiktok">TikTok</a></li>
+          <li><a href="#svc-tiktok-lite">TikTok Lite</a></li>
+          <li><a href="#svc-rakuten-mobile">楽天モバイル</a></li>
+          <li><a href="#svc-paypay">PayPay</a></li>
+          <li><a href="#svc-olive">SMBC Olive</a></li>
+          <li><a href="#svc-airwallet">エアウォレット</a></li>
+          <li><a href="#svc-mercari">メルカリ</a></li>
+          <li><a href="#svc-orikuji">オリくじ</a></li>
+          <li><a href="#svc-pokekatsu">ポケカツ</a></li>
+          <li><a href="#svc-muse">Muse</a></li>
+          <li><a href="#svc-sampo">サンポ</a></li>
+          <li><a href="#svc-butamaru">ぶたまる</a></li>
+          <li><a href="#svc-mirapoi">ミラポイ</a></li>
+          <li><a href="#svc-tokueru">トクエル</a></li>
+          <li><a href="#svc-dips">dipsファーム</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poishirabe/" target="_blank" rel="noopener">ポイシラベ</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poikurabe/" target="_blank" rel="noopener">ポイクラベ</a></li>
+          <li><a href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener">コードミッケ</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poisignal/" target="_blank" rel="noopener">ポイシグナル</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poilearnia/" target="_blank" rel="noopener">ポイラニア</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poigamequest/" target="_blank" rel="noopener">ポイゲームクエスト</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener">ポイレコード</a></li>
+          <li><a href="https://mea-poikatsu.github.io/poilinka/" target="_blank" rel="noopener">ポイリンカ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">ポイナビアに載せるのは、紹介コードまたは紹介リンクを提示している登録済み19サービスだけです。特典額は条件達成時の最大値を含みます。登録前に各公式ページでも条件と期限をご確認ください。キャンペーンは予告なく変更・終了する場合があります。</p>
+    <p class="foot-updated">最終更新日：2026年11月28日</p>
+    <div class="foot-bottom">
+      <img loading="lazy" src="assets/icon.webp" alt="" width="640" height="640" />
+      <span class="cr">© 2026 ポイナビア POINAVIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // テーマ切替（保存キー 'poigame-theme'／保存値がない間は端末の色設定の変更にも追従する）
+  (function(){
+    var btn = document.getElementById("themeToggle");
+    var label = document.getElementById("themeToggleLabel");
+    function hasSaved(){
+      try {
+        var v = localStorage.getItem("poigame-theme");
+        return v === "light" || v === "dark";
+      } catch (e) { return false; }
+    }
+    function sync(){
+      var cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      if (label) label.textContent = "テーマ";
+      btn.setAttribute("aria-pressed", cur === "dark" ? "true" : "false");
+      btn.setAttribute("aria-label", cur === "dark" ? "ライト表示に切り替える" : "ダーク表示に切り替える");
+    }
+    btn.addEventListener("click", function(){
+      var cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      var next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("poigame-theme", next); } catch (e) {}
+      sync();
+    });
+    // 初回（保存値なし）は端末側のライト／ダーク切替にそのまま追従する。保存値ができたら追従をやめ、保存値を優先する。
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      var onSystemChange = function(e){
+        if (hasSaved()) return;
+        document.documentElement.setAttribute("data-theme", e.matches ? "dark" : "light");
+        sync();
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onSystemChange);
+      else if (mq.addListener) mq.addListener(onSystemChange);
+    }
+    sync();
+  })();
+
+  // タップでコピー
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-copy]");
+    if (!btn) return;
+    var code = btn.getAttribute("data-copy");
+    function done(){
+      btn.classList.add("copied");
+      var orig = btn.innerHTML;
+      btn.innerHTML = "コピーしました ✓";
+      var msg = btn.closest(".feature") ? document.getElementById("featureCopyMsg") : document.getElementById("svcCopyMsg");
+      if (msg) msg.textContent = "コード「" + code + "」をコピーしました。登録画面で貼り付けてください。";
+      setTimeout(function(){ btn.classList.remove("copied"); btn.innerHTML = orig; }, 1800);
+    }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = code; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); } catch (err) {}
+      document.body.removeChild(ta); done();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  // 長い説明文の畳み（サービス条件・特集の注記）
+  // S07に同型部品が無いため独自判定：実幅の88%で複写して行数を測り、6行以上になる時だけ畳む。
+  // それ未満は全文表示し「詳細を開く」を付けない。リサイズ時も同じ判定で再判定する。
+  (function(){
+    var THRESHOLD = 6;
+    function linesAt88(p){
+      var w = p.clientWidth || p.getBoundingClientRect().width;
+      if (!w) return 0;
+      var cs = window.getComputedStyle(p);
+      var lh = parseFloat(cs.lineHeight);
+      if (!lh || isNaN(lh)) lh = parseFloat(cs.fontSize) * 1.6;
+      var clone = document.createElement("div");
+      clone.textContent = p.textContent;
+      clone.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none;margin:0;padding:0;border:0;";
+      clone.style.width = (w * 0.88) + "px";
+      clone.style.fontFamily = cs.fontFamily;
+      clone.style.fontSize = cs.fontSize;
+      clone.style.fontWeight = cs.fontWeight;
+      clone.style.lineHeight = cs.lineHeight;
+      clone.style.letterSpacing = cs.letterSpacing;
+      document.body.appendChild(clone);
+      var h = clone.getBoundingClientRect().height;
+      document.body.removeChild(clone);
+      return h / lh;
+    }
+    var items = [];
+    document.querySelectorAll(".svc .s-cond, .feature .f-note").forEach(function(p){
+      items.push({ p: p, btn: null });
+    });
+    function evaluate(){
+      items.forEach(function(it){
+        var p = it.p;
+        var expanded = it.btn && it.btn.getAttribute("aria-expanded") === "true";
+        p.classList.remove("clamp3");
+        var need = linesAt88(p) >= THRESHOLD;
+        if (need) {
+          if (!it.btn) {
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "detail-toggle";
+            b.textContent = "詳細を開く";
+            b.setAttribute("aria-expanded", "false");
+            b.addEventListener("click", function(){
+              var clamped = p.classList.toggle("clamp3");
+              b.textContent = clamped ? "詳細を開く" : "閉じる";
+              b.setAttribute("aria-expanded", clamped ? "false" : "true");
+            });
+            p.after(b);
+            it.btn = b;
+          }
+          it.btn.style.display = "";
+          if (!expanded) p.classList.add("clamp3");
+        } else {
+          p.classList.remove("clamp3");
+          if (it.btn) {
+            it.btn.style.display = "none";
+            it.btn.textContent = "詳細を開く";
+            it.btn.setAttribute("aria-expanded", "false");
+          }
+        }
+      });
+    }
+    evaluate();
+    var rt;
+    window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(evaluate, 200); });
+  })();
+
+  // ジャンル案内の収納式（見出しタップで開閉・初期は畳んだ状態）
+  document.querySelectorAll("[data-fold-toggle]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!panel) return;
+      var open = panel.hidden;
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+  function openGuidePanel(){
+    var panel = document.getElementById("guidePanelMain");
+    if (panel && panel.hidden) {
+      panel.hidden = false;
+      var t = document.querySelector('[aria-controls="guidePanelMain"]');
+      if (t) t.setAttribute("aria-expanded", "true");
+    }
+  }
+
+  // ページ内検索（タブ＋キーワード）
+  (function(){
+    var input = document.getElementById("searchInput");
+    var form = document.getElementById("searchForm");
+    var count = document.getElementById("searchCount");
+    var empty = document.getElementById("searchEmpty");
+    var currentTab = "all";
+    var svcItems = Array.prototype.slice.call(document.querySelectorAll(".svc[data-svc]"));
+    var allItems = Array.prototype.slice.call(document.querySelectorAll("[data-svc]"));
+    function apply(){
+      var q = input.value.trim().toLowerCase();
+      var shownSvc = {};
+      allItems.forEach(function(el){
+        var genreOk = currentTab === "all" || el.getAttribute("data-genre") === currentTab;
+        var qOk = !q || (el.getAttribute("data-name") || "").toLowerCase().indexOf(q) !== -1;
+        var show = genreOk && qOk;
+        el.classList.toggle("hide", !show);
+        if (show && el.classList.contains("svc")) shownSvc[el.id] = true;
+      });
+      document.querySelectorAll("[data-idx-group]").forEach(function(g){
+        var any = g.querySelector("[data-svc]:not(.hide)");
+        g.classList.toggle("hide", !any);
+      });
+      document.querySelectorAll("[data-genre-head]").forEach(function(h){
+        var g = h.getAttribute("data-genre-head");
+        var any = svcItems.some(function(s){ return s.getAttribute("data-genre") === g && !s.classList.contains("hide"); });
+        h.classList.toggle("hide", !any);
+        var sib = h.nextElementSibling;
+        while (sib && !sib.classList.contains("svc-list")) {
+          if (sib.classList.contains("genre-guide")) sib.classList.toggle("hide", !any);
+          sib = sib.nextElementSibling;
+        }
+        if (sib) sib.classList.toggle("hide", !any);
+      });
+      var n = Object.keys(shownSvc).length;
+      var filtering = q !== "" || currentTab !== "all";
+      if (currentTab === "guide") {
+        var guideSeen = {};
+        document.querySelectorAll(".guide[data-svc]:not(.hide), .idx-guide [data-svc]:not(.hide)").forEach(function(el){
+          guideSeen[el.getAttribute("data-name") || ""] = true;
+        });
+        var guides = Object.keys(guideSeen).length;
+        count.textContent = filtering ? "ジャンル案内 " + guides + "件が該当します" : "";
+        empty.classList.toggle("show", filtering && guides === 0);
+      } else {
+        count.textContent = filtering ? "サービス " + n + "件が該当します" : "";
+        empty.classList.toggle("show", filtering && n === 0);
+      }
+    }
+    input.addEventListener("input", apply);
+    form.addEventListener("submit", function(e){ e.preventDefault(); apply(); });
+    document.querySelectorAll(".search-tabs button").forEach(function(b){
+      b.addEventListener("click", function(){
+        document.querySelectorAll(".search-tabs button").forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
+        b.setAttribute("aria-pressed", "true");
+        currentTab = b.getAttribute("data-tab");
+        if (currentTab === "guide") openGuidePanel();
+        apply();
+      });
+    });
+  })();
+  // ジャンル見出しバーの「一覧 ＞」：既存の検索タブのジャンル絞り込みを発動してサービス一覧へスクロールする
+  document.querySelectorAll("[data-genre-list]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var g = btn.getAttribute("data-genre-list");
+      var tab = document.querySelector('.search-tabs button[data-tab="' + g + '"]');
+      if (tab) tab.click();
+      var target = document.getElementById("services");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  // 上部アイコン行のジャンル入口：絞り込み中でも対象ジャンルが見えるよう「すべて」に戻してから移動する
+  document.querySelectorAll("[data-genre-anchor]").forEach(function(a){
+    a.addEventListener("click", function(){
+      var all = document.querySelector('.search-tabs button[data-tab="all"]');
+      if (all && all.getAttribute("aria-pressed") !== "true") all.click();
+    });
+  });
+  // ニュースレター登録カード（入力確認の表示）
+  (function(){
+    var form = document.getElementById("nlForm");
+    var msg = document.getElementById("nlMsg");
+    if (!form) return;
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var input = document.getElementById("nlEmail");
+      if (!input || !input.value) return;
+      msg.textContent = "ご入力ありがとうございます。週1回の無料ニュースレターをお届けします。";
+      form.reset();
+    });
+  })();
+
+  // サービス画像枠：画像ファイルがまだ無いカードは img を隠し、「情報提供待ち」の仮置きを見せる
+  document.querySelectorAll(".svc-media img").forEach(function(img){
+    function missing(){ img.classList.add("is-missing"); }
+    img.addEventListener("error", missing);
+    if (img.complete && img.naturalWidth === 0) missing();
+  });
+
+  // 追従ヘッダーの開閉（画面幅1023px以下だけ。PC幅では畳まない）
+  // 方式は S07 部品の実証済み形（PARTS_SPEC §15 .topbar の JS）に寄せる：
+  //   scroll は passive で受け、requestAnimationFrame で間引いて判定する（topbar と同じ tick 方式）。
+  //   開閉は §14 sticky-menu／§15 .topbar と同じく transform の付け外しだけ（CSS側）。
+  // 振動対策（ポイナビア側で足した分）：
+  //   1) ヒステリシス：畳むのは y>=280 かつ下方向のときだけ、戻すのは y<=140 か
+  //      4px以上の上方向移動のときだけ。同じ位置付近の微振動では切り替わらない。
+  //   2) トランジション中ロック：開閉後 300ms は再判定しない（完了まで次の開閉を受け付けない）。
+  //   3) transform のみで高さを変えないため、スクロール位置が跳ね返って再判定を呼ぶことがない。
+  //   prefers-reduced-motion のときは CSS 側で transition を消し、ロックも即時解除する。
+  (function(){
+    var head = document.querySelector(".site-head");
+    if (!head) return;
+    var row = head.querySelector(".in");
+    var mq = window.matchMedia("(max-width: 1023px)");
+    var rm = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var COLLAPSE_Y = 280;
+    var EXPAND_Y = 140;
+    var UP_DELTA = 4;
+    var LOCK_MS = 300;
+    var compact = false;
+    var locked = false;
+    var lockTimer = null;
+    var ticking = false;
+    var lastY = window.scrollY || 0;
+    function measure(){
+      if (row) head.style.setProperty("--logo-row-h", row.offsetHeight + "px");
+    }
+    function setCompact(next){
+      if (next === compact) return;
+      compact = next;
+      head.classList.toggle("is-compact", next);
+      locked = true;
+      if (lockTimer) clearTimeout(lockTimer);
+      lockTimer = setTimeout(function(){ locked = false; }, rm.matches ? 0 : LOCK_MS);
+    }
+    function evaluate(){
+      ticking = false;
+      var y = window.scrollY || 0;
+      if (!mq.matches) {
+        if (compact) setCompact(false);
+        lastY = y;
+        return;
+      }
+      if (!locked) {
+        var dy = y - lastY;
+        if (!compact && dy > 0 && y >= COLLAPSE_Y) setCompact(true);
+        else if (compact && (y <= EXPAND_Y || dy <= -UP_DELTA)) setCompact(false);
+      }
+      lastY = y;
+    }
+    window.addEventListener("scroll", function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(evaluate); }
+    }, { passive: true });
+    window.addEventListener("resize", function(){
+      measure();
+      if (!mq.matches && compact) setCompact(false);
+    });
+    window.addEventListener("load", measure);
+    measure();
+  })();
+
+  // 締切キャンペーンの詳細パネル（開閉ボタン＋カレンダー等の #camp- リンクから開く）
+  function setCampPanel(panel, open){
+    panel.hidden = !open;
+    var t = document.querySelector('[data-camp-toggle][aria-controls="' + panel.id + '"]');
+    if (t) { t.setAttribute("aria-expanded", open ? "true" : "false"); t.textContent = open ? "詳細を閉じる" : "詳細を開く"; }
+  }
+  document.querySelectorAll("[data-camp-toggle]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      if (panel) setCampPanel(panel, panel.hidden);
+    });
+  });
+  // #camp- リンクの着地位置の確定：
+  // ブラウザ既定のアンカー移動は、パネルが hidden の間は着地位置を正しく測れず、
+  // 開いた後のレイアウト変化や追従ヘッダーの畳み込み（compact化）と競合して着地がずれる。
+  // そのため既定移動を止め、(1)パネルを開く → (2)レイアウトが確定した後のフレームで
+  // パネル先頭の絶対位置を測る → (3)着地後の追従ヘッダーの最終状態の高さ分を差し引いて
+  // 即時スクロールする、の順で毎回パネル先頭へ安定して着地させる。
+  // ヘッダーの最終状態は移動方向で決まる：下方向への着地（y>=280）ではスマホ幅で
+  // ロゴ行が畳まれるため、その分低い高さで計算する。上方向では展開した全高で計算する。
+  function campHeadOffset(panelTopAbs, curY){
+    var head = document.querySelector(".site-head");
+    if (!head) return 6;
+    var full = head.offsetHeight + 6;
+    var mobile = window.matchMedia && window.matchMedia("(max-width: 1023px)").matches;
+    if (!mobile) return full;
+    var logoH = parseFloat(head.style.getPropertyValue("--logo-row-h"));
+    if (isNaN(logoH)) return full;
+    var yFull = panelTopAbs - full;
+    if (yFull > curY && yFull >= 280) return full - logoH;
+    return full;
+  }
+  function scrollInstant(y){
+    var root = document.documentElement;
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, Math.max(0, y));
+    root.style.scrollBehavior = prev;
+  }
+  function landOnCampPanel(panel){
+    var absTop = panel.getBoundingClientRect().top + (window.pageYOffset || 0);
+    scrollInstant(absTop - campHeadOffset(absTop, window.pageYOffset || 0));
+    // ヘッダーの畳み込み（transition .18s＋ロック300ms）が落ち着いた後、
+    // 実描画のヘッダー下端とパネル先頭の実測差分で1回だけ補正し、残差を消す。
+    setTimeout(function(){
+      var head = document.querySelector(".site-head");
+      if (!head) return;
+      var want = head.getBoundingClientRect().bottom + 6;
+      var delta = panel.getBoundingClientRect().top - want;
+      if (Math.abs(delta) >= 2) scrollInstant((window.pageYOffset || 0) + delta);
+    }, 420);
+  }
+  function openAndLand(panel){
+    if (panel.hidden) setCampPanel(panel, true);
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){ landOnCampPanel(panel); });
+    });
+  }
+  document.querySelectorAll('a[href^="#camp-"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var panel = document.getElementById(a.getAttribute("href").slice(1));
+      if (!panel) return;
+      e.preventDefault();
+      openAndLand(panel);
+      try { history.replaceState(null, "", "#" + panel.id); } catch (err) {}
+    });
+  });
+  if (location.hash && location.hash.indexOf("#camp-") === 0) {
+    var hp = document.getElementById(location.hash.slice(1));
+    if (hp) {
+      setCampPanel(hp, true);
+      window.addEventListener("load", function(){ landOnCampPanel(hp); });
+    }
+  }
+</script>
+</body>
+</html>
