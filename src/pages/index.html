@@ -337,9 +337,8 @@
   /* サービスカード頭部：ロゴ枠（左・118×56px固定）＋名前・バッジ（右）＝S07 .svc-head と同じ組み方 */
   .svc-head{display:flex;align-items:center;gap:8px}
   .svc-head .s-top{flex:1;min-width:0}
-  /* ロゴ枠：assets/svc-<サービスID>.webp を置けば差し替わる。未配置の間は「情報提供待ち」の仮置き（地色は両テーマ共通の淡色・文字は濃紺） */
+  /* ロゴ枠：assets/svc-<サービスID>.webp を置けば差し替わる。未配置の間は画像枠ごと隠す（仮置き文言は出さない） */
   .svc-media{position:relative;width:84px;height:40px;flex:none;border-radius:7px;overflow:hidden;background:#E7F3F6;display:grid;place-items:center}
-  .svc-media-ph{font-size:11px;font-weight:900;color:var(--navy);line-height:1.3;letter-spacing:.02em;text-align:center;padding:0 3px}
   .svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px}
   /* ハピタスは白地ロゴのため、ブランドグリーンの面の上に置いて両テーマで沈まないようにする */
   .svc-media--hapitas{background:#009944}
@@ -671,7 +670,14 @@
 /* 2026-11-30 形の統一：締切リストのバッジを右上の固定位置にする */
 .dl-list .tx{position:relative}
 .dl-list .tx .badge{position:absolute;top:0;right:0}
-.dl-list .tx b{padding-right:86px}
+.dl-list .tx b{padding-right:104px}
+
+/* 2026-11-30 §2.13：スマホでは右レールを下積みせず、開閉式にする */
+.rail-toggle{display:none}
+@media (max-width:1023px){
+  .rail-toggle{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:0 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:inherit;font-size:13.5px;font-weight:800;cursor:pointer}
+  .col-right:not(.rail-open) .side{display:none}
+}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8BB8V3DRW8"></script>
 <script>
@@ -1049,7 +1055,7 @@
     <p class="genre-guide">このジャンルの話題：<a href="https://mea-poikatsu.github.io/codemikke/" target="_blank" rel="noopener">コード検索はコードミッケ</a>／<a href="https://mea-poikatsu.github.io/poirecord/" target="_blank" rel="noopener">記録はポイレコード</a></p>
     <div class="svc-list">
       <article class="svc" id="svc-rakuten-mobile" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile">
-        <div class="svc-head"><div class="svc-media" aria-hidden="true"><span class="svc-media-ph">情報提供待ち</span><img loading="lazy" src="assets/svc-rakuten-mobile.webp" alt="" width="236" height="112" /></div><div class="s-top"><h3>楽天モバイル</h3></div></div>
+        <div class="svc-head"><div class="svc-media" aria-hidden="true"><img loading="lazy" src="assets/svc-rakuten-mobile.webp" alt="" width="236" height="112" /></div><div class="s-top"><h3>楽天モバイル</h3></div></div>
         <p class="s-benefit">最大13,000pt（乗り換え）／12,000pt（新規）</p>
         <p class="s-cond">初めてお申し込みされる方限定。紹介リンクから楽天IDでログインし、翌々月末日までに申し込み、利用開始後にRakuten Linkアプリから発信通話。ポイントは期間限定・6か月有効・3回分割で付与されます。</p>
         <p class="s-meta">期限：なし｜確認日：2026年11月24日｜コードなし・リンク型</p>
@@ -1254,6 +1260,7 @@
 
   <!-- 右カラム -->
   <aside class="col-right" aria-label="補助情報">
+    <button class="rail-toggle" type="button" id="railToggle" aria-expanded="false">補助情報を開く（締切カレンダー・お知らせ・索引）</button>
     <div class="side">
       <section class="side-sec">
         <h2 class="band">締切カレンダー</h2>
@@ -1629,12 +1636,26 @@
     });
   })();
 
-  // サービス画像枠：画像ファイルがまだ無いカードは img を隠し、「情報提供待ち」の仮置きを見せる
+  // サービス画像枠：画像ファイルがまだ無いカードは、仮置き文言を出さず画像枠ごと隠す
   document.querySelectorAll(".svc-media img").forEach(function(img){
-    function missing(){ img.classList.add("is-missing"); }
+    function missing(){ var box = img.closest(".svc-media"); if (box) box.style.display = "none"; }
     img.addEventListener("error", missing);
     if (img.complete && img.naturalWidth === 0) missing();
   });
+
+  // 右レールの開閉（スマホ幅だけ・畳んだ状態が既定。§2.13：サイドバーを下積みしない）
+  var railToggle = document.getElementById("railToggle");
+  function openRail(){ var aside = railToggle && railToggle.closest(".col-right"); if (aside && !aside.classList.contains("rail-open")) { aside.classList.add("rail-open"); railToggle.setAttribute("aria-expanded", "true"); railToggle.textContent = "補助情報を閉じる"; } }
+  if (railToggle) {
+    railToggle.addEventListener("click", function(){
+      var aside = railToggle.closest(".col-right");
+      var open = aside.classList.toggle("rail-open");
+      railToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      railToggle.textContent = open ? "補助情報を閉じる" : "補助情報を開く（締切カレンダー・お知らせ・索引）";
+    });
+    if (location.hash === "#news") openRail();
+    document.querySelectorAll('a[href="#news"]').forEach(function(a){ a.addEventListener("click", openRail); });
+  }
 
   // 追従ヘッダーの開閉（画面幅1023px以下だけ。PC幅では畳まない）
   // 方式は S07 部品の実証済み形（PARTS_SPEC §15 .topbar の JS）に寄せる：
