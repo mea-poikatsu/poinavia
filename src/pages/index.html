@@ -308,7 +308,7 @@
   .dl-list li:last-child{border-bottom:0}
   .dl-list .no{flex:none;width:26px;height:26px;border-radius:50%;background:var(--pale2);color:var(--ink);font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;margin-top:2px}
   .dl-list .tx{min-width:0;flex:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px}
-  .dl-list .tx b{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+  .dl-list .tx>b{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
   .dl-list .tx p{flex:1 1 100%}
   .dl-list .tx b{font-size:14px;line-height:1.5}
   .dl-list .tx .dt{font-family:var(--mono);font-weight:800;font-size:12px;color:#C92418;margin-right:7px}
@@ -670,7 +670,7 @@
 /* 2026-11-30 形の統一：締切リストのバッジを右上の固定位置にする */
 .dl-list .tx{position:relative}
 .dl-list .tx .badge{position:absolute;top:0;right:0}
-.dl-list .tx b{padding-right:104px}
+.dl-list .tx>b{padding-right:104px}
 
 /* 2026-11-30 §2.13：スマホでは右レールを下積みせず、開閉式にする */
 .rail-toggle{display:none}
@@ -678,6 +678,10 @@
   .rail-toggle{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:0 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:inherit;font-size:13.5px;font-weight:800;cursor:pointer}
   .col-right:not(.rail-open) .side{display:none}
 }
+
+/* 2026-11-30 文字の組み方の是正：詳細パネル内の段落とラベルを、締切リスト側の汎用ルールの影響から切り離す */
+.dl-list .tx .camp-panel p{font-size:12.5px;line-height:1.7}
+.dl-list .tx .camp-panel p b{display:inline;flex:none;font-size:inherit;line-height:inherit}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8BB8V3DRW8"></script>
 <script>
