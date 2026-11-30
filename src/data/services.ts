@@ -79,23 +79,6 @@ export const SERVICES: HubService[] = [
     "color": "#e03131"
   },
   {
-    "slug": "hapitas",
-    "name": "ハピタス",
-    "code": "INXAHV",
-    "friendCode": null,
-    "url": "https://hapitas.jp/appinvite?i=26164523",
-    "officialSite": null,
-    "benefit": "最大2,300P",
-    "deadline": "キャンペーンは2026-11-30まで",
-    "verified": "2026-11-23",
-    "category": "point-sites",
-    "categoryLabel": "ポイントサイト",
-    "title": "ハピタスの紹介コード INXAHV｜最大2,300円分・11月限定キャンペーンあり",
-    "description": "1P＝1円、登録・利用は無料。お買い物以外にもゲームやアプリでもポイントが貯まります。登録＋条件達成で最大2,300P。",
-    "icon": "ハ",
-    "color": "#f59f00"
-  },
-  {
     "slug": "moppy",
     "name": "モッピー",
     "code": "7xaGA123",
@@ -111,6 +94,23 @@ export const SERVICES: HubService[] = [
     "description": "累計利用者1,400万人突破、20年以上の運営実績、東証プライム上場企業のセレスが運営する人気ポイントサイト。登録＋広告利用5,000P以上で最大7,000P。",
     "icon": "モ",
     "color": "#12b886"
+  },
+  {
+    "slug": "hapitas",
+    "name": "ハピタス",
+    "code": "INXAHV",
+    "friendCode": null,
+    "url": "https://hapitas.jp/appinvite?i=26164523",
+    "officialSite": null,
+    "benefit": "最大2,300P",
+    "deadline": "キャンペーンは2026-11-30まで",
+    "verified": "2026-11-23",
+    "category": "point-sites",
+    "categoryLabel": "ポイントサイト",
+    "title": "ハピタスの紹介コード INXAHV｜最大2,300円分・11月限定キャンペーンあり",
+    "description": "1P＝1円、登録・利用は無料。お買い物以外にもゲームやアプリでもポイントが貯まります。登録＋条件達成で最大2,300P。",
+    "icon": "ハ",
+    "color": "#f59f00"
   },
   {
     "slug": "tiktok",
