@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POINAVIA プロトタイプ下書き2（工程7・文面入り）</title>
+<style>
+:root{--primary:#ff5c8a;--primary-dark:#e83e74;--accent:#ff8a3d;--text:#333;--sub:#777;--bg:#fffafc;--border:#f3d3de;--ok:#2e9e62}
+*{box-sizing:border-box}
+body{margin:0;font-family:sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0 8px}
+.logo{font-weight:bold;font-size:20px;color:var(--primary-dark)}
+.logo span{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:0 8px;margin-right:6px}
+.menu{border:2px solid var(--primary);color:var(--primary-dark);background:#fff;border-radius:24px;padding:8px 16px;font-size:14px;min-height:48px}
+.search{display:flex;gap:8px;margin:8px 0 16px}
+.search input{flex:1;padding:12px;border:2px solid var(--border);border-radius:12px;font-size:16px;min-width:0}
+.search button{background:var(--primary);color:#fff;border:none;border-radius:12px;padding:0 20px;font-size:15px;min-height:48px}
+h2{font-size:18px;margin:24px 0 8px;border-left:6px solid var(--primary);padding-left:8px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
+.chip{flex:0 0 auto;background:#fff;border:2px solid var(--border);border-radius:20px;padding:10px 14px;font-size:14px;min-height:48px}
+.chip b{color:var(--primary-dark)}
+.worry{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.worry a{display:block;background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;font-size:14px;color:var(--text);text-decoration:none}
+.worry a b{display:block;color:var(--primary-dark);font-size:15px;margin-bottom:4px}
+.news a{display:flex;gap:8px;background:#fff;border-bottom:2px solid var(--border);padding:12px 4px;color:var(--text);text-decoration:none;font-size:15px}
+.news .tag{flex:0 0 auto;background:var(--accent);color:#fff;border-radius:6px;font-size:11px;padding:2px 8px;height:fit-content}
+.site-wide{display:block;background:linear-gradient(90deg,#fff0f4,#fff);border:2px solid var(--border);border-radius:12px;padding:12px;margin:8px 0;color:var(--text);text-decoration:none}
+.site-wide b{color:var(--primary-dark);font-size:16px}
+.site-wide small{display:block;color:var(--sub);font-size:13px}
+.site-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.site-grid a{background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;font-size:13px;color:var(--text);text-decoration:none}
+.site-grid b{display:block;color:var(--primary-dark);font-size:14px}
+.media{display:flex;gap:8px;flex-wrap:wrap}
+.media a{border:2px solid var(--text);border-radius:24px;padding:10px 18px;color:var(--text);text-decoration:none;font-size:14px;min-height:48px}
+footer{margin-top:32px;border-top:2px solid var(--border);padding-top:16px;font-size:13px;color:var(--sub)}
+footer a{color:var(--sub);margin-right:12px}
+</style></head><body><div class="wrap">
+<header><div class="logo"><span>P</span>POINAVIA</div><button class="menu">全サイト索引</button></header>
+
+<div class="search"><input placeholder="サービス名・キーワードで探す"><button>探す</button></div>
+
+<h2>ジャンルから探す</h2>
+<div class="chips">
+<span class="chip"><b>検証ラボ</b> 実測レビュー</span><span class="chip"><b>比べる</b> 物差し</span><span class="chip"><b>コード確認</b> 確認日つき</span><span class="chip"><b>速報</b> 案件の変化</span><span class="chip"><b>講座</b> 初心者向け</span><span class="chip"><b>ゲーム攻略</b> Wiki</span><span class="chip"><b>図鑑</b> みんなの実績</span><span class="chip"><b>広場</b> 掲示板</span>
+</div>
+
+<h2>目的・悩みから選ぶ</h2>
+<div class="worry">
+<a href="#"><b>コードが使えるか知りたい</b>確認日つきで確かめる</a>
+<a href="#"><b>いちばん得なのは？</b>実測の額と承認日数で比べる</a>
+<a href="#"><b>新しい案件を早く知りたい</b>速報とアラートで届く</a>
+<a href="#"><b>ポイ活を始めたい</b>順番に学べる講座へ</a>
+</div>
+
+<h2>速報・キャンペーン</h2>
+<div class="news">
+<a href="#"><span class="tag">速報</span>ハピタス：紹介登録で最大2,300円分（12月31日まで）</a>
+<a href="#"><span class="tag">速報</span>モッピー：紹介登録で最大2,000円分（12月31日まで）</a>
+<a href="#"><span class="tag">速報</span>dipsファーム：毎日招待の報酬5倍（12月6日まで）</a>
+<a href="#"><span class="tag">速報</span>ワラウ：紹介登録で最大2,500円分</a>
+</div>
+
+<h2>全サイトの入口</h2>
+<a class="site-wide" href="#"><b>POISHIRABE</b><small>悩み別の実測レビュー検証ラボ</small></a>
+<a class="site-wide" href="#"><b>POIKURABE</b><small>額の大きさと実測で比べる物差し</small></a>
+<div class="site-grid">
+<a href="#"><b>CODEMIKKE</b>コードが使えるか確認日つきで確かめる</a>
+<a href="#"><b>POISIGNAL</b>案件の変化を速報と履歴で知らせる</a>
+<a href="#"><b>POILEARNIA</b>進捗つきカリキュラムの手ほどき講座</a>
+<a href="#"><b>POIGAMEQUEST</b>ゲームポイ活の案件と攻略Wiki</a>
+<a href="#"><b>POIRECORD</b>みんなの実績を並べる記録の図鑑</a>
+<a href="#"><b>POILINKA</b>実績報告と評判が集まる参加型の広場</a>
+</div>
+
+<h2>媒体の入口</h2>
+<div class="media"><a href="#">X</a><a href="#">Instagram</a><a href="#">note</a><a href="#">掲示板</a></div>
+
+<footer>
+<a href="#">全サイト索引</a><a href="#">このサイトについて</a><a href="#">お問い合わせ</a><a href="#">プライバシー</a><a href="#">利用規約</a><a href="#">広告について</a>
+</footer>
+</div></body></html>
