@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POINAVIA プロトタイプ下書き3（工程6・全18パーツ）</title>
+<style>
+:root{--primary:#ff5c8a;--pd:#e83e74;--accent:#ff8a3d;--text:#333;--sub:#777;--bg:#fffafc;--border:#f3d3de}
+*{box-sizing:border-box}
+body{margin:0;font-family:sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6;padding-bottom:76px}
+.sticky{position:sticky;top:0;z-index:10;background:#fff;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:8px;padding:8px 16px}
+.sticky .lg{font-weight:bold;color:var(--pd);font-size:15px}
+.sticky .sp{flex:1}
+.sticky a{border:2px solid var(--primary);color:var(--pd);border-radius:20px;padding:6px 14px;font-size:13px;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 32px}
+header{padding:20px 0 4px;text-align:left}
+.logo{font-weight:bold;font-size:26px;color:var(--pd)}
+.logo span{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:0 10px;margin-right:8px}
+.tagline{color:var(--sub);font-size:13px}
+.intro{background:#fff0f4;border-radius:12px;padding:16px;margin:16px 0}
+.intro p{margin:0 0 12px;font-size:15px}
+.btn{display:block;text-align:center;background:var(--primary);color:#fff;border-radius:24px;padding:12px;text-decoration:none;font-weight:bold;min-height:48px}
+.btn.sub{background:#fff;color:var(--pd);border:2px solid var(--primary)}
+.search{display:flex;gap:8px;margin:8px 0}
+.search input{flex:1;padding:12px;border:2px solid var(--border);border-radius:12px;font-size:16px;min-width:0}
+.search button{background:var(--primary);color:#fff;border:none;border-radius:12px;padding:0 20px;font-size:15px;min-height:48px}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.kw a{font-size:13px;color:var(--pd);background:#fff;border:2px solid var(--border);border-radius:16px;padding:6px 12px;text-decoration:none}
+h2{font-size:18px;margin:24px 0 8px;border-left:6px solid var(--primary);padding-left:8px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
+.chip{flex:0 0 auto;background:#fff;border:2px solid var(--border);border-radius:20px;padding:10px 14px;font-size:14px}
+.chip b{color:var(--pd)}
+.worry{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.worry a{display:block;background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;font-size:14px;color:var(--text);text-decoration:none}
+.worry a b{display:block;color:var(--pd);font-size:15px;margin-bottom:4px}
+.feature{display:block;background:linear-gradient(90deg,#ffe3ec,#fff5e8);border:2px solid var(--accent);border-radius:12px;padding:16px;color:var(--text);text-decoration:none}
+.feature b{font-size:17px;color:#d96a1e}
+.feature small{display:block;color:var(--sub)}
+.news a{display:flex;gap:8px;background:#fff;border-bottom:2px solid var(--border);padding:12px 4px;color:var(--text);text-decoration:none;font-size:15px}
+.news .tag{flex:0 0 auto;background:var(--accent);color:#fff;border-radius:6px;font-size:11px;padding:2px 8px;height:fit-content}
+.rank a{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;margin:8px 0;color:var(--text);text-decoration:none;font-size:15px}
+.rank .no{font-weight:bold;font-size:20px;color:var(--pd);width:28px;text-align:center}
+.site-wide{display:block;background:linear-gradient(90deg,#fff0f4,#fff);border:2px solid var(--border);border-radius:12px;padding:12px;margin:8px 0;color:var(--text);text-decoration:none}
+.site-wide b{color:var(--pd);font-size:16px}
+.site-wide small{display:block;color:var(--sub);font-size:13px}
+.site-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.site-grid a{background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;font-size:13px;color:var(--text);text-decoration:none}
+.site-grid b{display:block;color:var(--pd);font-size:14px}
+.voice{background:#fff;border-left:6px solid var(--accent);border-radius:0 12px 12px 0;padding:12px 16px;margin:8px 0;font-size:14px}
+.voice small{color:var(--sub)}
+.notice a{display:flex;gap:12px;padding:10px 4px;border-bottom:2px solid var(--border);color:var(--text);text-decoration:none;font-size:14px}
+.notice .dt{color:var(--sub);flex:0 0 auto}
+.media{display:flex;gap:8px;flex-wrap:wrap}
+.media a{border:2px solid var(--text);border-radius:24px;padding:10px 18px;color:var(--text);text-decoration:none;font-size:14px}
+.faq details{background:#fff;border:2px solid var(--border);border-radius:12px;padding:12px;margin:8px 0;font-size:14px}
+.faq summary{font-weight:bold;color:var(--pd)}
+.next{margin:24px 0}
+footer{margin-top:24px;border-top:2px solid var(--border);padding-top:16px;font-size:13px;color:var(--sub)}
+footer a{color:var(--sub);margin-right:12px}
+.bnav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--border);display:flex;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));z-index:10}
+.bnav a{flex:1;color:var(--pd);text-decoration:none;font-size:13px;text-align:center;border:2px solid var(--primary);border-radius:20px;padding:10px 0;min-height:28px;background:#fff}
+.bnav a.main{background:var(--primary);color:#fff;font-weight:bold}
+</style></head><body>
+
+<div class="sticky"><span class="lg">P POINAVIA</span><span class="sp"></span><a href="#">検索</a><a href="#">索引</a></div>
+
+<div class="wrap">
+<header><div class="logo"><span>P</span>POINAVIA</div><div class="tagline">ポイ活メディアの総合案内所</div></header>
+
+<div class="intro"><p>ポイ活の入口はここ。目的に合う専門サイトへ案内します。</p><a class="btn" href="#">ジャンルから探す</a></div>
+
+<div class="search"><input placeholder="サービス名・キーワードで探す"><button>探す</button></div>
+<div class="kw"><a href="#">ハピタス</a><a href="#">招待コード</a><a href="#">12月キャンペーン</a><a href="#">ゲームポイ活</a></div>
+
+<h2>ジャンルから探す</h2>
+<div class="chips">
+<span class="chip"><b>検証ラボ</b> 実測レビュー</span><span class="chip"><b>比べる</b> 物差し</span><span class="chip"><b>コード確認</b> 確認日つき</span><span class="chip"><b>速報</b> 案件の変化</span><span class="chip"><b>講座</b> 初心者向け</span><span class="chip"><b>ゲーム攻略</b> Wiki</span><span class="chip"><b>図鑑</b> みんなの実績</span><span class="chip"><b>広場</b> 掲示板</span>
+</div>
+
+<h2>目的・悩みから選ぶ</h2>
+<div class="worry">
+<a href="#"><b>コードが使えるか知りたい</b>確認日つきで確かめる</a>
+<a href="#"><b>いちばん得なのは？</b>実測の額と承認日数で比べる</a>
+<a href="#"><b>新しい案件を早く知りたい</b>速報とアラートで届く</a>
+<a href="#"><b>ポイ活を始めたい</b>順番に学べる講座へ</a>
+</div>
+
+<h2>特集</h2>
+<a class="feature" href="#"><b>12月の紹介キャンペーンまとめ</b><small>ハピタス最大2,300円分、モッピー最大2,000円分など、今月の特典をサイト別にまとめました</small></a>
+
+<h2>速報・キャンペーン</h2>
+<div class="news">
+<a href="#"><span class="tag">速報</span>ハピタス：紹介登録で最大2,300円分（12月31日まで）</a>
+<a href="#"><span class="tag">速報</span>モッピー：紹介登録で最大2,000円分（12月31日まで）</a>
+<a href="#"><span class="tag">速報</span>dipsファーム：毎日招待の報酬5倍（12月6日まで）</a>
+<a href="#"><span class="tag">速報</span>ワラウ：紹介登録で最大2,500円分</a>
+</div>
+
+<h2>今週の注目ランキング</h2>
+<div class="rank">
+<a href="#"><span class="no">1</span>ワラウ：紹介登録で最大2,500円分</a>
+<a href="#"><span class="no">2</span>ハピタス：紹介登録で最大2,300円分（12月31日まで）</a>
+<a href="#"><span class="no">3</span>モッピー：紹介登録で最大2,000円分（12月31日まで）</a>
+</div>
+
+<h2>全サイトの入口</h2>
+<a class="site-wide" href="#"><b>POISHIRABE</b><small>悩み別の実測レビュー検証ラボ</small></a>
+<a class="site-wide" href="#"><b>POIKURABE</b><small>額の大きさと実測で比べる物差し</small></a>
+<div class="site-grid">
+<a href="#"><b>CODEMIKKE</b>コードが使えるか確認日つきで確かめる</a>
+<a href="#"><b>POISIGNAL</b>案件の変化を速報と履歴で知らせる</a>
+<a href="#"><b>POILEARNIA</b>進捗つきカリキュラムの手ほどき講座</a>
+<a href="#"><b>POIGAMEQUEST</b>ゲームポイ活の案件と攻略Wiki</a>
+<a href="#"><b>POIRECORD</b>みんなの実績を並べる記録の図鑑</a>
+<a href="#"><b>POILINKA</b>実績報告と評判が集まる参加型の広場</a>
+</div>
+
+<h2>みんなの実績・声</h2>
+<div class="voice">みんなの実績は「記録の図鑑 POIRECORD」に集まっています<small>（実績データが揃い次第、ここにも見出しが出ます）</small></div>
+
+<h2>お知らせ・新着更新</h2>
+<div class="notice">
+<a href="#"><span class="dt">12/1</span>12月の紹介キャンペーン情報を反映しました</a>
+<a href="#"><span class="dt">12/1</span>dipsファーム「毎日招待 報酬5倍」は12月6日まで</a>
+</div>
+
+<h2>媒体の入口</h2>
+<div class="media"><a href="#">X</a><a href="#">Instagram</a><a href="#">note</a><a href="#">掲示板</a></div>
+
+<h2>よくある質問</h2>
+<div class="faq">
+<details><summary>ポイ活は初めてでも大丈夫？</summary>大丈夫です。POILEARNIAの講座で、登録からポイントの貯め方まで順番に案内しています。</details>
+<details><summary>招待コードはどこで使う？</summary>各サービスの登録時に入力します。コードが今も使えるかは、CODEMIKKEで確認日つきで確かめられます。</details>
+<details><summary>どのサイトから始めるのがいい？</summary>目的で変わります。比べたい方はPOIKURABE、実測レビューを見たい方はPOISHIRABEからどうぞ。</details>
+</div>
+
+<div class="next"><a class="btn sub" href="#">迷ったら全サイト索引へ</a></div>
+
+<footer>
+<a href="#">全サイト索引</a><a href="#">このサイトについて</a><a href="#">お問い合わせ</a><a href="#">プライバシー</a><a href="#">利用規約</a><a href="#">広告について</a>
+</footer>
+</div>
+
+<nav class="bnav"><a href="#">トップ</a><a href="#">ジャンル</a><a href="#" class="main">探す</a><a href="#">速報</a><a href="#">索引</a></nav>
+
+</body></html>
