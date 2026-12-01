@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POINAVIA（ポイナビア）｜ポイ活の総合案内所</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background:#fffafc; color:#333; font-size:16px; line-height:1.6;
+    padding-bottom:84px;
+  }
+  a { text-decoration:none; color:inherit; }
+  .wrap { padding:0 16px; }
+  h2.sec-title {
+    font-size:19px; font-weight:800; color:#222;
+    display:flex; align-items:center; gap:8px; margin-bottom:12px;
+  }
+  h2.sec-title::before {
+    content:""; width:6px; height:22px; border-radius:3px; background:#ff5c8a; flex:none;
+  }
+  h2.sec-title .sub { font-size:12px; font-weight:600; color:#999; margin-left:auto; }
+  section { padding:22px 0 6px; }
+  .nb { white-space:nowrap; }
+
+  /* ===== 追尾ヘッダー（固定） ===== */
+  header.sticky {
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,250,252,.97); border-bottom:1px solid #ffd9e6;
+    display:flex; align-items:center; gap:10px; padding:8px 16px; min-height:52px;
+  }
+  .logo { display:flex; align-items:center; gap:8px; font-weight:900; font-size:20px; letter-spacing:.04em; color:#e83e74; }
+  .logo svg { width:30px; height:30px; flex:none; }
+  .logo small { display:block; font-size:9px; font-weight:700; color:#999; letter-spacing:.08em; line-height:1.2; }
+  header.sticky .hbtns { margin-left:auto; display:flex; gap:8px; }
+  .hbtn {
+    min-width:44px; min-height:44px; padding:0 12px; border-radius:22px;
+    display:inline-flex; align-items:center; justify-content:center; gap:4px;
+    border:1.5px solid #ff5c8a; color:#e83e74; font-size:13px; font-weight:700; background:#fff;
+  }
+  .hbtn svg { width:18px; height:18px; }
+
+  /* ===== 冒頭の案内文 ===== */
+  .hero { background:linear-gradient(160deg,#fff0f5 0%,#fffafc 70%); padding:20px 0 18px; }
+  .hero .cols { display:flex; gap:12px; align-items:center; }
+  .hero h1 { font-size:24px; font-weight:900; line-height:1.35; color:#222; }
+  .hero h1 .pink { color:#e83e74; }
+  .hero p.lead { margin-top:10px; font-size:14px; color:#555; }
+  .hero .art { flex:none; width:104px; }
+  .hero .art svg { width:104px; height:104px; display:block; }
+  .cta-row { display:flex; gap:10px; margin-top:16px; }
+  .cta {
+    flex:1; min-height:48px; border-radius:24px; display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:15px;
+  }
+  .cta.main { background:#ff5c8a; color:#fff; box-shadow:0 3px 8px rgba(232,62,116,.35); }
+  .cta.sub { background:#fff; color:#e83e74; border:1.5px solid #ff5c8a; }
+  .chip-row { display:flex; gap:8px; overflow-x:auto; padding:14px 2px 4px; -webkit-overflow-scrolling:touch; }
+  .chip {
+    flex:none; min-height:44px; padding:0 16px; border-radius:22px; background:#fff;
+    border:1px solid #ffc7da; color:#c2437c; font-size:13px; font-weight:700;
+    display:inline-flex; align-items:center;
+  }
+
+  /* ===== 検索窓＋注目キーワード ===== */
+  .search-form { display:flex; gap:8px; }
+  .search-form .box {
+    flex:1; display:flex; align-items:center; gap:8px; background:#fff;
+    border:1.5px solid #ffb9d2; border-radius:12px; padding:0 12px; min-height:48px;
+  }
+  .search-form input { border:none; outline:none; font-size:15px; width:100%; background:transparent; color:#333; }
+  .search-form button {
+    flex:none; min-width:76px; min-height:48px; border:none; border-radius:12px;
+    background:#e83e74; color:#fff; font-size:15px; font-weight:800;
+  }
+  .kw-label { font-size:12px; font-weight:700; color:#999; margin-top:12px; }
+  .kw-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .kw {
+    min-height:44px; padding:0 14px; border-radius:10px; background:#fff3f7;
+    color:#c2437c; font-size:13px; font-weight:700; display:inline-flex; align-items:center;
+  }
+  .kw::before { content:"#"; color:#ff8a3d; font-weight:900; margin-right:2px; }
+
+  /* ===== ジャンルの入口 ===== */
+  .genre-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .tile {
+    background:#fff; border:1px solid #ffd9e6; border-radius:14px; padding:14px 12px;
+    display:flex; flex-direction:column; gap:6px; min-height:104px;
+  }
+  .tile .ic {
+    width:44px; height:44px; border-radius:50%; background:#fff0f5;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .tile .ic svg { width:24px; height:24px; }
+  .tile b { font-size:15px; color:#222; }
+  .tile span { font-size:12px; color:#777; line-height:1.45; }
+
+  /* ===== 目的・悩みから選ぶ ===== */
+  .wlist { display:flex; flex-direction:column; gap:8px; }
+  .wrow {
+    background:#fff; border:1px solid #e8e2e6; border-left:6px solid #ff8a3d; border-radius:10px;
+    padding:10px 14px; min-height:56px; display:flex; align-items:center; gap:10px;
+  }
+  .wrow b { font-size:15px; font-weight:700; color:#333; }
+  .wrow .go { margin-left:auto; flex:none; font-size:12px; font-weight:700; color:#e83e74; }
+  .wrow .arr { flex:none; color:#ff5c8a; font-size:20px; font-weight:900; }
+
+  /* ===== 特集・ピックアップ ===== */
+  .banner {
+    border-radius:16px; padding:16px; margin-bottom:12px; color:#fff;
+    display:flex; align-items:center; gap:12px; min-height:96px; overflow:hidden;
+  }
+  .banner .art { flex:none; width:72px; height:72px; }
+  .banner .art svg { width:72px; height:72px; display:block; }
+  .banner .tag {
+    display:inline-block; background:rgba(255,255,255,.92); color:#c2437c;
+    font-size:11px; font-weight:800; border-radius:6px; padding:2px 8px; margin-bottom:6px;
+  }
+  .banner b { display:block; font-size:17px; font-weight:900; line-height:1.4; }
+  .banner span { font-size:12px; opacity:.95; }
+  .banner.pink { background:linear-gradient(120deg,#ff5c8a,#e83e74); }
+  .banner.orange { background:linear-gradient(120deg,#ff8a3d,#f96d1b); }
+  .banner.berry { background:linear-gradient(120deg,#d6336c,#a61e4d); }
+
+  /* ===== 速報・キャンペーン ===== */
+  .nlist { background:#fff; border:1px solid #ffd9e6; border-radius:14px; overflow:hidden; }
+  .nrow { display:flex; gap:10px; align-items:flex-start; padding:12px 14px; min-height:44px; }
+  .nrow + .nrow { border-top:1px solid #f6e3ec; }
+  .badge {
+    flex:none; font-size:11px; font-weight:800; border-radius:6px; padding:3px 8px; margin-top:2px;
+    background:#ff5c8a; color:#fff;
+  }
+  .badge.or { background:#ff8a3d; }
+  .badge.gy { background:#8a8a8a; }
+  .nrow p { font-size:14px; font-weight:600; color:#333; }
+  .nrow p .amt { color:#e83e74; font-weight:800; }
+
+  /* ===== ランキング ===== */
+  .rlist { display:flex; flex-direction:column; gap:8px; }
+  .rrow {
+    background:#fff; border:1px solid #ffd9e6; border-radius:12px; padding:10px 14px;
+    display:flex; align-items:center; gap:12px; min-height:60px;
+  }
+  .rrow .no {
+    flex:none; width:34px; height:34px; border-radius:50%; background:#fff0f5; color:#e83e74;
+    font-size:17px; font-weight:900; display:flex; align-items:center; justify-content:center;
+  }
+  .rrow.top1 .no { background:#ff5c8a; color:#fff; }
+  .rrow .ic { flex:none; width:36px; height:36px; }
+  .rrow .ic svg { width:36px; height:36px; display:block; }
+  .rrow b { font-size:15px; color:#222; display:block; }
+  .rrow .amt { font-size:13px; color:#e83e74; font-weight:800; }
+  .rrow .arr { margin-left:auto; color:#ff5c8a; font-weight:900; font-size:18px; flex:none; }
+
+  /* ===== 全サイトの入口 ===== */
+  .slist { display:flex; flex-direction:column; gap:8px; }
+  .scard {
+    background:#fff; border:1px solid #e8e2e6; border-radius:12px; padding:10px 14px;
+    display:flex; align-items:center; gap:12px; min-height:64px;
+  }
+  .plate {
+    flex:none; width:46px; height:46px; border-radius:12px; color:#fff;
+    display:flex; align-items:center; justify-content:center; font-size:19px; font-weight:900;
+  }
+  .scard b { font-size:15px; color:#222; display:block; letter-spacing:.02em; }
+  .scard span { font-size:12px; color:#777; }
+  .scard .arr { margin-left:auto; color:#bbb; font-weight:900; font-size:18px; flex:none; }
+  .p1 { background:#ff5c8a; } .p2 { background:#4dabf7; } .p3 { background:#9775fa; }
+  .p4 { background:#ffa94d; } .p5 { background:#ff6b6b; } .p6 { background:#51cf66; }
+  .p7 { background:#f06595; } .p8 { background:#22b8cf; } .p9 { background:#845ef7; }
+
+  /* ===== みんなの実績・声 ===== */
+  .guide-box {
+    background:#fff8ec; border:1px solid #ffe1b8; border-radius:14px; padding:16px;
+  }
+  .guide-box .hd { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .guide-box .hd svg { width:28px; height:28px; flex:none; }
+  .guide-box .hd b { font-size:16px; color:#222; }
+  .guide-box p { font-size:14px; color:#555; }
+  .guide-box .chip-row { padding-top:12px; }
+
+  /* ===== お知らせ・新着 ===== */
+  .olist { display:flex; flex-direction:column; }
+  .orow { display:flex; gap:12px; padding:11px 2px; min-height:44px; align-items:baseline; }
+  .orow + .orow { border-top:1px dashed #f0d9e4; }
+  .orow time { flex:none; font-size:13px; font-weight:700; color:#e83e74; }
+  .orow p { font-size:14px; color:#444; }
+
+  /* ===== よくある質問 ===== */
+  .faq-i { background:#fff; border:1px solid #ffd9e6; border-radius:12px; margin-bottom:8px; overflow:hidden; }
+  .faq-i summary {
+    list-style:none; cursor:pointer; padding:13px 14px; min-height:44px;
+    font-size:15px; font-weight:700; color:#333; display:flex; align-items:center; gap:8px;
+  }
+  .faq-i summary::-webkit-details-marker { display:none; }
+  .faq-i summary .q {
+    flex:none; width:24px; height:24px; border-radius:50%; background:#ff5c8a; color:#fff;
+    font-size:13px; font-weight:900; display:flex; align-items:center; justify-content:center;
+  }
+  .faq-i summary .pm { margin-left:auto; color:#ff5c8a; font-weight:900; flex:none; }
+  .faq-i .a { padding:0 14px 14px 46px; font-size:14px; color:#555; }
+
+  /* ===== 媒体の入口 ===== */
+  .media-row { display:flex; gap:10px; }
+  .mbtn {
+    flex:1; background:#fff; border:1px solid #ffd9e6; border-radius:14px; padding:12px 4px 10px;
+    display:flex; flex-direction:column; align-items:center; gap:6px; min-height:76px;
+  }
+  .mbtn svg { width:30px; height:30px; }
+  .mbtn span { font-size:12px; font-weight:700; color:#555; }
+
+  /* ===== フッター索引 ===== */
+  footer { margin-top:26px; background:#fff0f5; padding:22px 0 26px; }
+  footer .cols { display:flex; gap:20px; }
+  footer .col { flex:1; }
+  footer h3 { font-size:13px; font-weight:800; color:#c2437c; margin-bottom:8px; }
+  footer li { list-style:none; margin-bottom:2px; }
+  footer li a { display:inline-block; padding:5px 0; font-size:13px; color:#666; }
+  footer .copy { margin-top:18px; font-size:12px; color:#aaa; text-align:center; }
+  footer .flogo { font-weight:900; color:#e83e74; font-size:16px; margin-bottom:10px; letter-spacing:.04em; }
+
+  /* ===== 下部固定ナビ（固定） ===== */
+  nav.bottom {
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    background:rgba(255,255,255,.97); border-top:1px solid #ffd9e6;
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+    display:flex; gap:8px;
+  }
+  nav.bottom a {
+    flex:1; min-height:48px; border-radius:24px; border:1.5px solid #ffb9d2; background:#fff;
+    color:#c2437c; font-size:13px; font-weight:800;
+    display:flex; align-items:center; justify-content:center;
+  }
+  nav.bottom a.main { background:#ff5c8a; border-color:#ff5c8a; color:#fff; }
+</style>
+</head>
+<body>
+
+<!-- 追尾ヘッダー（固定） -->
+<header class="sticky">
+  <a class="logo" href="#">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff5c8a"/><circle cx="24" cy="24" r="15.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 4"/><text x="24" y="31" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">P</text></svg>
+    <span>POINAVIA<small>ポイ活の総合案内所</small></span>
+  </a>
+  <div class="hbtns">
+    <a class="hbtn" href="#search" aria-label="探す">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg>
+    </a>
+    <a class="hbtn" href="#sites">サイト一覧</a>
+  </div>
+</header>
+
+<!-- 1. 冒頭の案内文 -->
+<section class="hero">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h1>ポイ活の入口、<br><span class="pink">全部ここに。</span></h1>
+        <p class="lead">POINAVIAはポイ活の総合案内所です。比べる・確かめる・速報・学ぶなど、目的に合った専門サイトへご案内します。</p>
+      </div>
+      <div class="art">
+        <svg viewBox="0 0 104 104" aria-hidden="true">
+          <rect x="49" y="30" width="6" height="62" rx="3" fill="#c2437c"/>
+          <rect x="14" y="34" width="46" height="17" rx="8.5" fill="#ff5c8a"/>
+          <path d="M60 42.5 L50 36 L50 49 Z" fill="#ff5c8a"/>
+          <rect x="44" y="12" width="46" height="17" rx="8.5" fill="#ff8a3d"/>
+          <path d="M44 20.5 L54 14 L54 27 Z" fill="#ff8a3d"/>
+          <circle cx="24" cy="42" r="4" fill="#fff"/><circle cx="78" cy="20" r="4" fill="#fff"/>
+          <circle cx="84" cy="84" r="11" fill="#ffd43b"/><circle cx="84" cy="84" r="7.5" fill="none" stroke="#f08c00" stroke-width="2"/><text x="84" y="89" text-anchor="middle" font-size="10" font-weight="900" fill="#f08c00">P</text>
+          <rect x="30" y="90" width="44" height="5" rx="2.5" fill="#ffd9e6"/>
+        </svg>
+      </div>
+    </div>
+    <div class="cta-row">
+      <a class="cta main" href="#genre" data-u>はじめての方へ</a>
+      <a class="cta sub" href="#sites" data-u>全サイトを見る</a>
+    </div>
+    <div class="chip-row">
+      <a class="chip" href="#feature" data-u>人気のキャンペーン</a>
+      <a class="chip" href="#ranking" data-u>おすすめランキング</a>
+      <a class="chip" href="#genre" data-u>招待コードの確認</a>
+      <a class="chip" href="#faq" data-u>初心者ガイド</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 検索窓＋注目キーワード -->
+<section id="search">
+  <div class="wrap">
+    <h2 class="sec-title">探す</h2>
+    <form class="search-form" action="#" method="get" data-u>
+      <div class="box">
+        <input type="search" name="q" placeholder="サービス名・キーワードで探す" aria-label="検索キーワード">
+      </div>
+      <button type="submit">検索</button>
+    </form>
+    <p class="kw-label">注目キーワード</p>
+    <div class="kw-row">
+      <a class="kw" href="#news" data-u>ハピタス</a>
+      <a class="kw" href="#news" data-u>モッピー</a>
+      <a class="kw" href="#news" data-u>ワラウ</a>
+      <a class="kw" href="#news" data-u>12月キャンペーン</a>
+      <a class="kw" href="#genre" data-u>招待コード</a>
+      <a class="kw" href="#genre" data-u>ゲーム案件</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ジャンルの入口 -->
+<section id="genre">
+  <div class="wrap">
+    <h2 class="sec-title">ジャンルから選ぶ<span class="sub">専門サイトへご案内</span></h2>
+    <div class="genre-grid">
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M10 3h4M11 3v5.5L5.8 17a2.4 2.4 0 0 0 2.1 3.5h8.2a2.4 2.4 0 0 0 2.1-3.5L13 8.5V3"/><path d="M8 15h8"/></svg></span>
+        <b>検証ラボ</b><span>実測レビューで確かめる（POISHIRABE）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-8"/></svg></span>
+        <b>比べる物差し</b><span>額と実測で比べる（POIKURABE）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M13 6v12" stroke-dasharray="2.5 3"/></svg></span>
+        <b>コード確認</b><span>招待コードが使えるか確認（CODEMIKKE）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="#ff8a3d"><path d="M13 2 4.5 13.5H11L9.8 22 19 10h-6.5L13 2z"/></svg></span>
+        <b>速報</b><span>案件の変化をいち早く（POISIGNAL）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.8-1.6-4.2-2-8-2v14c3.8 0 6.2.4 8 2 1.8-1.6 4.2-2 8-2V4c-3.8 0-6.2.4-8 2z"/><path d="M12 6v14"/></svg></span>
+        <b>手ほどき講座</b><span>順番に学べる初心者向け（POILEARNIA）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="8" width="19" height="9" rx="4.5"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="16" cy="12" r=".6" fill="#e83e74"/><circle cx="18.2" cy="14" r=".6" fill="#e83e74"/></svg></span>
+        <b>ゲーム攻略</b><span>ゲームポイ活の案件と攻略（POIGAMEQUEST）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M4 20h16"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>記録の図鑑</b><span>みんなの実績を並べる（POIRECORD）</span>
+      </a>
+      <a class="tile" href="#" data-u>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="10" r="2.4"/><path d="M16.5 15.2c2.3.2 3.9 1.6 4.4 4.3"/></svg></span>
+        <b>参加型の広場</b><span>実績報告と評判が集まる（POILINKA）</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 目的・悩みから選ぶ -->
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">目的・悩みから選ぶ</h2>
+    <div class="wlist">
+      <a class="wrow" href="#" data-u><b>ポイントサイトを比べたい</b><span class="go">比べる物差しへ</span><span class="arr">›</span></a>
+      <a class="wrow" href="#" data-u><b>招待コードが使えるか確かめたい</b><span class="go">コード確認へ</span><span class="arr">›</span></a>
+      <a class="wrow" href="#" data-u><b>新しい案件を早く知りたい</b><span class="go">速報へ</span><span class="arr">›</span></a>
+      <a class="wrow" href="#" data-u><b>ポイ活の始め方を知りたい</b><span class="go">手ほどき講座へ</span><span class="arr">›</span></a>
+      <a class="wrow" href="#" data-u><b>みんなの実績を見たい</b><span class="go">記録の図鑑へ</span><span class="arr">›</span></a>
+      <a class="wrow" href="#" data-u><b>ゲームでポイ活したい</b><span class="go">ゲーム攻略へ</span><span class="arr">›</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 特集・ピックアップ -->
+<section id="feature">
+  <div class="wrap">
+    <h2 class="sec-title">特集・ピックアップ</h2>
+    <a class="banner pink" href="#news" data-u>
+      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="28" cy="44" r="17" fill="#ffd43b"/><circle cx="28" cy="44" r="12" fill="none" stroke="#f08c00" stroke-width="2.5"/><text x="28" y="50" text-anchor="middle" font-size="15" font-weight="900" fill="#f08c00">P</text><circle cx="50" cy="26" r="12" fill="#ffe066"/><circle cx="50" cy="26" r="8" fill="none" stroke="#f08c00" stroke-width="2"/><path d="M12 16l3 3M60 52l3 3M58 10l2.5 2.5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span><span class="tag">12月31日まで</span><b>ハピタス 紹介登録で最大2,300円分</b><span>12月の紹介キャンペーン実施中</span></span>
+    </a>
+    <a class="banner orange" href="#news" data-u>
+      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="14" y="26" width="44" height="34" rx="5" fill="#fff"/><rect x="14" y="26" width="44" height="10" rx="5" fill="#ffe8cc"/><path d="M36 26v34" stroke="#f96d1b" stroke-width="4"/><path d="M36 26c-6 0-10-3.4-10-7.4C26 15 28.6 13 31 13c3.4 0 5 4.4 5 13zm0 0c6 0 10-3.4 10-7.4C46 15 43.4 13 41 13c-3.4 0-5 4.4-5 13z" fill="#ffd8a8" stroke="#f96d1b" stroke-width="2"/></svg></span>
+      <span><span class="tag">12月31日まで</span><b>モッピー 紹介登録で最大2,000円分</b><span>12月の友達紹介キャンペーン</span></span>
+    </a>
+    <a class="banner berry" href="#news" data-u>
+      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M36 60c-8-6-16-12-16-21 0-5.4 4-9 8.6-9 3 0 5.8 1.6 7.4 4 1.6-2.4 4.4-4 7.4-4C48 30 52 33.6 52 39c0 9-8 15-16 21z" fill="#ffd6e7"/><path d="M20 18c2-4 6-6 9-5M52 18c-2-4-6-6-9-5" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="36" y="47" text-anchor="middle" font-size="13" font-weight="900" fill="#a61e4d">5倍</text></svg></span>
+      <span><span class="tag">12月6日まで</span><b>dipsファーム 毎日招待の報酬5倍</b><span>期間限定のスタートイベント</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- 6. 速報・キャンペーン -->
+<section id="news">
+  <div class="wrap">
+    <h2 class="sec-title">速報・キャンペーン<span class="sub">POISIGNALと連携</span></h2>
+    <div class="nlist">
+      <a class="nrow" href="#" data-u><span class="badge">速報</span><p>dipsファーム 毎日招待の報酬5倍は<span class="amt">12月6日まで</span></p></a>
+      <a class="nrow" href="#" data-u><span class="badge or">12月</span><p>ハピタス 紹介登録で<span class="amt">最大2,300円分</span>（12月31日まで）</p></a>
+      <a class="nrow" href="#" data-u><span class="badge or">12月</span><p>モッピー 紹介登録で<span class="amt">最大2,000円分</span>（12月31日まで）</p></a>
+      <a class="nrow" href="#" data-u><span class="badge">常時</span><p>ワラウ 紹介登録で<span class="amt">最大2,500円分</span></p></a>
+      <a class="nrow" href="#" data-u><span class="badge gy">案内</span><p>案件の変化は速報サイトPOISIGNALでお知らせしています</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ランキング -->
+<section id="ranking">
+  <div class="wrap">
+    <h2 class="sec-title">おすすめランキング</h2>
+    <div class="rlist">
+      <a class="rrow top1" href="#" data-u>
+        <span class="no">1</span>
+        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">W</text></svg></span>
+        <span><b>ワラウ</b><span class="amt">紹介登録で最大2,500円分</span></span><span class="arr">›</span>
+      </a>
+      <a class="rrow" href="#" data-u>
+        <span class="no">2</span>
+        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">H</text></svg></span>
+        <span><b>ハピタス</b><span class="amt">紹介登録で最大2,300円分</span></span><span class="arr">›</span>
+      </a>
+      <a class="rrow" href="#" data-u>
+        <span class="no">3</span>
+        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">M</text></svg></span>
+        <span><b>モッピー</b><span class="amt">紹介登録で最大2,000円分</span></span><span class="arr">›</span>
+      </a>
+      <a class="rrow" href="#" data-u>
+        <span class="no">4</span>
+        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff8ec"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#f08c00">d</text></svg></span>
+        <span><b>dipsファーム</b><span class="amt">毎日招待の報酬5倍（12月6日まで）</span></span><span class="arr">›</span>
+      </a>
+      <a class="rrow" href="#" data-u>
+        <span class="no">5</span>
+        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">C</text></svg></span>
+        <span><b>ちょびリッチ</b><span class="amt">お友達紹介はこちら</span></span><span class="arr">›</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 全サイトの入口 -->
+<section id="sites">
+  <div class="wrap">
+    <h2 class="sec-title">全サイトの入口</h2>
+    <div class="slist">
+      <a class="scard" href="#" data-u><span class="plate p1">P</span><span><b>POINAVIA</b><span>全体の玄関・総合案内所（このサイト）</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p2">調</span><span><b>POISHIRABE</b><span>実測レビューの検証ラボ</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p3">比</span><span><b>POIKURABE</b><span>額と実測で比べる物差し</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p4">コ</span><span><b>CODEMIKKE</b><span>招待コードが使えるか確かめる道具</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p5">速</span><span><b>POISIGNAL</b><span>案件の変化を知らせる速報メディア</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p6">学</span><span><b>POILEARNIA</b><span>順番に学べる手ほどき講座</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p7">攻</span><span><b>POIGAMEQUEST</b><span>ゲームポイ活の案件と攻略Wiki</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p8">記</span><span><b>POIRECORD</b><span>みんなの実績の記録の図鑑</span></span><span class="arr">›</span></a>
+      <a class="scard" href="#" data-u><span class="plate p9">広</span><span><b>POILINKA</b><span>実績報告と評判が集まる参加型の広場</span></span><span class="arr">›</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 9. みんなの実績・声 -->
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">みんなの実績・声</h2>
+    <div class="guide-box">
+      <div class="hd">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f08c00" stroke-width="2" stroke-linecap="round"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M4 20h16"/><path d="M10 20v-5h4v5"/></svg>
+        <b>実績は専門サイトに集まっています</b>
+      </div>
+      <p>みんなの実績や体験談は、記録の図鑑（POIRECORD）と参加型の広場（POILINKA）で集めています。集まった実績は、このページにも見出しでご紹介していきます。</p>
+      <div class="chip-row">
+        <a class="chip" href="#" data-u>実績の図鑑を見る</a>
+        <a class="chip" href="#" data-u>参加型の広場へ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. お知らせ・新着 -->
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">お知らせ・新着</h2>
+    <div class="olist">
+      <a class="orow" href="#news" data-u><time>12/1</time><p>12月のキャンペーン情報を反映しました</p></a>
+      <a class="orow" href="#news" data-u><time>12/1</time><p>ハピタス・モッピーの12月紹介キャンペーンを掲載しました</p></a>
+      <a class="orow" href="#news" data-u><time>12/1</time><p>dipsファーム毎日招待の報酬5倍は12月6日までです</p></a>
+      <a class="orow" href="#genre" data-u><time>12/1</time><p>ジャンル案内ページを更新しました</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. よくある質問 -->
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">よくある質問</h2>
+    <details class="faq-i" data-u>
+      <summary><span class="q">Q</span>ポイ活は無料で始められますか？<span class="pm">＋</span></summary>
+      <p class="a">はい。紹介しているポイントサイトは登録も利用も無料です。案件ごとに条件が決まっているので、始める前に条件を確認してください。</p>
+    </details>
+    <details class="faq-i" data-u>
+      <summary><span class="q">Q</span>どのサイトから始めるのがいいですか？<span class="pm">＋</span></summary>
+      <p class="a">迷ったらランキング上位のサイトからがおすすめです。比べたい方は「比べる物差し（POIKURABE）」で額と条件を見比べてください。</p>
+    </details>
+    <details class="faq-i" data-u>
+      <summary><span class="q">Q</span>招待コードはどこで確認できますか？<span class="pm">＋</span></summary>
+      <p class="a">「コード確認（CODEMIKKE）」で、サービスごとに今も使えるかを日付つきで確認できます。</p>
+    </details>
+    <details class="faq-i" data-u>
+      <summary><span class="q">Q</span>案件の新着はどこで分かりますか？<span class="pm">＋</span></summary>
+      <p class="a">「速報（POISIGNAL）」で案件の変化をお知らせしています。このページの速報欄にも見出しが出ます。</p>
+    </details>
+    <details class="faq-i" data-u>
+      <summary><span class="q">Q</span>みんなの実績は見られますか？<span class="pm">＋</span></summary>
+      <p class="a">「記録の図鑑（POIRECORD）」に実績を並べています。「参加型の広場（POILINKA）」では実績報告や評判も集まっています。</p>
+    </details>
+  </div>
+</section>
+
+<!-- 12. 媒体の入口 -->
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">媒体の入口</h2>
+    <div class="media-row">
+      <a class="mbtn" href="#" data-u>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+        <span>X</span>
+      </a>
+      <a class="mbtn" href="#" data-u>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#e83e74" stroke="none"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a class="mbtn" href="#" data-u>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6"/></svg>
+        <span>note</span>
+      </a>
+      <a class="mbtn" href="#" data-u>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ff8a3d" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v10.5H11L6 20v-4.5H4z"/></svg>
+        <span>掲示板</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- フッター索引 -->
+<footer>
+  <div class="wrap">
+    <p class="flogo">POINAVIA</p>
+    <div class="cols">
+      <div class="col">
+        <h3>サイト</h3>
+        <ul>
+          <li><a href="#sites">POINAVIA</a></li>
+          <li><a href="#sites">POISHIRABE</a></li>
+          <li><a href="#sites">POIKURABE</a></li>
+          <li><a href="#sites">CODEMIKKE</a></li>
+          <li><a href="#sites">POISIGNAL</a></li>
+          <li><a href="#sites">POILEARNIA</a></li>
+          <li><a href="#sites">POIGAMEQUEST</a></li>
+          <li><a href="#sites">POIRECORD</a></li>
+          <li><a href="#sites">POILINKA</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>案内</h3>
+        <ul>
+          <li><a href="#">このサイトについて</a></li>
+          <li><a href="#">お問い合わせ</a></li>
+          <li><a href="#">ニュースレター</a></li>
+          <li><a href="#">プライバシー</a></li>
+          <li><a href="#">利用規約</a></li>
+          <li><a href="#">広告掲載について</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>媒体</h3>
+        <ul>
+          <li><a href="#">X</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">note</a></li>
+          <li><a href="#">掲示板</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© POINAVIA</p>
+  </div>
+</footer>
+
+<!-- 下部固定ナビ（固定） -->
+<nav class="bottom">
+  <a href="#" data-u>トップ</a>
+  <a href="#genre" data-u>ジャンル</a>
+  <a href="#search" class="main" data-u>探す</a>
+  <a href="#news" data-u>速報</a>
+  <a href="#sites" data-u>索引</a>
+</nav>
+
+</body>
+</html>
