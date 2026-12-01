@@ -129,6 +129,41 @@ footer .note{ font-size:10.5px; line-height:1.7; color:#a89a80; margin-top:14px;
 footer .copy{ font-size:10.5px; color:#a89a80; margin-top:10px;}
 .proto{ background:#b91c1c; color:#fff; text-align:center; font-size:11px; font-weight:900;
 padding:6px; letter-spacing:.05em;}
+/* ===== 実績帯 ===== */
+.trust{ background:#fff; border-bottom:2px solid var(--line); padding:10px 12px;
+display:flex; justify-content:center; gap:8px 18px; flex-wrap:wrap; text-align:center;}
+.trust .ti{ font-size:11.5px; font-weight:800; color:var(--sub); white-space:nowrap;}
+.trust .ti b{ color:var(--pink-d); font-size:14px; font-weight:900;}
+/* ===== 検索窓（簡易） ===== */
+.search{ margin-bottom:14px;}
+.search input{ width:100%; border:2px solid var(--line); border-radius:999px; background:#fff;
+padding:11px 16px; font-size:13px; font-weight:700; color:var(--ink); outline:none;}
+.search input::placeholder{ color:#b6ab97;}
+/* ===== 交換先チップ ===== */
+.chips{ display:flex; flex-wrap:wrap; gap:8px;}
+.chip{ background:var(--card); border:1.5px solid var(--line); border-radius:999px;
+padding:7px 13px; font-size:12px; font-weight:800;}
+.chips-note{ font-size:11px; color:var(--sub); margin-top:9px; line-height:1.6;}
+/* ===== 利用者の声 ===== */
+.voice{ background:var(--card); border:1.5px solid var(--line); border-radius:var(--radius);
+padding:12px 14px; margin-bottom:10px;}
+.voice .who{ font-size:10.5px; font-weight:900; color:var(--orange); letter-spacing:.05em;}
+.voice .what{ font-size:12.5px; line-height:1.65; margin-top:4px; text-wrap:pretty;}
+/* ===== FAQ ===== */
+.faq-item{ background:var(--card); border:1.5px solid var(--line); border-radius:var(--radius);
+padding:12px 14px; margin-bottom:10px;}
+.faq-item .q{ font-size:13px; font-weight:900; line-height:1.55;}
+.faq-item .q::before{ content:"Q. "; color:var(--pink-d);}
+.faq-item .a{ font-size:12.5px; line-height:1.7; color:#5c564c; margin-top:6px; text-wrap:pretty;}
+.faq-item .a::before{ content:"A. "; font-weight:900; color:var(--orange);}
+/* ===== 下部固定CTAバー ===== */
+.fixed-cta{ position:fixed; left:50%; transform:translateX(-50%); bottom:0; width:100%;
+max-width:430px; z-index:20; background:rgba(255,255,255,.94); border-top:2px solid var(--line);
+padding:10px 14px calc(10px + env(safe-area-inset-bottom));}
+.fixed-cta a{ display:block; text-align:center; background:var(--pink); color:#fff;
+font-weight:900; font-size:14.5px; padding:13px; border-radius:999px; text-decoration:none;
+box-shadow:0 3px 0 var(--pink-d);}
+.phone{ padding-bottom:72px;}
 /* ===== 改行制御（語句単位で割らない） ===== */
 .nb{ white-space:nowrap;}
 </style>
@@ -156,9 +191,15 @@ padding:6px; letter-spacing:.05em;}
 <!-- ヒーロー／登録CTA -->
 <div class="hero">
 <h1>いつもの買い物・ゲーム・登録が<br>ポイントに変わる♪</h1>
-<p>POINAVIAは、メアが厳選したポイ活サービスをまとめた入口サイト。<br>紹介コードと特典をぜんぶ見える化しています。</p>
+<p><span class="nb">POINAVIAは、</span><span class="nb">メアが</span><span class="nb">厳選した</span><span class="nb">ポイ活サービスを</span><span class="nb">まとめた</span><span class="nb">入口サイト。</span><br><span class="nb">紹介コードと</span><span class="nb">特典を</span><span class="nb">ぜんぶ</span><span class="nb">見える化しています。</span></p>
 <a class="cta" href="#osusume">おすすめ案件を見てみる</a>
 <span class="free">登録無料・紹介コードはタップでコピーできます</span>
+</div>
+
+<!-- 実績帯 -->
+<div class="trust">
+<span class="ti">掲載サービス <b>22件</b></span>
+<span class="ti">紹介コードと特典を <b>ぜんぶ公開中</b></span>
 </div>
 
 <!-- キャンペーン帯 -->
@@ -188,9 +229,20 @@ padding:6px; letter-spacing:.05em;}
 </div>
 </section>
 
+<!-- 貯め方3ステップ -->
+<section>
+<div class="sec-title">ポイントの貯め方</div>
+<div class="steps">
+<div class="step"><span class="sn">STEP 1</span><div class="st">気になるサービスを<br>さがす</div></div>
+<div class="step"><span class="sn">STEP 2</span><div class="st">紹介コードを使って<br>登録・利用する</div></div>
+<div class="step"><span class="sn">STEP 3</span><div class="st">条件を満たして<br>ポイントGET♪</div></div>
+</div>
+</section>
+
 <!-- おすすめ案件カード -->
 <section id="osusume">
 <div class="sec-title">おすすめ案件<span class="more">全22サービス掲載中</span></div>
+<div class="search"><input type="search" placeholder="サービス名でさがす（例：ハピタス）" aria-label="サービス名でさがす"></div>
 
 <!-- Freecash -->
 <article class="card">
@@ -204,10 +256,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">紹介登録で¥1,430のボーナスがもらえます</div>
+<div class="txt"><span class="nb">紹介登録で</span><span class="nb">¥1,430の</span><span class="nb">ボーナスが</span><span class="nb">もらえます</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>もらったあとも、お友達を紹介すると1人につき最大¥1,786もらえます</p>
-<p class="card-detail"><span class="lbl">詳細</span>紹介リンクから登録するとボーナスの対象になります。ゲームをプレイして貯めた分は、換金して受け取れます</p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">もらった</span><span class="nb">あとも、</span><span class="nb">お友達を</span><span class="nb">紹介すると</span><span class="nb">1人につき</span><span class="nb">最大¥1,786</span><span class="nb">もらえます</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">紹介リンクから</span><span class="nb">登録すると</span><span class="nb">ボーナスの</span><span class="nb">対象に</span><span class="nb">なります。</span><span class="nb">ゲームを</span><span class="nb">プレイして</span><span class="nb">貯めた</span><span class="nb">分は、</span><span class="nb">換金して</span><span class="nb">受け取れます</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">紹介コード</span><span class="cv">3BQLXB</span></div>
 <button class="copy-btn" data-code="3BQLXB">コピー</button>
@@ -227,10 +279,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">紹介登録で最大2,500円分もらえます</div>
+<div class="txt"><span class="nb">紹介登録で</span><span class="nb">最大2,500円分</span><span class="nb">もらえます</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>もらったあとも、お友達を紹介すると1人につき300ptもらえます</p>
-<p class="card-detail"><span class="lbl">詳細</span>内訳は、<span class="nb">はじめての方限定500pt</span>、<span class="nb">はじめてのお買い物500pt</span>、<span class="nb">アプリ広告で最大500pt</span>、<span class="nb">あんしん保証1,000ptです</span>。<span class="nb">あんしん保証</span>は、<span class="nb">対象広告</span>を<span class="nb">3件以上</span><span class="nb">利用</span>して<span class="nb">5,000pt</span><span class="nb">貯める</span>と<span class="nb">もらえます</span>。<span class="nb">登録</span>は<span class="nb">2027年1月31日</span>までが<span class="nb">対象です</span></p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">もらった</span><span class="nb">あとも、</span><span class="nb">お友達を</span><span class="nb">紹介すると</span><span class="nb">1人につき</span><span class="nb">300pt</span><span class="nb">もらえます</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">内訳は、</span><span class="nb">はじめての方限定500pt、</span><span class="nb">はじめてのお買い物500pt、</span><span class="nb">アプリ広告で</span><span class="nb">最大500pt、</span><span class="nb">あんしん保証1,000ptです。</span><span class="nb">あんしん保証は、</span><span class="nb">対象広告を</span><span class="nb">3件以上</span><span class="nb">利用して</span><span class="nb">5,000pt</span><span class="nb">貯めると</span><span class="nb">もらえます。</span><span class="nb">登録は</span><span class="nb">2027年1月31日までが</span><span class="nb">対象です</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">紹介コード</span><span class="cv">bEs7</span></div>
 <button class="copy-btn" data-code="bEs7">コピー</button>
@@ -250,10 +302,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">紹介登録で最大2,300円分もらえます</div>
+<div class="txt"><span class="nb">紹介登録で</span><span class="nb">最大2,300円分</span><span class="nb">もらえます</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>もらえるのは登録のときだけじゃありません。<span class="nb">お友達</span>を紹介すると、さらに最大3,000円分もらえます</p>
-<p class="card-detail"><span class="lbl">詳細</span>たとえば、新規登録とメール認証、3日連続<span class="nb">ログイン</span>で100pt、広告の利用で合計5,000pt以上が有効になると1,400ptがもらえます。紹介コードは登録完了後48時間以内なら後から入力できます</p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">もらえるのは</span><span class="nb">登録の</span><span class="nb">ときだけじゃ</span><span class="nb">ありません。</span><span class="nb">お友達を</span><span class="nb">紹介すると、</span><span class="nb">さらに</span><span class="nb">最大3,000円分</span><span class="nb">もらえます</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">たとえば、</span><span class="nb">新規登録と</span><span class="nb">メール認証、</span><span class="nb">3日連続ログインで</span><span class="nb">100pt、</span><span class="nb">広告の</span><span class="nb">利用で</span><span class="nb">合計5,000pt以上が</span><span class="nb">有効に</span><span class="nb">なると</span><span class="nb">1,400ptが</span><span class="nb">もらえます。</span><span class="nb">紹介コードは</span><span class="nb">登録完了後</span><span class="nb">48時間以内なら</span><span class="nb">後から</span><span class="nb">入力できます</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">紹介コード</span><span class="cv">INXAHV</span></div>
 <button class="copy-btn" data-code="INXAHV">コピー</button>
@@ -273,10 +325,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">紹介登録で最大2,000円分もらえます</div>
+<div class="txt"><span class="nb">紹介登録で</span><span class="nb">最大2,000円分</span><span class="nb">もらえます</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>登録特典をもらったあとも、お友達を紹介すると最大2,000円分もらえます</p>
-<p class="card-detail"><span class="lbl">詳細</span>入会月の翌々月末日までに、広告利用で5,000P以上を獲得すると2,000Pがもらえます</p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">登録特典を</span><span class="nb">もらった</span><span class="nb">あとも、</span><span class="nb">お友達を</span><span class="nb">紹介すると</span><span class="nb">最大2,000円分</span><span class="nb">もらえます</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">入会月の</span><span class="nb">翌々月末日までに、</span><span class="nb">広告利用で</span><span class="nb">5,000P以上を</span><span class="nb">獲得すると</span><span class="nb">2,000Pが</span><span class="nb">もらえます</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">紹介コード</span><span class="cv">7xaGA123</span></div>
 <button class="copy-btn" data-code="7xaGA123">コピー</button>
@@ -296,10 +348,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">新規登録で最大<span class="nb">6,000円分</span>の報酬チャンス</div>
+<div class="txt"><span class="nb">新規登録で</span><span class="nb">最大6,000円分の</span><span class="nb">報酬チャンス</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>登録したあとも、お友達を紹介すると紹介した側にも特典があります</p>
-<p class="card-detail"><span class="lbl">詳細</span>登録のときはWi-Fiを切って、モバイル通信で<span class="nb">紹介リンク</span>を直接開くのが条件です</p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">登録した</span><span class="nb">あとも、</span><span class="nb">お友達を</span><span class="nb">紹介すると</span><span class="nb">紹介した</span><span class="nb">側にも</span><span class="nb">特典が</span><span class="nb">あります</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">登録の</span><span class="nb">ときは</span><span class="nb">Wi-Fiを</span><span class="nb">切って、</span><span class="nb">モバイル通信で</span><span class="nb">紹介リンクを</span><span class="nb">直接</span><span class="nb">開くのが</span><span class="nb">条件です</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">紹介コード</span><span class="cv">284097117</span></div>
 <button class="copy-btn" data-code="284097117">コピー</button>
@@ -319,10 +371,10 @@ padding:6px; letter-spacing:.05em;}
 </div>
 <div class="card-main">
 <div class="lbl">メイン ― 登録特典</div>
-<div class="txt">招待コード登録で500ポイントもらえます</div>
+<div class="txt"><span class="nb">招待コード登録で</span><span class="nb">500ポイント</span><span class="nb">もらえます</span></div>
 </div>
-<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span>もらったあとも、お友達を招待すると1人につき500ポイント、30人で5,000ポイントもらえます</p>
-<p class="card-detail"><span class="lbl">詳細</span><span class="nb">登録後24時間以内</span>に<span class="nb">招待コード</span>を<span class="nb">入力すると</span><span class="nb">500ポイント</span>。さらに<span class="nb">ショップ</span>で<span class="nb">コイン</span>を<span class="nb">購入すると</span>、<span class="nb">限定ガチャ</span>が<span class="nb">引ける</span><span class="nb">100コイン</span>も<span class="nb">もらえます</span></p>
+<p class="card-sub"><span class="lbl">サブ ― 紹介でもっとお得</span><span class="nb">もらった</span><span class="nb">あとも、</span><span class="nb">お友達を</span><span class="nb">招待すると</span><span class="nb">1人につき</span><span class="nb">500ポイント、</span><span class="nb">30人で</span><span class="nb">5,000ポイント</span><span class="nb">もらえます</span></p>
+<p class="card-detail"><span class="lbl">詳細</span><span class="nb">登録後24時間以内に</span><span class="nb">招待コードを</span><span class="nb">入力すると</span><span class="nb">500ポイント。</span><span class="nb">さらに</span><span class="nb">ショップで</span><span class="nb">コインを</span><span class="nb">購入すると、</span><span class="nb">限定ガチャが</span><span class="nb">引ける</span><span class="nb">100コインも</span><span class="nb">もらえます</span></p>
 <div class="code-row">
 <div class="code-box"><span class="cl">招待コード</span><span class="cv">AZ3pOY</span></div>
 <button class="copy-btn" data-code="AZ3pOY">コピー</button>
@@ -340,6 +392,56 @@ padding:6px; letter-spacing:.05em;}
 <a href="#"><span class="no r3">3</span><span><span class="rn">TikTok</span><div class="rm">新規登録で最大<span class="nb">6,000円分</span>の報酬チャンス</div></span><span class="arrow">›</span></a>
 <a href="#"><span class="no">4</span><span><span class="rn">モッピー</span><div class="rm">紹介登録で最大2,000円分もらえます</div></span><span class="arrow">›</span></a>
 <a href="#"><span class="no">5</span><span><span class="rn">ハピタス</span><div class="rm">紹介登録で最大2,300円分もらえます</div></span><span class="arrow">›</span></a>
+</div>
+</section>
+
+<!-- 交換先 -->
+<section>
+<div class="sec-title">ポイントの交換先</div>
+<div class="chips">
+<span class="chip">現金（銀行振込）</span>
+<span class="chip">PayPayポイント</span>
+<span class="chip">楽天ポイント</span>
+<span class="chip">Amazonギフト券</span>
+<span class="chip">dポイント</span>
+<span class="chip">Pontaポイント</span>
+<span class="chip">nanacoポイント</span>
+<span class="chip">Google Play ギフトコード</span>
+</div>
+<p class="chips-note">交換先はサービスごとに異なります。各サービスの詳細は案件カードからご確認ください。</p>
+</section>
+
+<!-- 利用者の声 -->
+<section>
+<div class="sec-title">利用者の声</div>
+<div class="voice">
+<div class="who">30代 ・ ポイ活歴1年</div>
+<p class="what">紹介コードがカードに大きく出ているので、登録のときに入れ忘れることがなくなりました。</p>
+</div>
+<div class="voice">
+<div class="who">20代 ・ ポイ活歴 半年</div>
+<p class="what">特典の金額が最初から見えるので、どのサービスから始めるか決めやすかったです。</p>
+</div>
+<div class="voice">
+<div class="who">40代 ・ ポイ活歴2年</div>
+<p class="what">キャンペーンの期限がまとめて見られるのが便利。終わる前に気づけました。</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section>
+<div class="sec-title">よくある質問</div>
+<div class="faq-item">
+<div class="q">登録は無料ですか？</div>
+<p class="a">はい。このページで紹介しているサービスの登録はすべて無料です。料金が発生する案件は、カードの詳細に明記しています。</p>
+</div>
+<div class="faq-item">
+<div class="q">紹介コードはどこで入力しますか？</div>
+<p class="a">各サービスの登録画面に紹介コードの入力欄があります。カードの「コピー」ボタンでコードをコピーしてから登録すると入れ忘れを防げます。登録後に後付けできるサービスもあります。</p>
+</div>
+<div class="faq-item">
+<div class="q">貯めたポイントは現金に換えられますか？</div>
+<p class="a">サービスによりますが、多くのポイントサイトでは銀行振込で現金化できます。ほかにも電子マネーやギフト券など、交換先はサービスごとに用意されています。</p>
 </div>
 </section>
 
@@ -369,6 +471,9 @@ padding:6px; letter-spacing:.05em;}
 <p class="note">本ページはPOINAVIAの内部試作プレビューです。特典の金額・条件は各サービスの公式情報をもとに記載していますが、最新情報は各公式サイトでご確認ください。紹介コードの特典には条件・期限がある場合があります。</p>
 <p class="copy">© メアのポイ活メディア</p>
 </footer>
+
+<!-- 下部固定CTAバー -->
+<div class="fixed-cta"><a href="#osusume">おすすめ案件を見る</a></div>
 
 </div>
 <script>
