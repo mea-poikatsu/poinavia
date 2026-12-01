@@ -12,7 +12,7 @@
 --green:#1db954; --radius:16px;
 }
 body{ font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
-background:#f2e8d8; color:var(--ink);}
+background:#f2e8d8; color:var(--ink); overflow-wrap:anywhere;}
 /* ===== 幅フィットの防御（2026-12-01 外部の確立した定石＋提供資料の基本設定を適用） ===== */
 html,body{ width:100%; max-width:100%; overflow-x:hidden; overflow-x:clip;}
 img,svg,video,canvas,iframe{ display:block; max-width:100%; height:auto;}
@@ -143,7 +143,7 @@ display:flex; justify-content:center; gap:8px 18px; flex-wrap:wrap; text-align:c
 /* ===== 検索窓（簡易） ===== */
 .search{ margin-bottom:14px;}
 .search input{ width:100%; border:2px solid var(--line); border-radius:999px; background:#fff;
-padding:11px 16px; font-size:13px; font-weight:700; color:var(--ink); outline:none;}
+padding:11px 16px; font-size:16px; font-weight:700; color:var(--ink); outline:none;}
 .search input::placeholder{ color:#b6ab97;}
 /* ===== 交換先チップ ===== */
 .chips{ display:flex; flex-wrap:wrap; gap:8px;}
