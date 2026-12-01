@@ -25,6 +25,15 @@
   section { padding:22px 0 6px; }
   .nb { white-space:nowrap; }
 
+  /* ===== 画像プレースホルダ枠（簡易） ===== */
+  .imgph {
+    display:inline-flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
+    border:1.5px dashed #e2a0bc; background:#fdf3f7; border-radius:8px;
+    padding:4px; text-align:center; line-height:1.3; vertical-align:middle;
+  }
+  .imgph .imgph-n { font-size:9px; font-weight:700; color:#a04a68; }
+  .imgph .imgph-l { font-size:8px; color:#999; }
+
   /* ===== 追尾ヘッダー（固定） ===== */
   header.sticky {
     position:sticky; top:0; z-index:50;
@@ -32,7 +41,7 @@
     display:flex; align-items:center; gap:10px; padding:8px 16px; min-height:52px;
   }
   .logo { display:flex; align-items:center; gap:8px; font-weight:900; font-size:20px; letter-spacing:.04em; color:#e83e74; }
-  .logo svg { width:30px; height:30px; flex:none; }
+  .logo .imgph { width:58px; min-height:40px; flex:none; }
   .logo small { display:block; font-size:9px; font-weight:700; color:#999; letter-spacing:.08em; line-height:1.2; }
   header.sticky .hbtns { margin-left:auto; display:flex; gap:8px; }
   .hbtn {
@@ -40,7 +49,7 @@
     display:inline-flex; align-items:center; justify-content:center; gap:4px;
     border:1.5px solid #ff5c8a; color:#e83e74; font-size:13px; font-weight:700; background:#fff;
   }
-  .hbtn svg { width:18px; height:18px; }
+  .hbtn .imgph { width:60px; min-height:34px; }
 
   /* ===== 冒頭の案内文 ===== */
   .hero { background:linear-gradient(160deg,#fff0f5 0%,#fffafc 70%); padding:20px 0 18px; }
@@ -49,7 +58,7 @@
   .hero h1 .pink { color:#e83e74; }
   .hero p.lead { margin-top:10px; font-size:14px; color:#555; }
   .hero .art { flex:none; width:104px; }
-  .hero .art svg { width:104px; height:104px; display:block; }
+  .hero .art .imgph { width:104px; height:104px; }
   .cta-row { display:flex; gap:10px; margin-top:16px; }
   .cta {
     flex:1; min-height:48px; border-radius:24px; display:flex; align-items:center; justify-content:center;
@@ -89,11 +98,7 @@
     background:#fff; border:1px solid #ffd9e6; border-radius:14px; padding:14px 12px;
     display:flex; flex-direction:column; gap:6px; min-height:104px;
   }
-  .tile .ic {
-    width:44px; height:44px; border-radius:50%; background:#fff0f5;
-    display:flex; align-items:center; justify-content:center;
-  }
-  .tile .ic svg { width:24px; height:24px; }
+  .tile .imgph { width:100%; height:56px; }
   .tile b { font-size:15px; color:#222; }
   .tile span { font-size:12px; color:#777; line-height:1.45; }
 
@@ -113,7 +118,7 @@
     display:flex; align-items:center; gap:12px; min-height:96px; overflow:hidden;
   }
   .banner .art { flex:none; width:72px; height:72px; }
-  .banner .art svg { width:72px; height:72px; display:block; }
+  .banner .art .imgph { width:72px; height:72px; }
   .banner .tag {
     display:inline-block; background:rgba(255,255,255,.92); color:#c2437c;
     font-size:11px; font-weight:800; border-radius:6px; padding:2px 8px; margin-bottom:6px;
@@ -148,8 +153,7 @@
     font-size:17px; font-weight:900; display:flex; align-items:center; justify-content:center;
   }
   .rrow.top1 .no { background:#ff5c8a; color:#fff; }
-  .rrow .ic { flex:none; width:36px; height:36px; }
-  .rrow .ic svg { width:36px; height:36px; display:block; }
+  .rrow .imgph { flex:none; width:80px; min-height:46px; }
   .rrow b { font-size:15px; color:#222; display:block; }
   .rrow .amt { font-size:13px; color:#e83e74; font-weight:800; }
   .rrow .arr { margin-left:auto; color:#ff5c8a; font-weight:900; font-size:18px; flex:none; }
@@ -176,7 +180,7 @@
     background:#fff8ec; border:1px solid #ffe1b8; border-radius:14px; padding:16px;
   }
   .guide-box .hd { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
-  .guide-box .hd svg { width:28px; height:28px; flex:none; }
+  .guide-box .hd .imgph { width:104px; min-height:42px; flex:none; }
   .guide-box .hd b { font-size:16px; color:#222; }
   .guide-box p { font-size:14px; color:#555; }
   .guide-box .chip-row { padding-top:12px; }
@@ -208,7 +212,7 @@
     flex:1; background:#fff; border:1px solid #ffd9e6; border-radius:14px; padding:12px 4px 10px;
     display:flex; flex-direction:column; align-items:center; gap:6px; min-height:76px;
   }
-  .mbtn svg { width:30px; height:30px; }
+  .mbtn .imgph { width:100%; min-height:46px; }
   .mbtn span { font-size:12px; font-weight:700; color:#555; }
 
   /* ===== フッター索引 ===== */
@@ -241,12 +245,12 @@
 <!-- 追尾ヘッダー（固定） -->
 <header class="sticky">
   <a class="logo" href="#">
-    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff5c8a"/><circle cx="24" cy="24" r="15.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 4"/><text x="24" y="31" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">P</text></svg>
+    <span class="imgph"><span class="imgph-n">画像：ロゴ</span><span class="imgph-l">リンク先：トップ</span></span>
     <span>POINAVIA<small>ポイ活の総合案内所</small></span>
   </a>
   <div class="hbtns">
     <a class="hbtn" href="#search" aria-label="探す">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg>
+      <span class="imgph"><span class="imgph-n">画像：検索アイコン</span><span class="imgph-l">リンク先：探す</span></span>
     </a>
     <a class="hbtn" href="#sites">サイト一覧</a>
   </div>
@@ -261,16 +265,7 @@
         <p class="lead">POINAVIAはポイ活の総合案内所です。比べる・確かめる・速報・学ぶなど、目的に合った専門サイトへご案内します。</p>
       </div>
       <div class="art">
-        <svg viewBox="0 0 104 104" aria-hidden="true">
-          <rect x="49" y="30" width="6" height="62" rx="3" fill="#c2437c"/>
-          <rect x="14" y="34" width="46" height="17" rx="8.5" fill="#ff5c8a"/>
-          <path d="M60 42.5 L50 36 L50 49 Z" fill="#ff5c8a"/>
-          <rect x="44" y="12" width="46" height="17" rx="8.5" fill="#ff8a3d"/>
-          <path d="M44 20.5 L54 14 L54 27 Z" fill="#ff8a3d"/>
-          <circle cx="24" cy="42" r="4" fill="#fff"/><circle cx="78" cy="20" r="4" fill="#fff"/>
-          <circle cx="84" cy="84" r="11" fill="#ffd43b"/><circle cx="84" cy="84" r="7.5" fill="none" stroke="#f08c00" stroke-width="2"/><text x="84" y="89" text-anchor="middle" font-size="10" font-weight="900" fill="#f08c00">P</text>
-          <rect x="30" y="90" width="44" height="5" rx="2.5" fill="#ffd9e6"/>
-        </svg>
+        <span class="imgph"><span class="imgph-n">画像：ヒーロー画像（案内所のイラスト）</span><span class="imgph-l">リンク先：なし（装飾）</span></span>
       </div>
     </div>
     <div class="cta-row">
@@ -314,35 +309,35 @@
     <h2 class="sec-title">ジャンルから選ぶ<span class="sub">専門サイトへご案内</span></h2>
     <div class="genre-grid">
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M10 3h4M11 3v5.5L5.8 17a2.4 2.4 0 0 0 2.1 3.5h8.2a2.4 2.4 0 0 0 2.1-3.5L13 8.5V3"/><path d="M8 15h8"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：検証ラボのアイコン</span><span class="imgph-l">リンク先：POISHIRABE</span></span>
         <b>検証ラボ</b><span>実測レビューで確かめる（POISHIRABE）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-8"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：比べる物差しのアイコン</span><span class="imgph-l">リンク先：POIKURABE</span></span>
         <b>比べる物差し</b><span>額と実測で比べる（POIKURABE）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M13 6v12" stroke-dasharray="2.5 3"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：コード確認のアイコン</span><span class="imgph-l">リンク先：CODEMIKKE</span></span>
         <b>コード確認</b><span>招待コードが使えるか確認（CODEMIKKE）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="#ff8a3d"><path d="M13 2 4.5 13.5H11L9.8 22 19 10h-6.5L13 2z"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：速報のアイコン</span><span class="imgph-l">リンク先：POISIGNAL</span></span>
         <b>速報</b><span>案件の変化をいち早く（POISIGNAL）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.8-1.6-4.2-2-8-2v14c3.8 0 6.2.4 8 2 1.8-1.6 4.2-2 8-2V4c-3.8 0-6.2.4-8 2z"/><path d="M12 6v14"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：手ほどき講座のアイコン</span><span class="imgph-l">リンク先：POILEARNIA</span></span>
         <b>手ほどき講座</b><span>順番に学べる初心者向け（POILEARNIA）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="8" width="19" height="9" rx="4.5"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="16" cy="12" r=".6" fill="#e83e74"/><circle cx="18.2" cy="14" r=".6" fill="#e83e74"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：ゲーム攻略のアイコン</span><span class="imgph-l">リンク先：POIGAMEQUEST</span></span>
         <b>ゲーム攻略</b><span>ゲームポイ活の案件と攻略（POIGAMEQUEST）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M4 20h16"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：記録の図鑑のアイコン</span><span class="imgph-l">リンク先：POIRECORD</span></span>
         <b>記録の図鑑</b><span>みんなの実績を並べる（POIRECORD）</span>
       </a>
       <a class="tile" href="#" data-u>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="10" r="2.4"/><path d="M16.5 15.2c2.3.2 3.9 1.6 4.4 4.3"/></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：参加型の広場のアイコン</span><span class="imgph-l">リンク先：POILINKA</span></span>
         <b>参加型の広場</b><span>実績報告と評判が集まる（POILINKA）</span>
       </a>
     </div>
@@ -369,15 +364,15 @@
   <div class="wrap">
     <h2 class="sec-title">特集・ピックアップ</h2>
     <a class="banner pink" href="#news" data-u>
-      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="28" cy="44" r="17" fill="#ffd43b"/><circle cx="28" cy="44" r="12" fill="none" stroke="#f08c00" stroke-width="2.5"/><text x="28" y="50" text-anchor="middle" font-size="15" font-weight="900" fill="#f08c00">P</text><circle cx="50" cy="26" r="12" fill="#ffe066"/><circle cx="50" cy="26" r="8" fill="none" stroke="#f08c00" stroke-width="2"/><path d="M12 16l3 3M60 52l3 3M58 10l2.5 2.5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span class="art"><span class="imgph"><span class="imgph-n">画像：特集バナー画像（ハピタス）</span><span class="imgph-l">リンク先：速報・キャンペーン</span></span></span>
       <span><span class="tag">12月31日まで</span><b>ハピタス 紹介登録で最大2,300円分</b><span>12月の紹介キャンペーン実施中</span></span>
     </a>
     <a class="banner orange" href="#news" data-u>
-      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="14" y="26" width="44" height="34" rx="5" fill="#fff"/><rect x="14" y="26" width="44" height="10" rx="5" fill="#ffe8cc"/><path d="M36 26v34" stroke="#f96d1b" stroke-width="4"/><path d="M36 26c-6 0-10-3.4-10-7.4C26 15 28.6 13 31 13c3.4 0 5 4.4 5 13zm0 0c6 0 10-3.4 10-7.4C46 15 43.4 13 41 13c-3.4 0-5 4.4-5 13z" fill="#ffd8a8" stroke="#f96d1b" stroke-width="2"/></svg></span>
+      <span class="art"><span class="imgph"><span class="imgph-n">画像：特集バナー画像（モッピー）</span><span class="imgph-l">リンク先：速報・キャンペーン</span></span></span>
       <span><span class="tag">12月31日まで</span><b>モッピー 紹介登録で最大2,000円分</b><span>12月の友達紹介キャンペーン</span></span>
     </a>
     <a class="banner berry" href="#news" data-u>
-      <span class="art"><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M36 60c-8-6-16-12-16-21 0-5.4 4-9 8.6-9 3 0 5.8 1.6 7.4 4 1.6-2.4 4.4-4 7.4-4C48 30 52 33.6 52 39c0 9-8 15-16 21z" fill="#ffd6e7"/><path d="M20 18c2-4 6-6 9-5M52 18c-2-4-6-6-9-5" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><text x="36" y="47" text-anchor="middle" font-size="13" font-weight="900" fill="#a61e4d">5倍</text></svg></span>
+      <span class="art"><span class="imgph"><span class="imgph-n">画像：特集バナー画像（dipsファーム）</span><span class="imgph-l">リンク先：速報・キャンペーン</span></span></span>
       <span><span class="tag">12月6日まで</span><b>dipsファーム 毎日招待の報酬5倍</b><span>期間限定のスタートイベント</span></span>
     </a>
   </div>
@@ -404,27 +399,27 @@
     <div class="rlist">
       <a class="rrow top1" href="#" data-u>
         <span class="no">1</span>
-        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">W</text></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：ワラウのサムネイル</span><span class="imgph-l">リンク先：ワラウの詳細ページ</span></span>
         <span><b>ワラウ</b><span class="amt">紹介登録で最大2,500円分</span></span><span class="arr">›</span>
       </a>
       <a class="rrow" href="#" data-u>
         <span class="no">2</span>
-        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">H</text></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：ハピタスのサムネイル</span><span class="imgph-l">リンク先：ハピタスの詳細ページ</span></span>
         <span><b>ハピタス</b><span class="amt">紹介登録で最大2,300円分</span></span><span class="arr">›</span>
       </a>
       <a class="rrow" href="#" data-u>
         <span class="no">3</span>
-        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">M</text></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：モッピーのサムネイル</span><span class="imgph-l">リンク先：モッピーの詳細ページ</span></span>
         <span><b>モッピー</b><span class="amt">紹介登録で最大2,000円分</span></span><span class="arr">›</span>
       </a>
       <a class="rrow" href="#" data-u>
         <span class="no">4</span>
-        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff8ec"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#f08c00">d</text></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：dipsファームのサムネイル</span><span class="imgph-l">リンク先：dipsファームの詳細ページ</span></span>
         <span><b>dipsファーム</b><span class="amt">毎日招待の報酬5倍（12月6日まで）</span></span><span class="arr">›</span>
       </a>
       <a class="rrow" href="#" data-u>
         <span class="no">5</span>
-        <span class="ic"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#fff0f5"/><text x="18" y="24" text-anchor="middle" font-size="15" font-weight="900" fill="#e83e74">C</text></svg></span>
+        <span class="imgph"><span class="imgph-n">画像：ちょびリッチのサムネイル</span><span class="imgph-l">リンク先：ちょびリッチの詳細ページ</span></span>
         <span><b>ちょびリッチ</b><span class="amt">お友達紹介はこちら</span></span><span class="arr">›</span>
       </a>
     </div>
@@ -455,7 +450,7 @@
     <h2 class="sec-title">みんなの実績・声</h2>
     <div class="guide-box">
       <div class="hd">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#f08c00" stroke-width="2" stroke-linecap="round"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M4 20h16"/><path d="M10 20v-5h4v5"/></svg>
+        <span class="imgph"><span class="imgph-n">画像：実績・声のアイコン</span><span class="imgph-l">リンク先：POIRECORD・POILINKA</span></span>
         <b>実績は専門サイトに集まっています</b>
       </div>
       <p>みんなの実績や体験談は、記録の図鑑（POIRECORD）と参加型の広場（POILINKA）で集めています。集まった実績は、このページにも見出しでご紹介していきます。</p>
@@ -513,19 +508,19 @@
     <h2 class="sec-title">媒体の入口</h2>
     <div class="media-row">
       <a class="mbtn" href="#" data-u>
-        <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+        <span class="imgph"><span class="imgph-n">画像：Xのアイコン</span><span class="imgph-l">リンク先：X</span></span>
         <span>X</span>
       </a>
       <a class="mbtn" href="#" data-u>
-        <svg viewBox="0 0 24 24" fill="none" stroke="#e83e74" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#e83e74" stroke="none"/></svg>
+        <span class="imgph"><span class="imgph-n">画像：Instagramのアイコン</span><span class="imgph-l">リンク先：Instagram</span></span>
         <span>Instagram</span>
       </a>
       <a class="mbtn" href="#" data-u>
-        <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6"/></svg>
+        <span class="imgph"><span class="imgph-n">画像：noteのアイコン</span><span class="imgph-l">リンク先：note</span></span>
         <span>note</span>
       </a>
       <a class="mbtn" href="#" data-u>
-        <svg viewBox="0 0 24 24" fill="none" stroke="#ff8a3d" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v10.5H11L6 20v-4.5H4z"/></svg>
+        <span class="imgph"><span class="imgph-n">画像：掲示板のアイコン</span><span class="imgph-l">リンク先：掲示板</span></span>
         <span>掲示板</span>
       </a>
     </div>
