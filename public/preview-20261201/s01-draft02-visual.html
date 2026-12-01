@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下書き02 可視化 — 画像パーツ・サイト情報の使い方 順位</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; background: #fffafc; color: #333; font-size: 15px; line-height: 1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; color: #e83e74; margin-bottom: 4px; }
+  .sub { font-size: 13px; color: #777; margin-bottom: 20px; }
+  h2 { font-size: 17px; color: #e83e74; border-left: 5px solid #ff5c8a; padding-left: 8px; margin: 26px 0 10px; }
+  h3 { font-size: 15px; margin: 16px 0 8px; color: #444; }
+  .bar-row { display: flex; align-items: center; gap: 8px; margin: 5px 0; }
+  .bar-rank { width: 26px; text-align: right; font-weight: bold; color: #e83e74; flex: none; }
+  .bar-label { width: 42%; flex: none; font-size: 13px; }
+  .bar-track { flex: 1; background: #ffe3ee; border-radius: 6px; height: 18px; position: relative; }
+  .bar-fill { background: #ff5c8a; height: 100%; border-radius: 6px; }
+  .bar-fill.sub2 { background: #ff8a3d; }
+  .bar-num { width: 34px; flex: none; font-size: 13px; font-weight: bold; }
+  .adopt { background: #fff; border: 2px solid #ff5c8a; border-radius: 10px; padding: 10px 12px; }
+  .cut { border-top: 2px dashed #bbb; margin-top: 10px; padding-top: 6px; }
+  .cut-label { font-size: 12px; color: #888; margin: 4px 0 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+  th, td { border: 1px solid #f3c6d8; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #ffe3ee; color: #b02a5b; }
+  .note { font-size: 12px; color: #888; margin-top: 6px; }
+  .tag { display: inline-block; background: #ff8a3d; color: #fff; border-radius: 999px; padding: 0 8px; font-size: 11px; margin-left: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>下書き02 可視化</h1>
+  <p class="sub">画像パーツ・サイト情報の使い方の頻度と順位（2026-12-02調査／母数20＝公式10＋大手10、トップ集計は19）</p>
+
+  <h2>全体の順位（トップページ・母数19）</h2>
+  <div class="adopt">
+    <div class="bar-row"><span class="bar-rank">1位</span><span class="bar-label">キャンペーンバナーの画像リンク</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-num">13件</span></div>
+    <div class="bar-row"><span class="bar-rank">2位</span><span class="bar-label">カテゴリ・ナビのテキストリンク</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><span class="bar-num">11件</span></div>
+    <div class="bar-row"><span class="bar-rank">2位</span><span class="bar-label">お知らせ・新着リスト</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><span class="bar-num">11件</span></div>
+    <div class="bar-row"><span class="bar-rank">4位</span><span class="bar-label">ランキング行型</span><div class="bar-track"><div class="bar-fill" style="width:77%"></div></div><span class="bar-num">10件</span></div>
+    <div class="bar-row"><span class="bar-rank">5位</span><span class="bar-label">カードの画像＋数値テキスト</span><div class="bar-track"><div class="bar-fill" style="width:69%"></div></div><span class="bar-num">9件</span></div>
+    <div class="bar-row"><span class="bar-rank">5位</span><span class="bar-label">バッジ・ラベル</span><div class="bar-track"><div class="bar-fill" style="width:69%"></div></div><span class="bar-num">9件</span></div>
+    <div class="bar-row"><span class="bar-rank">7位</span><span class="bar-label">サムネイル付き記事行</span><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><span class="bar-num">7件</span></div>
+    <div class="bar-row"><span class="bar-rank">8位</span><span class="bar-label">サイト・サービス索引</span><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div><span class="bar-num">6件</span></div>
+    <div class="bar-row"><span class="bar-rank">9位</span><span class="bar-label">実績・規模の数字の訴求</span><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div><span class="bar-num">4件</span></div>
+    <div class="bar-row"><span class="bar-rank">9位</span><span class="bar-label">ヒーロー／メインビジュアル</span><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div><span class="bar-num">4件</span></div>
+    <div class="cut">
+      <p class="cut-label">― 採用ラインはここまで（上位10位）―</p>
+      <div class="bar-row"><span class="bar-rank">11位</span><span class="bar-label">STEP・仕組みの図解</span><div class="bar-track"><div class="bar-fill sub2" style="width:23%"></div></div><span class="bar-num">3件</span></div>
+      <div class="bar-row"><span class="bar-rank">12位</span><span class="bar-label">交換先ロゴ並び／声／キーワード／FAQ／キャラ／No Image許容</span><div class="bar-track"><div class="bar-fill sub2" style="width:15%"></div></div><span class="bar-num">各2件</span></div>
+      <div class="bar-row"><span class="bar-rank">18位</span><span class="bar-label">認証バッジ画像／順位の画像化／アイコングリッド</span><div class="bar-track"><div class="bar-fill sub2" style="width:8%"></div></div><span class="bar-num">各1件</span></div>
+    </div>
+  </div>
+
+  <h2>区分別（トップ）</h2>
+  <h3>公式ポイントサイト（母数9）<span class="tag">バナーとカードが中核</span></h3>
+  <div class="bar-row"><span class="bar-label">バナー画像リンク</span><div class="bar-track"><div class="bar-fill" style="width:78%"></div></div><span class="bar-num">7件</span></div>
+  <div class="bar-row"><span class="bar-label">カード画像＋数値</span><div class="bar-track"><div class="bar-fill" style="width:67%"></div></div><span class="bar-num">6件</span></div>
+  <div class="bar-row"><span class="bar-label">バッジ・ラベル</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div><span class="bar-num">5件</span></div>
+  <div class="bar-row"><span class="bar-label">お知らせ・新着</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div><span class="bar-num">5件</span></div>
+  <div class="bar-row"><span class="bar-label">ランキング行型</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><span class="bar-num">4件</span></div>
+  <div class="bar-row"><span class="bar-label">実績数字／サムネイル行</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><span class="bar-num">各4件</span></div>
+
+  <h3>大手ポータル・メディア（母数10）<span class="tag">テキストリンクが中心</span></h3>
+  <div class="bar-row"><span class="bar-label">カテゴリ・ナビのテキストリンク</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div><span class="bar-num">8件</span></div>
+  <div class="bar-row"><span class="bar-label">お知らせ・新着</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div><span class="bar-num">6件</span></div>
+  <div class="bar-row"><span class="bar-label">バナー画像リンク</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div><span class="bar-num">6件</span></div>
+  <div class="bar-row"><span class="bar-label">ランキング行型</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div><span class="bar-num">6件</span></div>
+  <div class="bar-row"><span class="bar-label">索引</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div><span class="bar-num">4件</span></div>
+  <div class="bar-row"><span class="bar-label">バッジ・ラベル</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div><span class="bar-num">4件</span></div>
+
+  <h2>第2階層（母数3サイト）</h2>
+  <div class="bar-row"><span class="bar-rank">1位</span><span class="bar-label">行型リスト（画像＋数値）</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-num">2件</span></div>
+  <div class="bar-row"><span class="bar-rank">1位</span><span class="bar-label">条件・注意事項のテキスト詳細</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-num">2件</span></div>
+  <div class="bar-row"><span class="bar-rank">3位</span><span class="bar-label">大きなバナー／手順イラスト／パネル画像リンク／状態アイコン</span><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><span class="bar-num">各1件</span></div>
+  <p class="note">第2階層の読み：トップの行型リストがそのまま続き、詳細では条件・注意事項のテキストが厚くなる。画像はバナーと手順イラストに絞られる。</p>
+
+  <h2>S01への適用案（上位10位まで採用）</h2>
+  <table>
+    <tr><th>優先</th><th>要素</th><th>S01の適用先</th><th>作り方</th></tr>
+    <tr><td>1</td><td>バナー画像リンク</td><td>8 特集／9 速報の先頭枠</td><td>750×150級をWebPで画像リンク。文言は詰めず隣にテキストも置く</td></tr>
+    <tr><td>2</td><td>テキストリンク構成</td><td>6 ジャンルの入口／17 フッター索引</td><td>分類別テキストリンク＋小さいSVGアイコン</td></tr>
+    <tr><td>3</td><td>お知らせ・新着リスト</td><td>13 お知らせ・新着更新</td><td>日付＋見出しのテキスト行。画像は使わない</td></tr>
+    <tr><td>4</td><td>ランキング行型</td><td>10 ランキング</td><td>順位はテキスト、ロゴ小画像＋最大数テキスト</td></tr>
+    <tr><td>5</td><td>カード画像＋数値</td><td>11 全サイトの入口／9 速報の案件行</td><td>姉妹サイトのロゴ画像＋役割テキスト</td></tr>
+    <tr><td>6</td><td>バッジ・ラベル</td><td>9 速報のNEW等／8 特集の期間ラベル</td><td>テキストバッジ（CSS）。画像化しない</td></tr>
+    <tr><td>7</td><td>サムネイル付き記事行</td><td>12 実績・声／14 媒体の入口</td><td>実績はS08の実データのみ。捏造しない</td></tr>
+    <tr><td>8</td><td>索引</td><td>11（完全な索引は別ページへ）</td><td>トップに全部は載せない</td></tr>
+    <tr><td>9</td><td>実績数字の訴求</td><td>3 冒頭の案内文の中</td><td>数字はテキストで1行。画像化しない</td></tr>
+    <tr><td>10</td><td>ヒーロー</td><td>3 冒頭の案内文</td><td>全面画像にせず、案内文＋小イラスト＋テキストCTA</td></tr>
+  </table>
+  <p class="note">出典：下書き02（draft-02.md）。記録はページ構造・画像ファイル・寸法表記ベースで、ライブサイトの描画目視は未実施。</p>
+</div>
+</body>
+</html>
