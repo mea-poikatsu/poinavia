@@ -454,6 +454,9 @@
   .ad-frame{border:1.5px dashed var(--line);border-radius:10px;background:var(--pale);color:var(--ink-faint);display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.08em;text-align:center;padding:6px;min-height:0;height:62px;max-width:340px;margin:0 auto;width:100%}
   .ad-frame.wide{min-height:0;height:62px;max-width:340px}
   .ad-center{margin:14px 0 0}
+  .ad-slot{text-align:center}
+  .ad-pc{display:none}
+  @media (min-width:1024px){.ad-sp{display:none}.ad-pc{display:block}}
 
   /* ===== 空状態 ===== */
   .empty{display:none;border:1.5px dashed var(--line);border-radius:16px;padding:22px 16px;text-align:center;background:var(--panel)}
@@ -1217,7 +1220,8 @@
 
     <div class="ad-slot ad-center" aria-label="広告">
       <p class="ad-label">広告</p>
-      <div class="ad-frame wide" aria-hidden="true">広告枠</div>
+      <div class="ad-sp"><script src="https://adm.shinobi.jp/s/2bf66d3fa0f7b313d221ccbe4ad2aaad"></script></div>
+      <div class="ad-pc"><script src="https://adm.shinobi.jp/s/36245df0112ed5538fc93ea44079ca30"></script></div>
     </div>
 
     <!-- 始め方（収納式・初期は畳んだ状態） -->
@@ -1295,7 +1299,8 @@
       </section>
       <div class="ad-slot" aria-label="広告">
         <p class="ad-label">広告</p>
-        <div class="ad-frame" aria-hidden="true">広告枠</div>
+        <div class="ad-sp"><script src="https://adm.shinobi.jp/s/f63c83e07a0650fb68334a0b14bab322"></script></div>
+        <div class="ad-pc"><script src="https://adm.shinobi.jp/s/ba5c7a7702fcf065cc6027cd8e6b78d4"></script></div>
       </div>
       <section class="side-sec" id="news">
         <h2 class="band">お知らせ</h2>
@@ -1337,6 +1342,12 @@
       </div>
     </div>
   </section>
+</div>
+
+<div class="ad-slot" aria-label="広告">
+  <p class="ad-label">広告</p>
+  <div class="ad-sp"><script src="https://adm.shinobi.jp/s/8acf2a21544e83d361a725925f6286e1"></script></div>
+  <div class="ad-pc"><script src="https://adm.shinobi.jp/s/f995bd3106a4a6240a1f4a8621dcaa4e"></script></div>
 </div>
 
 <footer>
