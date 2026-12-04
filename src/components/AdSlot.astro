@@ -1,22 +1,20 @@
 ---
-// 忍者AdMaxの同期タグ（位置別スロットテスト 2026-11-21）。
+// 忍者AdMaxの同期タグ（POINAVIA専用枠 2026-12-05差し替え）。
 // position プロパティで位置ごとに枠を出し分ける（デフォルト top）。
-// 上: SP ID 1239768 / PC ID 1239769（既存枠）
-// 中: SP ID 1240153（mea-middle-sp） / PC ID 1240151（mea-middle-pc）
-// 下: SP ID 1240154（mea-bottom-sp） / PC ID 1240152（mea-bottom-pc）
+// 旧タグは別サイト「ポイ活ブログ」の枠で表示されなかったため、POINAVIA専用枠へ差し替え済み。
 const { position = 'top' } = Astro.props;
 const tags = {
   top: {
-    sp: 'https://adm.shinobi.jp/s/2bf66d3fa0f7b313d221ccbe4ad2aaad',
-    pc: 'https://adm.shinobi.jp/s/36245df0112ed5538fc93ea44079ca30',
+    sp: 'https://adm.shinobi.jp/s/1348eea4e5431bea9f60172b8933225e',
+    pc: 'https://adm.shinobi.jp/s/ac2f90c9d56fd41e9578aa72badeb626',
   },
   middle: {
-    sp: 'https://adm.shinobi.jp/s/f63c83e07a0650fb68334a0b14bab322',
-    pc: 'https://adm.shinobi.jp/s/ba5c7a7702fcf065cc6027cd8e6b78d4',
+    sp: 'https://adm.shinobi.jp/s/b1a6b5089effe92b2b9b5d2d5f357a77',
+    pc: 'https://adm.shinobi.jp/s/f4faab9fd90a4e2f4bc9e39d79a8c79b',
   },
   bottom: {
-    sp: 'https://adm.shinobi.jp/s/8acf2a21544e83d361a725925f6286e1',
-    pc: 'https://adm.shinobi.jp/s/f995bd3106a4a6240a1f4a8621dcaa4e',
+    sp: 'https://adm.shinobi.jp/s/d70e280d4601f57452d43e38cdb45196',
+    pc: 'https://adm.shinobi.jp/s/9ff01773af7d225f961bbd4a08f37b43',
   },
 };
 const tag = tags[position] ?? tags.top;
