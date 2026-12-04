@@ -63,6 +63,11 @@ def parse_deadline(text):
 
 
 def build_items(services, today):
+    # 掲載対象（surfaces.site=true）のサービスだけを欄に出す。
+    # 対象外化したサービス（例：ポイントインカム 2026-12-05、げっとま）を
+    # 再生成で復活させないための絞り込み。
+    services = [s for s in services
+                if (s.get("surfaces") or {}).get("site") is True]
     items = []
 
     # 1. 期限項目（正本の並び順）
