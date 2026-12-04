@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE } from '../data/site';
+import AdSlot from '../components/AdSlot.astro';
 
 interface Props {
   title: string;
@@ -96,9 +97,11 @@ const organizationLd = {
         <span>本ページは広告・PR（紹介リンク・アフィリエイト）を含みます。詳しくは<a href="/poinavia/ad-disclosure/">広告・紹介報酬に関する表記</a>をご確認ください。</span>
       </div>
     </div>
+    <AdSlot position="top" />
     <main>
       <slot />
     </main>
+    <AdSlot position="bottom" />
     <footer class="site-footer">
       <div class="wrap">
         <p class="pr-note">
