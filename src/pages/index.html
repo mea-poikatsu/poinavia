@@ -257,10 +257,10 @@
   /* ===== 索引タイル（2026-12-05 タイルカード式へ作り替え） ===== */
   .idx-tiles{display:grid;grid-template-columns:1fr;gap:8px}
   .mobile-only .idx-tiles{grid-template-columns:1fr 1fr}
-  .idx-tile{display:block;border-radius:14px;line-height:0}
-  .idx-tile img{width:100%;height:auto;display:block;border-radius:14px}
+  .idx-tile{display:block;border-radius:14px;line-height:0;aspect-ratio:4/3;overflow:hidden;border:1.5px solid var(--line-soft);box-shadow:var(--shadow);background:var(--pale)}
+  .idx-tile img{width:100%;height:100%;object-fit:cover;display:block}
   .idx-tile:hover{opacity:.93}
-  .idx-tile-text{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--pale);border:1.5px solid var(--line-soft);text-decoration:none;line-height:1.3;padding:8px}
+  .idx-tile-text{aspect-ratio:4/3;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--pale);border:1.5px solid var(--line-soft);text-decoration:none;line-height:1.3;padding:8px}
   .idx-tile-text .tt-nm{font-weight:900;font-size:16px;color:var(--ink);text-align:center}
   .idx-tile-text .tt-bn{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;font-size:14px;font-weight:900;color:#7A5200;background:var(--gold-light);border-radius:7px;white-space:nowrap}
   .idx-guide{list-style:none;margin:0;padding:0}
@@ -794,7 +794,7 @@
           <a class="idx-tile" data-svc data-genre="point" data-name="ワラウ わらう warau bes7" href="#svc-warau"><img src="assets/tiles/s01-tile-warau.jpg" alt="ワラウ" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123" href="#svc-moppy"><img src="assets/tiles/s01-tile-moppy.jpg" alt="モッピー" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv" href="#svc-hapitas"><img src="assets/tiles/s01-tile-hapitas.jpg" alt="ハピタス" loading="lazy" decoding="async" width="800" height="600"></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><span class="tt-nm">ポイントタウン</span><span class="tt-bn">2,000円分</span></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><img src="assets/tiles/s01-tile-pointtown.jpg" alt="ポイントタウン" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2" href="#svc-gendama"><img src="assets/tiles/s01-tile-gendama.jpg" alt="げん玉" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz" href="#svc-ecnavi"><img src="assets/tiles/s01-tile-ecnavi.jpg" alt="ECナビ" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
@@ -802,8 +802,8 @@
       <div class="idx-group" data-idx-group>
         <h3>SNS・動画</h3>
         <div class="idx-tiles">
-          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><span class="tt-nm">TikTok</span><span class="tt-bn">6,000円分</span></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><span class="tt-nm">TikTok Lite</span><span class="tt-bn">1,400円分</span></a>
+          <a class="idx-tile" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><img src="assets/tiles/s01-tile-tiktok.jpg" alt="TikTok" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><img src="assets/tiles/s01-tile-tiktok-lite.jpg" alt="TikTok Lite" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
       </div>
       <div class="idx-group" data-idx-group>
@@ -819,11 +819,11 @@
       <div class="idx-group" data-idx-group>
         <h3>決済・銀行・通信・フリマ</h3>
         <div class="idx-tiles">
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><span class="tt-nm">楽天モバイル</span><span class="tt-bn">13,000円分</span></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><span class="tt-nm">PayPay</span><span class="tt-bn">300円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><img src="assets/tiles/s01-tile-rakuten-mobile.jpg" alt="楽天モバイル" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><img src="assets/tiles/s01-tile-paypay.jpg" alt="PayPay" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377" href="#svc-olive"><img src="assets/tiles/s01-tile-olive.jpg" alt="SMBC Olive" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k" href="#svc-airwallet"><img src="assets/tiles/s01-tile-airwallet.jpg" alt="エアウォレット" loading="lazy" decoding="async" width="800" height="600"></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><span class="tt-nm">メルカリ</span><span class="tt-bn">500円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><img src="assets/tiles/s01-tile-mercari.jpg" alt="メルカリ" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
       </div>
       <!-- ssot-gen:idx-desktop:end -->
@@ -958,7 +958,7 @@
           <a class="idx-tile" data-svc data-genre="point" data-name="ワラウ わらう warau bes7" href="#svc-warau"><img src="assets/tiles/s01-tile-warau.jpg" alt="ワラウ" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123" href="#svc-moppy"><img src="assets/tiles/s01-tile-moppy.jpg" alt="モッピー" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv" href="#svc-hapitas"><img src="assets/tiles/s01-tile-hapitas.jpg" alt="ハピタス" loading="lazy" decoding="async" width="800" height="600"></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><span class="tt-nm">ポイントタウン</span><span class="tt-bn">2,000円分</span></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><img src="assets/tiles/s01-tile-pointtown.jpg" alt="ポイントタウン" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2" href="#svc-gendama"><img src="assets/tiles/s01-tile-gendama.jpg" alt="げん玉" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz" href="#svc-ecnavi"><img src="assets/tiles/s01-tile-ecnavi.jpg" alt="ECナビ" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
@@ -966,8 +966,8 @@
       <div class="idx-group" data-idx-group>
         <h3>SNS・動画</h3>
         <div class="idx-tiles">
-          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><span class="tt-nm">TikTok</span><span class="tt-bn">6,000円分</span></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><span class="tt-nm">TikTok Lite</span><span class="tt-bn">1,400円分</span></a>
+          <a class="idx-tile" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><img src="assets/tiles/s01-tile-tiktok.jpg" alt="TikTok" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><img src="assets/tiles/s01-tile-tiktok-lite.jpg" alt="TikTok Lite" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
       </div>
       <div class="idx-group" data-idx-group>
@@ -983,11 +983,11 @@
       <div class="idx-group" data-idx-group>
         <h3>決済・銀行・通信・フリマ</h3>
         <div class="idx-tiles">
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><span class="tt-nm">楽天モバイル</span><span class="tt-bn">13,000円分</span></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><span class="tt-nm">PayPay</span><span class="tt-bn">300円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><img src="assets/tiles/s01-tile-rakuten-mobile.jpg" alt="楽天モバイル" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><img src="assets/tiles/s01-tile-paypay.jpg" alt="PayPay" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377" href="#svc-olive"><img src="assets/tiles/s01-tile-olive.jpg" alt="SMBC Olive" loading="lazy" decoding="async" width="800" height="600"></a>
           <a class="idx-tile" data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k" href="#svc-airwallet"><img src="assets/tiles/s01-tile-airwallet.jpg" alt="エアウォレット" loading="lazy" decoding="async" width="800" height="600"></a>
-          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><span class="tt-nm">メルカリ</span><span class="tt-bn">500円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><img src="assets/tiles/s01-tile-mercari.jpg" alt="メルカリ" loading="lazy" decoding="async" width="800" height="600"></a>
         </div>
       </div>
     </div>
