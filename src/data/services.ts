@@ -266,23 +266,6 @@ export const SERVICES: HubService[] = [
     "color": "#7048e8"
   },
   {
-    "slug": "muse",
-    "name": "Muse",
-    "code": "WYKA9Y",
-    "friendCode": null,
-    "url": "https://muse.ai/join",
-    "officialSite": null,
-    "benefit": "10億Museトークン",
-    "deadline": null,
-    "verified": "2026-11-24",
-    "category": "others",
-    "categoryLabel": "その他",
-    "title": "Museの招待コード WYKA9Y｜招待コードで10億Museトークンをゲット",
-    "description": "AIアシスタント「Muse」の招待コードです。招待コードで10億Museトークンをゲットできます。参加後48時間以内に設定で入力してください。",
-    "icon": "M",
-    "color": "#343a40"
-  },
-  {
     "slug": "sampo",
     "name": "サンポ",
     "code": "GTKZ6E",
