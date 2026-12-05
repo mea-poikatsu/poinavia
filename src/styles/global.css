@@ -1,17 +1,18 @@
-/* メアのポイ活ブログ — ピンク基調・モバイルファースト */
+/* POINAVIA — D型（白背景クリーン×オレンジ）・モバイルファースト */
 :root {
   /* === デザインシステム（DESIGN_SYSTEM.md） === */
-  --color-primary: #e75480;
-  --color-primary-strong: #c2185b;
-  --color-primary-dark: #9c1448;
-  --color-primary-soft: #fff0f5;
-  --color-primary-line: #f0c6d4;
-  --color-bg: #fffafc;
+  --color-primary: #f96a16;
+  --color-primary-strong: #d1540a;
+  --color-primary-deep: #d1540a;
+  --color-primary-dark: #a63e04;
+  --color-primary-soft: #fff4ea;
+  --color-primary-line: #f8dcc2;
+  --color-bg: #ffffff;
   --color-surface: #ffffff;
   --color-text: #333333;
   --color-text-muted: #666666;
-  --color-benefit-bg: #fff0f5;
-  --color-benefit-text: #c2185b;
+  --color-benefit-bg: #fff4ea;
+  --color-benefit-text: #d1540a;
   --color-notice-bg: #fff8e1;
   --color-notice-line: #ffe082;
   --color-success-bg: #e8f7ee;
@@ -19,7 +20,7 @@
   --color-error-bg: #fdecec;
   --color-error-text: #b3261e;
   --color-board: #7c5cbf;
-  --color-focus: #c2185b;
+  --color-focus: #d1540a;
   --font-sans: "LINE Seed JP", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", YuGothic, sans-serif;
   --font-heading: "Zen Maru Gothic", "LINE Seed JP", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
   --font-code: "SF Mono", Menlo, Consolas, monospace;
@@ -47,8 +48,8 @@
   --radius-md: 14px;
   --radius-pill: 999px;
   --border-card: 1px solid var(--color-primary-line);
-  --shadow-card: 0 1px 3px rgba(194, 24, 91, 0.08);
-  --shadow-raised: 0 4px 14px rgba(194, 24, 91, 0.14);
+  --shadow-card: 0 1px 3px rgba(217, 84, 10, 0.08);
+  --shadow-raised: 0 4px 14px rgba(217, 84, 10, 0.14);
   /* === 旧変数（互換エイリアス） === */
   --pink: var(--color-primary);
   --pink-light: var(--color-primary-soft);
@@ -153,7 +154,7 @@ p { margin: 0.6em 0; }
 table { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin: 12px 0; }
 th, td { border: 1px solid var(--line); padding: 8px; text-align: left; }
 th { background: var(--pink-light); }
-tbody tr:nth-child(even) { background: #fff5f8; }
+tbody tr:nth-child(even) { background: #fffaf4; }
 
 /* パンくず */
 .breadcrumb { font-size: 0.85rem; color: var(--muted); margin: 12px 0 0; }
@@ -220,7 +221,7 @@ h3 { font-size: var(--text-h3); }
 .benefit-badge .benefit-sub { font-size: var(--text-sm); color: var(--color-text-muted); }
 .code-row code { font-family: var(--font-code); }
 .copy-btn { min-height: 48px; display: inline-flex; align-items: center; background: var(--color-primary-soft); color: var(--color-primary-strong); border: 1px dashed var(--color-primary); font-weight: 700; padding: 10px 20px; transition: background-color .18s; }
-.copy-btn:hover { background: #ffe4ef; }
+.copy-btn:hover { background: #ffe7d1; }
 .register-btn { background: var(--color-primary-strong); min-height: 48px; display: flex; align-items: center; justify-content: center; padding: 12px 24px; font-size: 1rem; transition: background-color .18s; }
 .register-btn:hover { background: var(--color-primary-dark); }
 .detail-link { font-weight: 700; font-size: var(--text-sm); }
@@ -251,20 +252,20 @@ h3 { font-size: var(--text-h3); }
 
 /* === デザイン進化 v2（2026-11-21 全面刷新・第2弾） === */
 :root {
-  --gradient-brand: linear-gradient(100deg, #f78fb8 0%, #e75480 48%, #c2185b 100%);
-  --gradient-primary: linear-gradient(135deg, #cf1f63 0%, #c2185b 55%, #a8124c 100%);
-  --gradient-primary-hover: linear-gradient(135deg, #b91a56 0%, #a8124c 60%, #8f0f40 100%);
-  --gradient-hero: linear-gradient(168deg, #fff6f9 0%, #ffeef5 55%, #ffdfec 100%);
-  --gradient-badge: linear-gradient(135deg, #fff0f5 0%, #ffe3ee 100%);
-  --gradient-soft: linear-gradient(180deg, #ffffff 0%, #fff5f8 100%);
-  --shadow-card-hover: 0 12px 28px rgba(194, 24, 91, 0.15);
-  --shadow-btn: 0 3px 10px rgba(194, 24, 91, 0.28);
-  --shadow-header: 0 2px 14px rgba(194, 24, 91, 0.08);
+  --gradient-brand: linear-gradient(100deg, #ffb020 0%, #ff7a18 48%, #f96a16 100%);
+  --gradient-primary: linear-gradient(135deg, #f96a16 0%, #e85d04 55%, #d1540a 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #e85d04 0%, #d1540a 60%, #a63e04 100%);
+  --gradient-hero: linear-gradient(168deg, #ffffff 0%, #fff8f0 55%, #ffedd8 100%);
+  --gradient-badge: linear-gradient(135deg, #fff4ea 0%, #ffe7d1 100%);
+  --gradient-soft: linear-gradient(180deg, #ffffff 0%, #fff8f0 100%);
+  --shadow-card-hover: 0 12px 28px rgba(217, 84, 10, 0.15);
+  --shadow-btn: 0 3px 10px rgba(217, 84, 10, 0.28);
+  --shadow-header: 0 2px 14px rgba(217, 84, 10, 0.08);
   --radius-lg: 20px;
-  --ring-focus-soft: 0 0 0 4px rgba(231, 84, 128, 0.16);
+  --ring-focus-soft: 0 0 0 4px rgba(249, 106, 22, 0.16);
 }
 html { scroll-behavior: smooth; }
-::selection { background: #ffd9e8; }
+::selection { background: #ffdfba; }
 article[id], h2[id], section[id] { scroll-margin-top: 88px; }
 
 /* ヘッダー：グラデーション境界線＋影、ロゴマーク */
@@ -294,7 +295,7 @@ h2 {
 
 /* ヒーロー：淡グラデーションの額縁パネル */
 .hero {
-  background: var(--gradient-hero); border: 1px solid #f7c9da;
+  background: var(--gradient-hero); border: 1px solid var(--color-primary-line);
   border-radius: var(--radius-lg); padding: 10px; margin-top: 16px;
   box-shadow: var(--shadow-card); position: relative;
 }
@@ -307,7 +308,7 @@ h2 {
   background: var(--gradient-brand);
 }
 .service-card img.banner { border-radius: 12px; }
-.benefit-badge { background: var(--gradient-badge); border: 1px solid #f7c9da; border-radius: 10px; padding: 12px 14px; }
+.benefit-badge { background: var(--gradient-badge); border: 1px solid var(--color-primary-line); border-radius: 10px; padding: 12px 14px; }
 .benefit-icon { display: inline-flex; align-self: center; flex: none; }
 .benefit-icon svg { width: 20px; height: 20px; fill: var(--color-benefit-text); display: block; }
 .code-row code { background: var(--gradient-badge); }
@@ -316,7 +317,7 @@ h2 {
   background: var(--gradient-primary); box-shadow: var(--shadow-btn);
   transition: background .18s, box-shadow .18s;
 }
-.register-btn:hover { background: var(--gradient-primary-hover); box-shadow: 0 5px 14px rgba(194, 24, 91, 0.32); }
+.register-btn:hover { background: var(--gradient-primary-hover); box-shadow: 0 5px 14px rgba(217, 84, 10, 0.32); }
 .link-card { position: relative; border-radius: var(--radius-lg); padding-right: 36px; }
 .link-card::after {
   content: "›"; position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
@@ -334,9 +335,9 @@ h2 {
 }
 
 /* 表：ヘッダーに淡グラデーション、行ホバー */
-th { background: linear-gradient(180deg, #fff0f5, #ffe6ef); }
+th { background: linear-gradient(180deg, #fff4ea, #ffe7d1); }
 tbody tr { transition: background-color .15s; }
-tbody tr:hover { background: #fff0f5; }
+tbody tr:hover { background: #fff4ea; }
 
 /* ステップ：グラデーション番号＋点線の接続 */
 .steps li::before { background: var(--gradient-primary); box-shadow: var(--shadow-btn); }
@@ -364,7 +365,7 @@ tbody tr:hover { background: #fff0f5; }
 /* 記事末尾CTA：グラデーション枠 */
 .article-end-cta {
   border: 2px solid transparent; border-radius: var(--radius-lg);
-  background: linear-gradient(#ffffff, #fff8fa) padding-box, var(--gradient-brand) border-box;
+  background: linear-gradient(#ffffff, #fffaf5) padding-box, var(--gradient-brand) border-box;
 }
 
 /* 空状態・吹き出し */
@@ -383,7 +384,7 @@ tbody tr:hover { background: #fff0f5; }
 /* フッター：淡グラデーション地＋グラデーション上辺 */
 .site-footer {
   border-top: 3px solid transparent;
-  background: linear-gradient(180deg, #ffffff 0%, #fff5f8 100%) padding-box, var(--gradient-brand) border-box;
+  background: linear-gradient(180deg, #ffffff 0%, #fff8f0 100%) padding-box, var(--gradient-brand) border-box;
   padding: 28px 0 36px;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -393,17 +394,17 @@ tbody tr:hover { background: #fff0f5; }
 /* ハブ：FVパネル（v2） */
 .fv-panel {
   position: relative; overflow: hidden; margin-top: 16px;
-  background: var(--gradient-hero); border: 1px solid #f7c9da;
+  background: var(--gradient-hero); border: 1px solid var(--color-primary-line);
   border-radius: 24px; padding: 20px 16px 24px; box-shadow: var(--shadow-card);
 }
 .fv-panel::before {
   content: ""; position: absolute; width: 340px; height: 340px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(231, 84, 128, 0.16), rgba(231, 84, 128, 0) 70%);
+  background: radial-gradient(circle, rgba(249, 106, 22, 0.16), rgba(249, 106, 22, 0) 70%);
   top: -170px; right: -120px; pointer-events: none;
 }
 .fv-panel::after {
   content: ""; position: absolute; width: 240px; height: 240px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(231, 84, 128, 0.12), rgba(231, 84, 128, 0) 70%);
+  background: radial-gradient(circle, rgba(249, 106, 22, 0.12), rgba(249, 106, 22, 0) 70%);
   bottom: -130px; left: -90px; pointer-events: none;
 }
 .fv-panel .hero { background: none; border: none; box-shadow: none; padding: 0; margin: 0; border-radius: 0; position: relative; z-index: 1; }
@@ -452,17 +453,17 @@ h1, .brand { font-weight: 900; }
    設計の正：STAGE4-S01-DARKCSS-DRAFT.md §4〜§7 */
 html[data-theme="dark"] {
   color-scheme: dark;
-  --color-primary: #f06a9c;
-  --color-primary-strong: #ff9ec4;
-  --color-primary-dark: #ff7fab;
-  --color-primary-soft: #33202b;
-  --color-primary-line: #5a3547;
-  --color-bg: #171116;
-  --color-surface: #251a21;
+  --color-primary: #ffa25e;
+  --color-primary-strong: #ffb37e;
+  --color-primary-dark: #ffa25e;
+  --color-primary-soft: #33241a;
+  --color-primary-line: #5a4030;
+  --color-bg: #171310;
+  --color-surface: #251c16;
   --color-text: #f7f0f3;
-  --color-text-muted: #cdb2bf;
-  --color-benefit-bg: #33202b;
-  --color-benefit-text: #ff9ec4;
+  --color-text-muted: #d3c0b2;
+  --color-benefit-bg: #33241a;
+  --color-benefit-text: #ffb37e;
   --color-notice-bg: #33301d;
   --color-notice-line: #6b6238;
   --color-success-bg: #16301f;
@@ -470,25 +471,25 @@ html[data-theme="dark"] {
   --color-error-bg: #3a1d1b;
   --color-error-text: #ff9d94;
   --color-board: #b79ced;
-  --color-focus: #ff9ec4;
-  --color-primary-deep: #ff9ec4;
+  --color-focus: #ffb37e;
+  --color-primary-deep: #ffb37e;
   --shadow-card: 0 1px 3px rgba(0,0,0,0.45);
   --shadow-raised: 0 4px 14px rgba(0,0,0,0.5);
   --shadow-card-hover: 0 12px 28px rgba(0,0,0,0.55);
   --shadow-btn: 0 3px 10px rgba(0,0,0,0.5);
   --shadow-header: 0 2px 14px rgba(0,0,0,0.45);
-  --gradient-hero: linear-gradient(168deg, #2b1a23 0%, #241219 55%, #2e1520 100%);
-  --gradient-badge: linear-gradient(135deg, #33202b 0%, #2a1a24 100%);
-  --gradient-soft: linear-gradient(180deg, #251a21 0%, #1d141a 100%);
+  --gradient-hero: linear-gradient(168deg, #2b2019 0%, #241a13 55%, #2e2015 100%);
+  --gradient-badge: linear-gradient(135deg, #33241a 0%, #2a1e16 100%);
+  --gradient-soft: linear-gradient(180deg, #251c16 0%, #1d1611 100%);
 }
 html[data-theme="dark"] .site-header {
-  background: linear-gradient(#1d141b, #1d141b) padding-box, var(--gradient-brand) border-box;
+  background: linear-gradient(#1d1712, #1d1712) padding-box, var(--gradient-brand) border-box;
 }
 html[data-theme="dark"] .site-footer {
-  background: linear-gradient(180deg, #1d141b 0%, #171116 100%) padding-box, var(--gradient-brand) border-box;
+  background: linear-gradient(180deg, #1d1712 0%, #171310 100%) padding-box, var(--gradient-brand) border-box;
 }
 html[data-theme="dark"] .article-end-cta {
-  background: linear-gradient(#251a21, #20141c) padding-box, var(--gradient-brand) border-box;
+  background: linear-gradient(#251c16, #201812) padding-box, var(--gradient-brand) border-box;
 }
 html[data-theme="dark"] .faq-item,
 html[data-theme="dark"] .link-card,
@@ -497,12 +498,12 @@ html[data-theme="dark"] .card-tag-accent,
 html[data-theme="dark"] .featured-benefit { background: var(--color-surface); }
 html[data-theme="dark"] .mea-speech .speech-body,
 html[data-theme="dark"] .mea-speech .speech-body::before { background: var(--color-surface); }
-html[data-theme="dark"] th { background: linear-gradient(180deg, #33202b, #2a1a24); }
-html[data-theme="dark"] tbody tr:nth-child(even) { background: #1f161d; }
-html[data-theme="dark"] tbody tr:hover { background: #2e2129; }
-html[data-theme="dark"] .copy-btn:hover { background: #402632; }
+html[data-theme="dark"] th { background: linear-gradient(180deg, #33241a, #2a1e16); }
+html[data-theme="dark"] tbody tr:nth-child(even) { background: #1f1914; }
+html[data-theme="dark"] tbody tr:hover { background: #2e241b; }
+html[data-theme="dark"] .copy-btn:hover { background: #40301f; }
 html[data-theme="dark"] .pr-box { background: var(--color-notice-bg); border-color: var(--color-notice-line); }
-html[data-theme="dark"] ::selection { background: #5a2340; color: #ffffff; }
+html[data-theme="dark"] ::selection { background: #5a340f; color: #ffffff; }
 html[data-theme="dark"] .hero,
 html[data-theme="dark"] .fv-panel,
 html[data-theme="dark"] .benefit-badge { border-color: var(--color-primary-line); }
@@ -514,4 +515,4 @@ html[data-theme="dark"] .register-btn:hover,
 html[data-theme="dark"] .nl-submit:hover:not(:disabled) { background: var(--gradient-primary-hover); }
 /* プレースホルダは UA 既定の灰色（#757575 系）が暗い入力面で 2.4 程度まで落ちるため明色化する */
 html[data-theme="dark"] input::placeholder,
-html[data-theme="dark"] textarea::placeholder { color: #d8bcc9; }
+html[data-theme="dark"] textarea::placeholder { color: #d8c4b2; }
