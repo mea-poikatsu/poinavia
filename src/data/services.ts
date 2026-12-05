@@ -345,7 +345,7 @@ export const SERVICES: HubService[] = [
     "verified": "2026-11-29",
     "category": "new-apps",
     "categoryLabel": "新アプリ",
-    "title": "dipsファームの招待コード MEAPOI｜水1,000g＋高級肥料10個・育ててギフトカードに挑戦",
+    "title": "dipsファームの特別コード MEAPOI｜水1,000g＋高級肥料10個・育ててギフトカードに挑戦",
     "description": "好きな作物を選んで毎日水をあげて育てると本物のギフトカードに挑戦できる無料ゲーム。メア特別コード入力で水1,000g＋高級肥料10個。登録から24時間以内にコードを入力してください。",
     "icon": "d",
     "color": "#66a80f"
