@@ -209,5 +209,55 @@ const organizationLd = {
         draw();
       })();
     </script>
+    <script is:inline>
+      // 忍者AdMaxタグの遅延ローダ（2026-12-06 B-01対策）。
+      // AdMaxタグは document.write 型の同期タグで、本文より前に埋め込むとHTMLパースを
+      // ブロックし、本文が長時間描画されなかった（下層6ページで実測8〜15秒・条件次第でそれ以上）。
+      // ここでは DOMContentLoaded 後（本文のパース完了後）にタグを順に読み込み、
+      // document.write の出力を一時的に受け止めて該当の広告枠（[data-adtag]）へ差し込む。
+      // 受け止めた中身に含まれる外部script（st/s.js等）も同じ受け止め方式で連鎖して読み込む。
+      (function () {
+        var slots = Array.prototype.slice.call(document.querySelectorAll('[data-adtag]'));
+        if (!slots.length) return;
+        function loadInto(el, url, done) {
+          var buf = [];
+          var origWrite = document.write;
+          var origWriteln = document.writeln;
+          document.write = function (s) { buf.push(String(s)); };
+          document.writeln = function (s) { buf.push(String(s) + '\n'); };
+          var finished = false;
+          var timer = setTimeout(finish, 20000);
+          function finish() {
+            if (finished) return;
+            finished = true;
+            clearTimeout(timer);
+            document.write = origWrite;
+            document.writeln = origWriteln;
+            var nested = [];
+            var cleaned = buf.join('').replace(/<script[^>]*src="([^"]+)"[^>]*>\s*<\/script>/g, function (m, src) { nested.push(src); return ''; });
+            var tmp = document.createElement('div');
+            tmp.innerHTML = cleaned;
+            while (tmp.firstChild) el.appendChild(tmp.firstChild);
+            (function next(i) {
+              if (i >= nested.length) { done(); return; }
+              loadInto(el, nested[i], function () { next(i + 1); });
+            })(0);
+          }
+          var sc = document.createElement('script');
+          sc.src = url;
+          sc.onload = finish;
+          sc.onerror = finish;
+          document.body.appendChild(sc);
+        }
+        function run() {
+          (function next(i) {
+            if (i >= slots.length) return;
+            loadInto(slots[i], slots[i].getAttribute('data-adtag'), function () { next(i + 1); });
+          })(0);
+        }
+        if (document.readyState !== 'loading') run();
+        else document.addEventListener('DOMContentLoaded', run);
+      })();
+    </script>
   </body>
 </html>
