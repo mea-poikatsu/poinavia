@@ -18,11 +18,7 @@
 <meta name="twitter:description" content="POINAVIA（ポイナビア）はポイ活の総合ポータル。登録済み19サービスの紹介コード・特典・締切を、最新情報とあわせて1ページに集約。2026年12月3日確認。" />
 <meta name="twitter:image" content="https://mea-poikatsu.github.io/poinavia/images/ogp-20261205.jpg" />
 <link rel="canonical" href="https://mea-poikatsu.github.io/poinavia/" />
-<link rel="icon" href="favicon.ico" sizes="any" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="icon" type="image/webp" href="assets/icon.webp" />
 <title>POINAVIA（ポイナビア）｜ポイ活ポータル</title>
 <script type="application/ld+json">
 {
@@ -135,7 +131,7 @@
   .logo-light{line-height:0;flex:none}
   .logo-light img{height:34px;width:auto}
   .logo-dark{display:none;align-items:center;gap:10px;text-decoration:none;flex:none}
-  .logo-dark img{height:34px;width:auto}
+  .logo-dark img{width:34px;height:34px;border-radius:9px}
   .logo-dark .lt{color:#fff;font-weight:900;line-height:1.2}
   .logo-dark .lt .ja{display:block;font-size:16px;letter-spacing:.04em}
   .logo-dark .lt .en{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--cyan)}
@@ -251,6 +247,16 @@
   .idx-list a:hover{background:var(--pale)}
   .idx-list .nm{font-weight:800;font-size:13.5px;line-height:1.35;flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
   .idx-list .bn{margin-left:auto;flex:0 0 auto;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;min-width:96px;padding:0 8px;font-size:13px;font-weight:900;line-height:1;text-align:center;color:#7A5200;background:var(--gold-light);border-radius:7px;white-space:nowrap}
+
+  /* ===== 索引タイル（2026-12-05 タイルカード式へ作り替え） ===== */
+  .idx-tiles{display:grid;grid-template-columns:1fr;gap:8px}
+  .mobile-only .idx-tiles{grid-template-columns:1fr 1fr}
+  .idx-tile{display:block;border-radius:14px;line-height:0}
+  .idx-tile img{width:100%;height:auto;display:block;border-radius:14px}
+  .idx-tile:hover{opacity:.93}
+  .idx-tile-text{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--pale);border:1.5px solid var(--line-soft);text-decoration:none;line-height:1.3;padding:8px}
+  .idx-tile-text .tt-nm{font-weight:900;font-size:16px;color:var(--ink);text-align:center}
+  .idx-tile-text .tt-bn{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;font-size:14px;font-weight:900;color:#7A5200;background:var(--gold-light);border-radius:7px;white-space:nowrap}
   .idx-guide{list-style:none;margin:0;padding:0}
   .idx-guide li{border-bottom:1px solid var(--line-soft)}
   .idx-guide a{display:block;padding:5px 4px;text-decoration:none;color:var(--ink);border-radius:8px}
@@ -701,7 +707,7 @@
 
 <header class="site-head">
   <div class="in">
-    <h1 class="site-logo"><a class="logo-light" href="#top" aria-label="ポイナビア トップ"><img src="logo-primary.png" alt="ポイナビア POINAVIA" width="2612" height="915" /></a><a class="logo-dark" href="#top" aria-label="ポイナビア トップ"><img src="logo-reversed.png" alt="ポイナビア POINAVIA" width="2612" height="915" /></a></h1>
+    <h1 class="site-logo"><a class="logo-light" href="#top" aria-label="ポイナビア トップ"><img src="assets/logo.webp" alt="ポイナビア POINAVIA" width="1080" height="360" /></a><a class="logo-dark" href="#top" aria-label="ポイナビア トップ"><img src="assets/icon.webp" alt="ポイナビア POINAVIA" width="640" height="640" /><span class="lt"><span class="ja">ポイナビア</span><span class="en">POINAVIA</span></span></a></h1>
     <button class="theme-toggle" type="button" id="themeToggle" aria-label="ダーク表示に切り替える" aria-pressed="false">
       <svg class="tt-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       <svg class="tt-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -776,42 +782,42 @@
       <!-- ssot-gen:idx-desktop:start（自動生成・手編集禁止） -->
       <div class="idx-group" data-idx-group>
         <h3>ポイントサイト</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb"><a href="#svc-freecash"><span class="nm">Freecash</span><span class="ds">ゲームやタスクで貯めるポイントサイト</span><span class="bn">1,430円</span></a></li>
-          <li data-svc data-genre="point" data-name="ワラウ わらう warau bes7"><a href="#svc-warau"><span class="nm">ワラウ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,500pt</span></a></li>
-          <li data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123"><a href="#svc-moppy"><span class="nm">モッピー</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大7,000P</span></a></li>
-          <li data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv"><a href="#svc-hapitas"><span class="nm">ハピタス</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,300pt</span></a></li>
-          <li data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p"><a href="#svc-pointtown"><span class="nm">ポイントタウン</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">2,000pt</span></a></li>
-          <li data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2"><a href="#svc-gendama"><span class="nm">げん玉</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">最大6,000pt</span></a></li>
-          <li data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz"><a href="#svc-ecnavi"><span class="nm">ECナビ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">1,500ポイント</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile" data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb" href="#svc-freecash"><img src="assets/tiles/s01-tile-freecash.jpg" alt="Freecash" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ワラウ わらう warau bes7" href="#svc-warau"><img src="assets/tiles/s01-tile-warau.jpg" alt="ワラウ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123" href="#svc-moppy"><img src="assets/tiles/s01-tile-moppy.jpg" alt="モッピー" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv" href="#svc-hapitas"><img src="assets/tiles/s01-tile-hapitas.jpg" alt="ハピタス" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><span class="tt-nm">ポイントタウン</span><span class="tt-bn">2,000円分</span></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2" href="#svc-gendama"><img src="assets/tiles/s01-tile-gendama.jpg" alt="げん玉" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz" href="#svc-ecnavi"><img src="assets/tiles/s01-tile-ecnavi.jpg" alt="ECナビ" loading="lazy" decoding="async" width="800" height="600"></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>SNS・動画</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="sns" data-name="tiktok ティックトック 284097117"><a href="#svc-tiktok"><span class="nm">TikTok</span><span class="ds">動画を見る・投稿するSNS</span><span class="bn">最大6,000円分</span></a></li>
-          <li data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647"><a href="#svc-tiktok-lite"><span class="nm">TikTok Lite</span><span class="ds">軽量版の動画アプリ</span><span class="bn">1,400円分</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><span class="tt-nm">TikTok</span><span class="tt-bn">6,000円分</span></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><span class="tt-nm">TikTok Lite</span><span class="tt-bn">1,400円分</span></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>アプリ・その他</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh"><a href="#svc-butamaru"><span class="nm">ぶたまる</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">500pt</span></a></li>
-          <li data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n"><a href="#svc-dips"><span class="nm">dipsファーム</span><span class="ds">農園ゲームアプリ</span><span class="bn">水1,000g＋高級肥料10個</span></a></li>
-          <li data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy"><a href="#svc-orikuji"><span class="nm">オリくじ</span><span class="ds">オンラインくじのサービス</span><span class="bn">500pt</span></a></li>
-          <li data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p"><a href="#svc-pokekatsu"><span class="nm">ポケカツ</span><span class="ds">ポケモンカードのオリパ・ガチャサービス</span><span class="live">開催中</span><span class="bn">300コイン</span></a></li>
-          <li data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数"><a href="#svc-sampo"><span class="nm">サンポ</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">4,000pt</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile" data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh" href="#svc-butamaru"><img src="assets/tiles/s01-tile-butamaru.jpg" alt="ぶたまる" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n" href="#svc-dips"><img src="assets/tiles/s01-tile-dips.jpg" alt="dipsファーム" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy" href="#svc-orikuji"><img src="assets/tiles/s01-tile-orikuji.jpg" alt="オリくじ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p" href="#svc-pokekatsu"><img src="assets/tiles/s01-tile-pokekatsu.jpg" alt="ポケカツ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数" href="#svc-sampo"><img src="assets/tiles/s01-tile-sampo.jpg" alt="サンポ" loading="lazy" decoding="async" width="800" height="600"></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>決済・銀行・通信・フリマ</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile"><a href="#svc-rakuten-mobile"><span class="nm">楽天モバイル</span><span class="ds">携帯電話の通信サービス</span><span class="bn">最大13,000pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8"><a href="#svc-paypay"><span class="nm">PayPay</span><span class="ds">スマホ決済サービス</span><span class="bn">300pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377"><a href="#svc-olive"><span class="nm">SMBC Olive</span><span class="ds">三井住友銀行の口座・決済サービス</span><span class="bn">Vポイント1,000pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k"><a href="#svc-airwallet"><span class="nm">エアウォレット</span><span class="ds">送金・決済のウォレットアプリ</span><span class="live">開催中</span><span class="bn">300円分</span></a></li>
-          <li data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm"><a href="#svc-mercari"><span class="nm">メルカリ</span><span class="ds">フリマアプリ</span><span class="live">開催中</span><span class="bn">500円分</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><span class="tt-nm">楽天モバイル</span><span class="tt-bn">13,000円分</span></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><span class="tt-nm">PayPay</span><span class="tt-bn">300円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377" href="#svc-olive"><img src="assets/tiles/s01-tile-olive.jpg" alt="SMBC Olive" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k" href="#svc-airwallet"><img src="assets/tiles/s01-tile-airwallet.jpg" alt="エアウォレット" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><span class="tt-nm">メルカリ</span><span class="tt-bn">500円分</span></a>
+        </div>
       </div>
       <!-- ssot-gen:idx-desktop:end -->
       <h2 class="band" style="margin-top:20px">ジャンル別案内<span class="sub">専門は姉妹サイトへ</span></h2>
@@ -940,42 +946,42 @@
       <h2 class="band">サービス索引<span class="sub">全19サービス</span></h2>
       <div class="idx-group" data-idx-group>
         <h3>ポイントサイト</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb"><a href="#svc-freecash"><span class="nm">Freecash</span><span class="ds">ゲームやタスクで貯めるポイントサイト</span><span class="bn">1,430円</span></a></li>
-          <li data-svc data-genre="point" data-name="ワラウ わらう warau bes7"><a href="#svc-warau"><span class="nm">ワラウ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,500pt</span></a></li>
-          <li data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123"><a href="#svc-moppy"><span class="nm">モッピー</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大7,000P</span></a></li>
-          <li data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv"><a href="#svc-hapitas"><span class="nm">ハピタス</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="live">開催中</span><span class="bn">最大2,300pt</span></a></li>
-          <li data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p"><a href="#svc-pointtown"><span class="nm">ポイントタウン</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">2,000pt</span></a></li>
-          <li data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2"><a href="#svc-gendama"><span class="nm">げん玉</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">最大6,000pt</span></a></li>
-          <li data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz"><a href="#svc-ecnavi"><span class="nm">ECナビ</span><span class="ds">買い物・広告利用で貯めるポイントサイト</span><span class="bn">1,500ポイント</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile" data-svc data-genre="point" data-name="freecash フリーキャッシュ 3bqlxb" href="#svc-freecash"><img src="assets/tiles/s01-tile-freecash.jpg" alt="Freecash" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ワラウ わらう warau bes7" href="#svc-warau"><img src="assets/tiles/s01-tile-warau.jpg" alt="ワラウ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="モッピー もっぴー moppy 7xaga123" href="#svc-moppy"><img src="assets/tiles/s01-tile-moppy.jpg" alt="モッピー" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ハピタス はぴたす hapitas inxahv" href="#svc-hapitas"><img src="assets/tiles/s01-tile-hapitas.jpg" alt="ハピタス" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="point" data-name="ポイントタウン ぽいんとたうん pointtown jyvxibyalfx2p" href="#svc-pointtown"><span class="tt-nm">ポイントタウン</span><span class="tt-bn">2,000円分</span></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="げん玉 げんだま gendama 4djvrxd2" href="#svc-gendama"><img src="assets/tiles/s01-tile-gendama.jpg" alt="げん玉" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="point" data-name="ECナビ ecnavi 4o3cz" href="#svc-ecnavi"><img src="assets/tiles/s01-tile-ecnavi.jpg" alt="ECナビ" loading="lazy" decoding="async" width="800" height="600"></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>SNS・動画</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="sns" data-name="tiktok ティックトック 284097117"><a href="#svc-tiktok"><span class="nm">TikTok</span><span class="ds">動画を見る・投稿するSNS</span><span class="bn">最大6,000円分</span></a></li>
-          <li data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647"><a href="#svc-tiktok-lite"><span class="nm">TikTok Lite</span><span class="ds">軽量版の動画アプリ</span><span class="bn">1,400円分</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok ティックトック 284097117" href="#svc-tiktok"><span class="tt-nm">TikTok</span><span class="tt-bn">6,000円分</span></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="sns" data-name="tiktok lite ティックトックライト 890270647" href="#svc-tiktok-lite"><span class="tt-nm">TikTok Lite</span><span class="tt-bn">1,400円分</span></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>アプリ・その他</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh"><a href="#svc-butamaru"><span class="nm">ぶたまる</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">500pt</span></a></li>
-          <li data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n"><a href="#svc-dips"><span class="nm">dipsファーム</span><span class="ds">農園ゲームアプリ</span><span class="bn">水1,000g＋高級肥料10個</span></a></li>
-          <li data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy"><a href="#svc-orikuji"><span class="nm">オリくじ</span><span class="ds">オンラインくじのサービス</span><span class="bn">500pt</span></a></li>
-          <li data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p"><a href="#svc-pokekatsu"><span class="nm">ポケカツ</span><span class="ds">ポケモンカードのオリパ・ガチャサービス</span><span class="live">開催中</span><span class="bn">300コイン</span></a></li>
-          <li data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数"><a href="#svc-sampo"><span class="nm">サンポ</span><span class="ds">歩いて貯める歩数アプリ</span><span class="bn">4,000pt</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile" data-svc data-genre="app" data-name="ぶたまる butamaru jutn9fh" href="#svc-butamaru"><img src="assets/tiles/s01-tile-butamaru.jpg" alt="ぶたまる" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="dipsファーム でぃっぷす dips meapoi 9rnr7n" href="#svc-dips"><img src="assets/tiles/s01-tile-dips.jpg" alt="dipsファーム" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="オリくじ おりくじ orikuji az3poy" href="#svc-orikuji"><img src="assets/tiles/s01-tile-orikuji.jpg" alt="オリくじ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="ポケカツ ぽけかつ pokekatsu 2bgz325p" href="#svc-pokekatsu"><img src="assets/tiles/s01-tile-pokekatsu.jpg" alt="ポケカツ" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="app" data-name="サンポ さんぽ sampo gtkz6e 歩数" href="#svc-sampo"><img src="assets/tiles/s01-tile-sampo.jpg" alt="サンポ" loading="lazy" decoding="async" width="800" height="600"></a>
+        </div>
       </div>
       <div class="idx-group" data-idx-group>
         <h3>決済・銀行・通信・フリマ</h3>
-        <ul class="idx-list">
-          <li data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile"><a href="#svc-rakuten-mobile"><span class="nm">楽天モバイル</span><span class="ds">携帯電話の通信サービス</span><span class="bn">最大13,000pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8"><a href="#svc-paypay"><span class="nm">PayPay</span><span class="ds">スマホ決済サービス</span><span class="bn">300pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377"><a href="#svc-olive"><span class="nm">SMBC Olive</span><span class="ds">三井住友銀行の口座・決済サービス</span><span class="bn">Vポイント1,000pt</span></a></li>
-          <li data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k"><a href="#svc-airwallet"><span class="nm">エアウォレット</span><span class="ds">送金・決済のウォレットアプリ</span><span class="live">開催中</span><span class="bn">300円分</span></a></li>
-          <li data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm"><a href="#svc-mercari"><span class="nm">メルカリ</span><span class="ds">フリマアプリ</span><span class="live">開催中</span><span class="bn">500円分</span></a></li>
-        </ul>
+        <div class="idx-tiles">
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="楽天モバイル らくてんモバイル rakuten mobile" href="#svc-rakuten-mobile"><span class="tt-nm">楽天モバイル</span><span class="tt-bn">13,000円分</span></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="paypay ペイペイ 02-49xlfp8" href="#svc-paypay"><span class="tt-nm">PayPay</span><span class="tt-bn">300円分</span></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="smbc olive オリーブ 三井住友 ff89103-3439377" href="#svc-olive"><img src="assets/tiles/s01-tile-olive.jpg" alt="SMBC Olive" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile" data-svc data-genre="pay" data-name="エアウォレット えあうぉれっと airwallet 6nzih9k" href="#svc-airwallet"><img src="assets/tiles/s01-tile-airwallet.jpg" alt="エアウォレット" loading="lazy" decoding="async" width="800" height="600"></a>
+          <a class="idx-tile idx-tile-text" data-svc data-genre="pay" data-name="メルカリ めるかり mercari hkrdnm" href="#svc-mercari"><span class="tt-nm">メルカリ</span><span class="tt-bn">500円分</span></a>
+        </div>
       </div>
     </div>
 
