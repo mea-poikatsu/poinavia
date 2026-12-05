@@ -139,7 +139,7 @@ const organizationLd = {
         const anchor = target.closest('a') as HTMLAnchorElement | null;
         if (anchor) {
           const href = anchor.getAttribute('href') || '';
-          if (href.includes('mea-keijiban')) {
+          if (href.includes('poilinka')) {
             sendGaEvent('board_click', { from_site: location.hostname });
           }
           // 紹介リンクのクリック計測（再構築計画の計測基盤）：data-ref-service を持つ外部紹介リンクのみ対象。
