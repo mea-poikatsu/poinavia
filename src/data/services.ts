@@ -287,7 +287,7 @@ export const SERVICES: HubService[] = [
     "name": "サンポ",
     "code": "GTKZ6E",
     "friendCode": null,
-    "url": null,
+    "url": "https://www.sampo.cash/r/GTKZ6E",
     "officialSite": "https://www.sampo.cash/ja",
     "benefit": "4,000pt",
     "deadline": null,
