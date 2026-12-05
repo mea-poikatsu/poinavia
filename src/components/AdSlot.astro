@@ -1,7 +1,10 @@
 ---
-// 忍者AdMaxの同期タグ（POINAVIA専用枠 2026-12-05差し替え）。
+// 忍者AdMaxタグ（POINAVIA専用枠 2026-12-05差し替え）。
 // position プロパティで位置ごとに枠を出し分ける（デフォルト top）。
 // 旧タグは別サイト「ポイ活ブログ」の枠で表示されなかったため、POINAVIA専用枠へ差し替え済み。
+// 2026-12-06 B-01対策：タグは document.write 型の同期タグで、本文前に置くとHTMLパースを
+// ブロックし本文が長時間描画されなかった。そのため script は直接埋め込まず、URLを
+// data-adtag に保持し、BaseLayout 末尾のローダが DOMContentLoaded 後に読み込む形へ変更。
 const { position = 'top' } = Astro.props;
 const tags = {
   top: {
@@ -22,10 +25,6 @@ const tag = tags[position] ?? tags.top;
 
 <div class="ad-slot">
   <div class="ad-label">広告</div>
-  <div class="ad-sp">
-    <script is:inline src={tag.sp}></script>
-  </div>
-  <div class="ad-pc">
-    <script is:inline src={tag.pc}></script>
-  </div>
+  <div class="ad-sp" data-adtag={tag.sp}></div>
+  <div class="ad-pc" data-adtag={tag.pc}></div>
 </div>
