@@ -1,6 +1,6 @@
 import { SERVICES } from '../data/services';
 
-// 検索インデックスは正本 services-data.json 由来の全19サービス（src/data/services.ts）から生成する。
+// 検索インデックスは正本 services-data.json 由来のサービス（src/data/services.ts）から生成する。
 export async function GET() {
   const index = SERVICES.map((s) => ({
     slug: s.slug,
@@ -12,9 +12,8 @@ export async function GET() {
     description: s.description,
     // ハブに個別記事ページはないため、検索結果のリンクはトップページ内のサービス行へ
     url: `/poinavia/#svc-${s.slug}`,
-    // Muse は正本 note のとおり紹介URLではないため登録リンクにしない（コードのみ運用）。
     // サンポ・ポケカツは紹介URLがなく、サンポは公式サイトを案内先にする。
-    registerUrl: s.slug === 'muse' ? '' : (s.url ?? s.officialSite ?? ''),
+    registerUrl: s.url ?? s.officialSite ?? ''
   }));
   return new Response(JSON.stringify(index), {
     headers: { 'content-type': 'application/json; charset=utf-8' },
