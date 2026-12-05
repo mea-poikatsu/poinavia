@@ -5,7 +5,7 @@ export const SITE = {
   operator: 'メア',
   siteUrl: 'https://mea-poikatsu.github.io/poinavia',
   description:
-    'メアが集めた紹介コード・招待コードとポイ活情報をぎゅっとまとめた総合案内。Freecash・ワラウ・ハピタス・モッピー・TikTok・TikTok Lite・楽天モバイル・PayPay・SMBC Olive・エアウォレット・メルカリ・オリくじ・ポケカツ・Muse・サンポ・ぶたまる・ミラポイ・トクエル・dipsファームの全19サービス。ブログ・掲示板・note・Xへの入口はこちら。',
+    'メアが集めた紹介コード・招待コードとポイ活情報をぎゅっとまとめた総合案内。Freecash・ワラウ・ハピタス・モッピー・TikTok・TikTok Lite・楽天モバイル・PayPay・SMBC Olive・エアウォレット・メルカリ・オリくじ・ポケカツ・サンポ・ぶたまる・ミラポイ・トクエル・dipsファームの全19サービス。ブログ・掲示板・note・Xへの入口はこちら。',
   dateModified: '2026-11-26',
   gaMeasurementId: 'G-8BB8V3DRW8',
   xAccount: 'https://x.com/pppppuririn',
@@ -26,7 +26,6 @@ export const HUB_ORDER = [
   'tiktok-lite',
   'moppy',
   'hapitas',
-  'muse',
   'sampo',
   'butamaru',
   'mirapoi',
