@@ -76,12 +76,12 @@
   :root{
     color-scheme:light;
     --white:#FFFFFF; --navy:#0B2346; --deep:#0D3B76; --royal:#1D468C;
-    --brand:#F43F5E; --teal:#DB2777; --cyan:#FB923C; --hi:#FDBA74;
-    --gold:#DAA847; --gold-light:#F2CD72; --gold-deep:#BD8934;
-    --bg:#FFFFFF; --panel:#FFFFFF; --pale:#E7F3F6; --pale2:#D0E8ED; --pale-teal:#E6F2F2; --pale-navy:#E6E9EC; --gold-pale:#FBF6EC;
+    --brand:#F96A16; --teal:#C24E06; --cyan:#FB923C; --hi:#FDBA74;
+    --gold:#E8A33D; --gold-light:#F6C453; --gold-deep:#B97F0E;
+    --bg:#FFFFFF; --panel:#FFFFFF; --pale:#FFF6EC; --pale2:#FFE9D2; --pale-teal:#FFF6EC; --pale-navy:#EDEDF0; --gold-pale:#FBF6EC;
     --ink:#0B2346; --ink-sub:#3D5878; --ink-faint:#5D728F;
-    --line:#C4DCE2; --line-soft:#E1EDF1;
-    --grad:linear-gradient(45deg,#F43F5E 0%,#F97316 55%,#F59E0B 100%);
+    --line:#F0DCC8; --line-soft:#F7EADB;
+    --grad:linear-gradient(45deg,#FF8A1E 0%,#F97316 55%,#FFB020 100%);
     --shadow:0 1px 2px rgba(11,35,70,.06),0 10px 24px -16px rgba(11,35,70,.28);
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   }
@@ -112,9 +112,11 @@
   .site-head{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid var(--line-soft);box-shadow:0 4px 12px -10px rgba(11,35,70,.35)}
   :root[data-theme="dark"] .site-head{background:#060E22;border-bottom-color:var(--line)}
   .site-head .in{max-width:1200px;margin:0 auto;padding:5px 12px;display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
-  .head-nav{max-width:1200px;margin:0 auto;display:flex;background:var(--deep)}
-  .head-nav a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;color:#fff;font-size:12px;font-weight:700;text-decoration:none;padding:5px 2px;line-height:1.2;white-space:nowrap}
-  .head-nav a:hover{background:rgba(255,255,255,.14);text-decoration:underline}
+  .head-nav{max-width:1200px;margin:0 auto;display:flex;background:#FFFFFF;border-bottom:3px solid var(--brand)}
+  .head-nav a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;color:var(--ink);font-size:12px;font-weight:700;text-decoration:none;padding:5px 2px;line-height:1.2;white-space:nowrap}
+  .head-nav a:hover{background:var(--pale);text-decoration:underline}
+  :root[data-theme="dark"] .head-nav{background:#171310}
+  :root[data-theme="dark"] .head-nav a:hover{background:#2A2019}
   /* 追従ヘッダーの開閉（スマホ幅のみ）。型は S07 部品の実証済み形に寄せる：
      PARTS_SPEC §14 sticky-menu／§15 .topbar と同じく「transform:translateY でずらす＋transition .25s級 ease」
      で開閉し、レイアウトの高さ（height／margin／padding）は一切変えない。
@@ -167,11 +169,11 @@
   .search-tabs{display:flex;gap:5px;flex-wrap:nowrap;overflow-x:auto;margin:0 0 6px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .search-tabs::-webkit-scrollbar{display:none}
   .search-tabs button{flex:none;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:12px;font-weight:800;border-radius:999px;padding:0 11px;cursor:pointer;height:48px;min-height:48px;line-height:1;white-space:nowrap}
-  .search-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .search-tabs button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
   .search-row{display:flex;gap:8px;align-items:stretch}
   .search-row input{flex:1;min-width:0;height:48px;font-size:16px;padding:0 12px;border:2px solid var(--brand);border-radius:12px;background:var(--panel);color:var(--ink);font-family:inherit}
   .search-row input:focus{outline:none;box-shadow:0 0 0 3px rgba(251,146,60,.35)}
-  .search-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;border:0;border-radius:12px;font:inherit;font-size:14px;font-weight:900;padding:0 18px;cursor:pointer;height:48px;min-height:48px;line-height:1}
+  .search-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--grad);color:#fff;border:0;border-radius:12px;font:inherit;font-size:14px;font-weight:900;padding:0 18px;cursor:pointer;height:48px;min-height:48px;line-height:1}
   .search-scope{margin:4px 0 0;font-size:11.5px;color:var(--ink-faint)}
   .search-count{margin:2px 0 0;font-size:12.5px;font-weight:800;color:var(--teal)}
   .trend{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0 0}
@@ -198,7 +200,7 @@
   .icon-tile{flex:0 0 64px;width:64px;text-decoration:none;color:var(--ink);text-align:center}
   .icon-tile .icon-box{display:grid;place-items:center;width:46px;height:46px;margin:0 auto;border-radius:14px;background:var(--grad);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
   .icon-tile .icon-box svg{width:23px;height:23px}
-  .icon-tile .icon-box.g-point{background:#DB2777}
+  .icon-tile .icon-box.g-point{background:#F96A16}
   .icon-tile .icon-box.g-sns{background:#C2432B}
   .icon-tile .icon-box.g-pay{background:#A87B24}
   .icon-tile .icon-box.g-app{background:#1D468C}
@@ -238,7 +240,7 @@
   /* セクション見出し帯 */
   h2.band{margin:16px 0 8px;background:var(--grad);color:#fff;font-size:16.5px;font-weight:900;line-height:1.35;border-radius:12px;padding:8px 14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
   h2.band:first-child{margin-top:2px}
-  h2.band .sub{display:block;font-size:11.5px;font-weight:700;color:#DFF6F7;margin-top:1px}
+  h2.band .sub{display:block;font-size:11.5px;font-weight:700;color:#FFF1DE;margin-top:1px}
   .side h2.band{font-size:14.5px;border-radius:11px;padding:7px 12px;margin:0 0 8px}
   .side-sec{margin:0 0 16px}
 
@@ -489,7 +491,7 @@
   /* 本文列には最低幅を持たせる：幅が足りなければボタンが先に次行へ落ち、本文が細い柱に潰れない */
   .game-banner .gb-tx{min-width:0;flex:1 1 250px}
   .game-banner h2{margin:0;font-size:15px;font-weight:900;line-height:1.45;color:#fff}
-  .game-banner p{margin:2px 0 0;font-size:12px;line-height:1.6;color:#DFF6F7}
+  .game-banner p{margin:2px 0 0;font-size:12px;line-height:1.6;color:#FFF1DE}
   .game-banner .gb-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;padding:0 14px;border-radius:10px;background:#fff;color:var(--navy) !important;font-size:13px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
   .game-banner .gb-btn:hover{background:var(--gold-light)}
 
@@ -507,7 +509,7 @@
   .nl-btn:hover{filter:brightness(1.1)}
   .nl-msg{font-size:12.5px;color:var(--teal);font-weight:800;min-height:1.2em;margin:8px 0 0}
   :root[data-theme="dark"] .nl-msg{color:var(--cyan)}
-  .foot-updated{font-size:12px;color:#9FC6D2;margin:10px 0 0}
+  .foot-updated{font-size:12px;color:var(--ink-faint);margin:10px 0 0}
 
   /* ===== 運営についてカード（案② 案内ページ形） ===== */
   .about-wrap{max-width:1200px;margin:0 auto;padding:16px 12px 0}
@@ -531,21 +533,22 @@
   }
 
   /* ===== フッター ===== */
-  footer{margin-top:20px;background:var(--deep);color:#D7EAF2}
-  :root[data-theme="dark"] footer{background:#04101F}
+  footer{margin-top:20px;background:#FFFFFF;color:var(--ink-sub);border-top:3px solid var(--brand)}
+  :root[data-theme="dark"] footer{background:#0D0B09}
   footer .in{max-width:1200px;margin:0 auto;padding:16px 12px 18px}
   .foot-cols{display:grid;grid-template-columns:repeat(2,minmax(0,220px)) 1fr;gap:16px}
-  footer h3{margin:0 0 8px;font-size:13px;font-weight:900;color:#fff;letter-spacing:.04em}
+  footer h3{margin:0 0 8px;font-size:13px;font-weight:900;color:var(--ink);letter-spacing:.04em}
   footer ul{list-style:none;margin:0;padding:0}
   footer li{margin:0 0 3px;font-size:12.5px}
-  footer a{color:#BFE3EA;text-decoration:none}
-  footer a:hover{text-decoration:underline;color:#fff}
+  footer a{color:var(--teal);text-decoration:none}
+  :root[data-theme="dark"] footer a{color:var(--cyan)}
+  footer a:hover{text-decoration:underline;color:var(--brand)}
   .foot-index{columns:3;column-gap:26px}
   .foot-index li{break-inside:avoid}
-  .foot-bottom{margin-top:12px;border-top:1px solid rgba(255,255,255,.22);padding-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .foot-bottom{margin-top:12px;border-top:1px solid var(--line);padding-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   .foot-bottom img{width:34px;height:34px;border-radius:9px}
-  .foot-bottom .cr{font-size:12px;color:#9FC6D2}
-  .foot-note{font-size:11.5px;color:#9FC6D2;margin:10px 0 0;line-height:1.75}
+  .foot-bottom .cr{font-size:12px;color:var(--ink-faint)}
+  .foot-note{font-size:11.5px;color:var(--ink-faint);margin:10px 0 0;line-height:1.75}
 
 
   /* ===== 枝分かれリンク（関連リンク行・詳細リンク・ジャンル近接案内） ===== */
