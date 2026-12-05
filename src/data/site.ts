@@ -17,8 +17,10 @@ export const SITE = {
 // Astro 5ではcontent collectionのentry.idに拡張子（.md）が付くため、URL用スラッグに変換する
 export const slugOf = (id: string) => id.replace(/\.md$/, '');
 
-// ハブのカード表示順＝おすすめ順位（2026-11-23 全運営一新バッチ2で統一）
-// ①Freecash ②ワラウ ③TikTok系統（本家→Lite） ④モッピー ⑤ハピタス ⑥その他
+// ハブのカード表示順＝おすすめ順位（2026-11-23 全運営一新バッチ2で統一、
+// 2026-12-05 No.37 で現行のおすすめ順位＝MEMORY §4 へ付け替え）
+// ①Freecash ②ワラウ ③TikTok系統（本家→Lite） ④モッピー ⑤ハピタス
+// ⑥ぶたまる ⑦dipsファーム ⑧その他
 export const HUB_ORDER = [
   'freecash',
   'warau',
@@ -26,11 +28,11 @@ export const HUB_ORDER = [
   'tiktok-lite',
   'moppy',
   'hapitas',
-  'sampo',
   'butamaru',
+  'dips',
+  'sampo',
   'mirapoi',
   'tokueru',
-  'dips',
 ] as const;
 
 export const CATEGORIES = [
