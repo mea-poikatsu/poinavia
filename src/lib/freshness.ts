@@ -2,7 +2,7 @@
 // 日付部品の単一の置き場。判定はすべてビルド時点・JST基準・ISO日付は UTC 0時として扱う（既存 index.astro の慣習を踏襲）。
 //
 // データ前提（実物確認済み）:
-// - verified（確認日）は正本 services-data.json → src/data/services.ts の全19件に存在する → 表示・レールの確認イベントに使う。
+// - verified（確認日）は正本 services-data.json → src/data/services.ts の全18件に存在する → 表示・レールの確認イベントに使う。
 // - updated（ページ更新日）は正本にも生成データにも存在しない → NEW／更新バッジとレールの更新イベントは
 //   「データ前提が不足」として実装しない。verified で代用しない（一括確認で同日に集中し目印にならないため）。
 //   正本に updated が追加され、services.ts に伝播した時点で、下の isNew/isUpdated と buildRailEvents の
