@@ -8,7 +8,7 @@ import rehypeSponsored from './rehype-sponsored.mjs';
 // 試作 2026-11-28: lastmod の正を正本 services-data.json の verified 最大値に寄せる（直書きの二重管理を解消）。
 // 正本が読めない環境では従来値にフォールバックする。突合先: src/lib/freshness.ts の siteLastModified（表示側も同じ最大値を使う）。
 import { readFileSync } from 'node:fs';
-let TOP_LASTMOD = '2026-11-23';
+let TOP_LASTMOD = '2026-12-06';
 try {
   const data = JSON.parse(readFileSync(new URL('../work/services-data.json', import.meta.url), 'utf-8'));
   const dates = (data.services ?? []).map((s) => s.verified).filter(Boolean).sort();
