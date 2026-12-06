@@ -76,7 +76,7 @@ body {
   line-height: 1.75;
   font-size: 16px;
 }
-.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+.wrap { width:min(960px,100%); margin: 0 auto; padding: 0 16px; }
 a { color: var(--pink-dark); }
 a:hover { text-decoration: none; }
 img { max-width: 100%; height: auto; display: block; }
@@ -114,7 +114,7 @@ p { margin: 0.6em 0; }
 }
 
 /* カード */
-.card-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 16px 0; }
+.card-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 16px; margin: 16px 0; }
 @media (min-width: 640px) { .card-grid { grid-template-columns: 1fr 1fr; } }
 .service-card {
   background: var(--card);
@@ -198,7 +198,7 @@ tbody tr:nth-child(even) { background: #fffaf4; }
 .steps li { position: relative; padding-left: 40px; margin: 12px 0; }
 .steps li::before {
   counter-increment: step; content: counter(step);
-  position: absolute; left: 0; top: 0; width: 28px; height: 28px;
+  position: absolute; left: 0; top: 0; width:min(28px,100%);aspect-ratio:28/28;height:auto;
   border-radius: 50%; background: var(--pink); color: #fff;
   text-align: center; line-height: 28px; font-weight: 700;
 }
@@ -244,7 +244,7 @@ h3 { font-size: var(--text-h3); }
 .empty-state button { min-height: 48px; padding: 10px 18px; border: none; border-radius: var(--radius-pill); background: var(--color-primary-strong); color: #fff; font-weight: 700; cursor: pointer; }
 .filter-chips .chip.active { background: var(--color-primary-strong); border-color: var(--color-primary-strong); color: #fff; }
 .mea-speech { display: flex; gap: 12px; align-items: flex-start; margin: 16px 0; }
-.mea-speech img { width: 80px; height: 80px; object-fit: cover; border-radius: 50%; flex-shrink: 0; }
+.mea-speech img { width:min(80px,100%);aspect-ratio:80/80;height:auto;min-width:min(80px,100%);min-height:80px; object-fit: cover; border-radius: 50%; flex-shrink: 0; }
 .mea-speech .speech-body { background: #fff; border: 1px solid var(--color-primary-line); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
@@ -277,11 +277,11 @@ article[id], h2[id], section[id] { scroll-margin-top: 88px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; font-size: 1.08rem; letter-spacing: 0.01em; }
 .brand-network { font-family: var(--font-sans); font-weight: 700; font-size: 0.68rem; color: var(--color-primary-strong); background: var(--color-primary-soft); border: 1px solid var(--color-primary-line); border-radius: 999px; padding: 2px 8px; letter-spacing: 0.04em; }
 .brand-mark {
-  width: 32px; height: 32px; border-radius: 10px; flex: none;
+  width:min(32px,100%);aspect-ratio:32/32;height:auto; border-radius: 10px; flex: none;
   background: var(--gradient-brand); box-shadow: var(--shadow-btn);
   display: inline-flex; align-items: center; justify-content: center;
 }
-.brand-mark svg { width: 19px; height: 19px; fill: #ffffff; display: block; }
+.brand-mark svg { width:min(19px,100%);aspect-ratio:19/19;height:auto; fill: #ffffff; display: block; }
 .main-nav a { padding: 8px 10px; border-radius: var(--radius-pill); transition: background-color .18s, color .18s; }
 .main-nav a:hover { background: var(--color-primary-soft); text-decoration: none; }
 
@@ -310,9 +310,9 @@ h2 {
 .service-card img.banner { border-radius: 12px; }
 .benefit-badge { background: var(--gradient-badge); border: 1px solid var(--color-primary-line); border-radius: 10px; padding: 12px 14px; }
 .benefit-icon { display: inline-flex; align-self: center; flex: none; }
-.benefit-icon svg { width: 20px; height: 20px; fill: var(--color-benefit-text); display: block; }
+.benefit-icon svg { width:min(20px,100%);aspect-ratio:20/20;height:auto; fill: var(--color-benefit-text); display: block; }
 .code-row code { background: var(--gradient-badge); }
-.copy-btn .copy-icon { width: 16px; height: 16px; fill: currentColor; margin-right: 6px; flex: none; }
+.copy-btn .copy-icon { width:min(16px,100%);aspect-ratio:16/16;height:auto; fill: currentColor; margin-right: 6px; flex: none; }
 .register-btn {
   background: var(--gradient-primary); box-shadow: var(--shadow-btn);
   transition: background .18s, box-shadow .18s;
@@ -371,12 +371,12 @@ tbody tr:hover { background: #fff4ea; }
 /* 空状態・吹き出し */
 .empty-state { background: var(--gradient-soft); border-radius: var(--radius-lg); }
 .empty-state .mascot {
-  width: 120px; height: 120px; border-radius: 50%; object-fit: cover;
+  width:min(120px,100%);aspect-ratio:120/120;height:auto;min-width:min(120px,100%);min-height:120px; border-radius: 50%; object-fit: cover;
   margin: 0 auto 4px; box-shadow: var(--shadow-card);
 }
 .mea-speech .speech-body { position: relative; box-shadow: var(--shadow-card); }
 .mea-speech .speech-body::before {
-  content: ""; position: absolute; left: -6px; top: 20px; width: 12px; height: 12px;
+  content: ""; position: absolute; left: -6px; top: 20px; width:min(12px,100%);aspect-ratio:12/12;height:auto;
   background: #ffffff; border-left: 1px solid var(--color-primary-line);
   border-bottom: 1px solid var(--color-primary-line); transform: rotate(45deg);
 }
@@ -398,12 +398,12 @@ tbody tr:hover { background: #fff4ea; }
   border-radius: 24px; padding: 20px 16px 24px; box-shadow: var(--shadow-card);
 }
 .fv-panel::before {
-  content: ""; position: absolute; width: 340px; height: 340px; border-radius: 50%;
+  content: ""; position: absolute; width:min(340px,90vw);aspect-ratio:340/340;height:auto;min-width:min(340px,100%);min-height:340px; border-radius: 50%;
   background: radial-gradient(circle, rgba(249, 106, 22, 0.16), rgba(249, 106, 22, 0) 70%);
   top: -170px; right: -120px; pointer-events: none;
 }
 .fv-panel::after {
-  content: ""; position: absolute; width: 240px; height: 240px; border-radius: 50%;
+  content: ""; position: absolute; width:min(240px,90vw);aspect-ratio:240/240;height:auto;min-width:min(240px,100%);min-height:240px; border-radius: 50%;
   background: radial-gradient(circle, rgba(249, 106, 22, 0.12), rgba(249, 106, 22, 0) 70%);
   bottom: -130px; left: -90px; pointer-events: none;
 }
@@ -516,3 +516,44 @@ html[data-theme="dark"] .nl-submit:hover:not(:disabled) { background: var(--grad
 /* プレースホルダは UA 既定の灰色（#757575 系）が暗い入力面で 2.4 程度まで落ちるため明色化する */
 html[data-theme="dark"] input::placeholder,
 html[data-theme="dark"] textarea::placeholder { color: #d8c4b2; }
+/* autofit base (2026-12-06): frames follow viewport/content */
+img,video,iframe,svg{max-width:100%}
+img,video{height:auto}
+table{max-width:100%}
+body :where(div,section,article,li,td,th){min-width:0}
+p,li,a{overflow-wrap:break-word}
+
+/* autofit strict (2026-12-06): all-site mandatory rule.
+   Smartphone (single column) is the base; wider screens only expand.
+   Colours, function and JS are unchanged. */
+*,*::before,*::after{box-sizing:border-box}
+img,video,iframe,svg,canvas{max-width:100%}
+table{max-width:100%}
+.table-scroll,.pl-tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+:root{
+  --text-h1:clamp(1.5rem,6vw,1.9rem);
+  --text-h2:clamp(1.25rem,4.5vw,1.45rem);
+  --text-h3:clamp(1.1rem,3.5vw,1.15rem);
+  --section-gap:clamp(28px,6vw,40px);
+  --page-padding:clamp(12px,4vw,16px);
+}
+h1{font-size:var(--text-h1);margin:clamp(12px,3vw,18px) 0}
+h2{font-size:var(--text-h2);margin:clamp(28px,6vw,40px) 0 clamp(12px,3vw,16px)}
+h3{font-size:var(--text-h3);margin:clamp(18px,4vw,24px) 0 clamp(8px,2vw,10px)}
+.wrap{padding-left:var(--page-padding);padding-right:var(--page-padding)}
+/* Content card grids: one column on smartphone, expand only when 280px fits.
+   Fixed-count navigation/icon grids keep repeat(N,minmax(0,1fr)) so their
+   function (tab bar / icon tiles) is not broken by stacking. */
+.card-grid,.featured-benefits,.link-cards{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+body :where(div,section,article,li,td,th){min-width:0}
+.search-box input{min-width:0}
+p,li,a,h1,h2,h3{overflow-wrap:break-word}
+
+/* autofit overflow guard (2026-12-07): standard responsive CSS.
+   clip (with hidden fallback) stops page-level horizontal scrolling
+   without creating a scroll container, so sticky headers keep working.
+   Colours, function and JS are unchanged. */
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+img,video{height:auto}
+pre{max-width:100%;overflow-x:auto}
+input,textarea,select{max-width:100%}
