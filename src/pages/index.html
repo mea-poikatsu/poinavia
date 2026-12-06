@@ -166,10 +166,6 @@
 
   /* ===== 検索ブロック ===== */
   .search-zone{max-width:1200px;margin:0 auto;padding:8px 12px 2px}
-  .search-tabs{display:flex;gap:5px;flex-wrap:nowrap;overflow-x:auto;margin:0 0 6px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .search-tabs::-webkit-scrollbar{display:none}
-  .search-tabs button{flex:none;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:12px;font-weight:800;border-radius:999px;padding:0 11px;cursor:pointer;height:48px;min-height:48px;line-height:1;white-space:nowrap}
-  .search-tabs button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
   .search-row{display:flex;gap:8px;align-items:stretch}
   .search-row input{flex:1;min-width:0;height:48px;font-size:16px;padding:0 12px;border:2px solid var(--brand);border-radius:12px;background:var(--panel);color:var(--ink);font-family:inherit}
   .search-row input:focus{outline:none;box-shadow:0 0 0 3px rgba(251,146,60,.35)}
@@ -188,10 +184,6 @@
   .camp-banner{display:flex;align-items:center;min-height:44px;margin:6px 0 0;padding:6px 10px;background:var(--gold-pale);border:1px solid var(--gold);border-radius:10px;font-size:11.5px;font-weight:800;line-height:1.4;letter-spacing:0;white-space:nowrap;overflow:hidden;color:var(--ink);text-decoration:none}
   .camp-banner:hover{text-decoration:underline}
 
-  /* 検索タブ列のリンク型タブ（お得・締切） */
-  .search-tabs .tab-link{flex:none;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #C92418;background:var(--panel);color:#C92418;font-size:12px;font-weight:900;border-radius:999px;padding:0 11px;height:48px;min-height:48px;line-height:1;white-space:nowrap;text-decoration:none}
-  :root[data-theme="dark"] .search-tabs .tab-link{color:#FF9A8D;border-color:#FF9A8D}
-  .search-tabs .tab-link:hover{text-decoration:underline}
 
   /* ===== 姉妹・ジャンル案内の上部アイコン行 ===== */
   .top-entry{max-width:1200px;margin:0 auto;padding:6px 12px 0}
@@ -640,8 +632,6 @@
     .quick-card .nm{display:block;font-weight:900;font-size:13.5px;line-height:1.4}
     .quick-card .bn{display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:28px;min-width:96px;max-width:100%;padding:0 8px;margin-top:4px;font-size:13px;font-weight:900;line-height:1;text-align:center;white-space:nowrap;color:#7A5200;background:var(--gold-light);border-radius:7px}
     :root[data-theme="dark"] .quick-card .bn{color:#8A5A00}
-    .search-tabs{flex-wrap:wrap;overflow-x:visible}
-    .search-tabs button,.search-tabs .tab-link{flex:1 1 calc(33.333% - 6px);padding:0 6px;font-size:12px}
     .search-zone{padding-top:10px;padding-bottom:8px}
     .trend{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
     .trend::-webkit-scrollbar{display:none}
@@ -677,13 +667,8 @@
     table.quick td{display:flex;justify-content:space-between;gap:14px;padding:3px 12px;border-bottom:0;text-align:right}
     table.quick td::before{content:attr(data-label);font-size:11.5px;font-weight:900;color:var(--ink-faint);text-align:left;flex:none;padding-top:2px}
   }
-  @media (max-width:359px){
-    .search-tabs button,.search-tabs .tab-link{font-size:11px;padding:0 2px}
-  }
   @media (min-width:1024px){
     .col-right{position:sticky;top:14px}
-    .search-tabs{overflow-x:visible}
-    .search-tabs button,.search-tabs .tab-link{flex:1 1 0}
   }
 
 /* 2026-11-30 形の統一：締切リストのバッジを右上の固定位置にする */
@@ -744,15 +729,6 @@ body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
 
 <!-- 検索ブロック -->
 <div class="search-zone" role="search">
-  <div class="search-tabs" role="group" aria-label="検索タブ">
-    <button type="button" data-tab="all" aria-pressed="true">すべて（19件）</button>
-    <button type="button" data-tab="point" aria-pressed="false">ポイントサイト（7件）</button>
-    <a class="tab-link" href="#deadlines">お得・締切（5件）</a>
-    <button type="button" data-tab="sns" aria-pressed="false">SNS・動画（2件）</button>
-    <button type="button" data-tab="pay" aria-pressed="false">決済・銀行・通信（5件）</button>
-    <button type="button" data-tab="app" aria-pressed="false">アプリ・その他（5件）</button>
-    <button type="button" data-tab="guide" aria-pressed="false">ジャンル案内（2件）</button>
-  </div>
   <form class="search-row" id="searchForm">
     <input type="search" id="searchInput" placeholder="サービス名・紹介コードで探す（例：ハピタス、INXAHV）" aria-label="サービス名・紹介コードで探す" autocomplete="off" />
     <button class="search-btn" type="submit">検索</button>
@@ -1551,7 +1527,7 @@ body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
     }
   }
 
-  // ページ内検索（タブ＋キーワード）
+  // ページ内検索（キーワード）
   (function(){
     var input = document.getElementById("searchInput");
     var form = document.getElementById("searchForm");
@@ -1602,32 +1578,22 @@ body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
     }
     input.addEventListener("input", apply);
     form.addEventListener("submit", function(e){ e.preventDefault(); apply(); });
-    document.querySelectorAll(".search-tabs button").forEach(function(b){
-      b.addEventListener("click", function(){
-        document.querySelectorAll(".search-tabs button").forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
-        b.setAttribute("aria-pressed", "true");
-        currentTab = b.getAttribute("data-tab");
-        if (currentTab === "guide") openGuidePanel();
-        apply();
-      });
-    });
   })();
-  // ジャンル見出しバーの「一覧 ＞」：既存の検索タブのジャンル絞り込みを発動してサービス一覧へスクロールする
+  // ジャンル見出しバーの「一覧 ＞」：検索を解除してそのジャンルの一覧へスクロールする
+  function clearSearch(){
+    var input = document.getElementById("searchInput");
+    if (input && input.value) { input.value = ""; input.dispatchEvent(new Event("input", { bubbles: true })); }
+  }
   document.querySelectorAll("[data-genre-list]").forEach(function(btn){
     btn.addEventListener("click", function(){
-      var g = btn.getAttribute("data-genre-list");
-      var tab = document.querySelector('.search-tabs button[data-tab="' + g + '"]');
-      if (tab) tab.click();
-      var target = document.getElementById("services");
+      clearSearch();
+      var target = document.getElementById("genre-" + btn.getAttribute("data-genre-list"));
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
-  // 上部アイコン行のジャンル入口：絞り込み中でも対象ジャンルが見えるよう「すべて」に戻してから移動する
+  // 上部アイコン行のジャンル入口：検索中でも対象ジャンルが見えるよう検索を解除してから移動する
   document.querySelectorAll("[data-genre-anchor]").forEach(function(a){
-    a.addEventListener("click", function(){
-      var all = document.querySelector('.search-tabs button[data-tab="all"]');
-      if (all && all.getAttribute("aria-pressed") !== "true") all.click();
-    });
+    a.addEventListener("click", clearSearch);
   });
   // ニュースレター登録カード（入力確認の表示）
   (function(){
