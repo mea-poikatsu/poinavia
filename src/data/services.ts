@@ -181,23 +181,6 @@ export const SERVICES: HubService[] = [
     "color": "#e8112d"
   },
   {
-    "slug": "olive",
-    "name": "SMBC Olive（三井住友銀行）",
-    "code": "FF89103-3439377",
-    "friendCode": null,
-    "url": "https://www.smbc.co.jp/kojin/redirect/referral04/index.html",
-    "officialSite": null,
-    "benefit": "Vポイント1,000pt",
-    "deadline": null,
-    "verified": "2026-11-29",
-    "category": "payment-bank",
-    "categoryLabel": "決済・銀行",
-    "title": "SMBC Oliveの紹介コード FF89103-3439377｜Vポイント1,000pt",
-    "description": "Oliveアカウント紹介プログラム。エントリー＋Oliveアカウント契約＋契約日の翌月末時点で残高10,000円以上でVポイント1,000ptがもらえます。",
-    "icon": "O",
-    "color": "#6a994e"
-  },
-  {
     "slug": "airwallet",
     "name": "エアウォレット",
     "code": "6nzih9k",
