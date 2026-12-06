@@ -10,7 +10,7 @@ export const SITE = {
   gaMeasurementId: 'G-8BB8V3DRW8',
   xAccount: 'https://x.com/pppppuririn',
   noteUrl: 'https://note.com/k_n702',
-  boardUrl: 'https://mea-poikatsu.github.io/poilinka/',
+  boardUrl: 'https://mea-poikatsu.github.io/poilinka/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=footer',
   blogUrl: 'https://mea-poikatsu.github.io/poishirabe/',
 } as const;
 
@@ -82,7 +82,7 @@ export const MEDIA_BLOGS = [
   {
     name: 'POIGAMEQUEST（ポイゲームクエスト）',
     note: 'ゲームを遊んで稼ぐ案件が中心。Freecashなどゲーム系ポイ活を深掘りしています。',
-    url: 'https://mea-poikatsu.github.io/poigamequest/',
+    url: 'https://mea-poikatsu.github.io/poigamequest/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=top',
   },
   {
     name: 'POIRECORD（ポイレコード）',
