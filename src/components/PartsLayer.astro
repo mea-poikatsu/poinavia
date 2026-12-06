@@ -259,13 +259,13 @@ const faqs = [
   .pl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .pl-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:130;background:var(--pl-track)}
   .pl-progress span{display:block;height:100%;width:0;background:var(--pl-grad)}
-  .pl-breadcrumb{max-width:960px;margin:10px auto 0;padding:0 14px;font-size:12.5px;box-sizing:border-box}
+  .pl-breadcrumb{width:min(960px,100%);margin:10px auto 0;padding:0 14px;font-size:12.5px;box-sizing:border-box}
   .pl-subnav{position:sticky;top:0;z-index:90;display:flex;gap:7px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:8px 10px;background:var(--pl-nav);border-bottom:3px solid var(--pl-accent)}
   .pl-subnav::-webkit-scrollbar{display:none}
   .pl-subnav a{flex:0 0 auto;white-space:nowrap;font-size:12.5px;font-weight:800;color:var(--pl-chip-ink);background:var(--pl-chip);border:1.5px solid var(--pl-line);border-radius:999px;padding:9px 14px;min-height:38px;box-sizing:border-box;text-decoration:none}
   .pl-subnav a:active{transform:scale(.97)}
   .pl-fresh{flex:0 0 auto;margin-left:auto;font-size:11px;color:var(--pl-sub);white-space:nowrap;padding-left:6px}
-  .pl-end{max-width:960px;margin:28px auto 10px;padding:18px 14px;box-sizing:border-box;background:var(--pl-board);border:var(--pl-board-border);border-radius:var(--pl-radius);color:var(--pl-ink)}
+  .pl-end{width:min(960px,100%);margin:28px auto 10px;padding:18px 14px;box-sizing:border-box;background:var(--pl-board);border:var(--pl-board-border);border-radius:var(--pl-radius);color:var(--pl-ink)}
   .pl-band{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:1.15rem;padding:14px 16px;border-radius:var(--pl-radius-sm);background:var(--pl-band);color:var(--pl-band-ink);margin:0 0 12px}
   .pl-badge{font-size:11.5px;background:var(--pl-badge);color:var(--pl-badge-ink);border-radius:999px;padding:4px 10px;font-weight:800}
   .pl-trust{font-size:12.5px;color:var(--pl-sub)}
@@ -280,17 +280,17 @@ const faqs = [
   .pl-panel{position:relative;border:1.5px solid var(--pl-line);border-radius:0 0 var(--pl-radius-sm) var(--pl-radius-sm);padding:8px 16px;background:var(--pl-panel);color:var(--pl-ink)}
   .pl-panel a{color:var(--pl-link);font-weight:700}
   .pl-list{margin:10px 0;padding-left:1.2em;line-height:1.85}
-  .pl-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}
+  .pl-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:18px 0}
   .pl-tile{display:flex;flex-direction:column;align-items:center;gap:5px;padding:13px 4px;min-height:78px;box-sizing:border-box;border:1.5px solid var(--pl-line);border-radius:var(--pl-radius-sm);background:var(--pl-panel);color:var(--pl-ink);text-decoration:none;font-size:12.5px;font-weight:800;text-align:center}
-  .pl-tile b{font-size:20px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:var(--pl-grad)}
+  .pl-tile b{font-size:20px;width:min(42px,100%);aspect-ratio:42/42;height:auto;min-width:min(42px,100%);min-height:42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:var(--pl-grad)}
   .pl-tile:active,.pl-card:active{transform:scale(.98)}
   .pl-subhead{margin:24px 0 10px;font-size:1.02rem;color:var(--pl-ink)}
   .pl-rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
   .pl-rail::-webkit-scrollbar{display:none}
-  .pl-card{flex:0 0 160px;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;padding:11px;border:1.5px solid var(--pl-card-line);border-radius:var(--pl-radius-sm);background:var(--pl-panel);color:var(--pl-ink);text-decoration:none;font-size:12.5px}
-  .pl-card img{width:100%;height:64px;object-fit:cover;object-position:top;border-radius:8px}
+  .pl-card{flex:0 0 min(160px,80vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;padding:11px;border:1.5px solid var(--pl-card-line);border-radius:var(--pl-radius-sm);background:var(--pl-panel);color:var(--pl-ink);text-decoration:none;font-size:12.5px}
+  .pl-card img{width:100%;aspect-ratio:138/64;height:auto;max-width:100%;object-fit:cover;object-position:top;border-radius:8px}
   .pl-card span{color:var(--pl-state);font-weight:700}
-  .pl-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff !important;font-weight:900;font-size:17px}
+  .pl-icon{width:min(40px,100%);aspect-ratio:40/40;height:auto;min-width:min(40px,100%);min-height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff !important;font-weight:900;font-size:17px}
   .pl-tablewrap{overflow-x:auto;border:1.5px solid var(--pl-line);border-radius:var(--pl-radius-sm)}
   .pl-table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--pl-panel);color:var(--pl-ink)}
   .pl-table th,.pl-table td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--pl-line)}
@@ -304,8 +304,8 @@ const faqs = [
   .pl-notice{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:91;display:flex;align-items:center;gap:8px;background:var(--pl-notice);color:var(--pl-ink);border:1.5px solid var(--pl-card-line);border-radius:999px;padding:9px 8px 9px 16px;font-size:13px;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.3)}
   .pl-notice[hidden]{display:none}
   .pl-notice a{color:var(--pl-link)}
-  .pl-notice button{margin-left:auto;border:0;background:rgba(127,127,127,.25);color:inherit;width:34px;height:34px;border-radius:50%;cursor:pointer}
-  .pl-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:grid;grid-template-columns:repeat(4,1fr);background:var(--pl-nav);border-top:3px solid var(--pl-accent);padding-bottom:env(safe-area-inset-bottom)}
+  .pl-notice button{margin-left:auto;border:0;background:rgba(127,127,127,.25);color:inherit;width:min(34px,100%);aspect-ratio:34/34;height:auto;min-width:min(34px,100%);min-height:34px;border-radius:50%;cursor:pointer}
+  .pl-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--pl-nav);border-top:3px solid var(--pl-accent);padding-bottom:env(safe-area-inset-bottom)}
   .pl-tabbar a,.pl-tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;border:0;background:transparent;color:var(--pl-nav-ink);font:inherit;font-size:11px;font-weight:800;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
   .pl-tabbar b{font-size:18px;line-height:1.15}
   .pl-tabbar .pl-tab-cta{background:var(--pl-grad);color:#fff}
@@ -316,11 +316,21 @@ const faqs = [
   .pl-sheet{position:fixed;top:0;left:0;right:0;z-index:120;background:var(--pl-nav);color:var(--pl-nav-ink);border-bottom:3px solid var(--pl-accent);border-radius:0 0 20px 20px;box-shadow:0 12px 30px rgba(0,0,0,.35);padding:14px;max-height:82vh;overflow-y:auto;box-sizing:border-box}
   .pl-sheet input{width:100%;box-sizing:border-box;min-height:50px;font-size:16px;padding:11px 14px;border:2px solid var(--pl-accent);border-radius:999px;background:var(--pl-input);color:var(--pl-input-ink);font-family:inherit}
   .pl-layer-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;font-weight:900}
-  .pl-layer-head button{border:0;background:transparent;color:inherit;font-size:22px;cursor:pointer;width:44px;height:44px}
+  .pl-layer-head button{border:0;background:transparent;color:inherit;font-size:22px;cursor:pointer;width:min(44px,100%);aspect-ratio:44/44;height:auto;min-width:min(44px,100%);min-height:44px;}
   .pl-results{display:flex;flex-direction:column;margin-top:6px}
   .pl-results a{padding:13px 6px;min-height:48px;box-sizing:border-box;color:inherit;text-decoration:none;border-bottom:1px solid var(--pl-line);font-weight:800}
-  .pl-skeleton i{display:block;height:18px;margin:10px 0;border-radius:6px;background:linear-gradient(90deg,var(--pl-panel),var(--pl-chip),var(--pl-panel))}
+  .pl-skeleton i{display:block;min-height:18px;height:auto;margin:10px 0;border-radius:6px;background:linear-gradient(90deg,var(--pl-panel),var(--pl-chip),var(--pl-panel))}
   body.pl-locked{overflow:hidden}
   .pl-end :focus-visible,.pl-tabbar :focus-visible,.pl-subnav :focus-visible,.pl-drawer :focus-visible,.pl-sheet :focus-visible{outline:3px solid var(--pl-focus);outline-offset:2px}
   @media (prefers-reduced-motion:reduce){.pl-tile:active,.pl-card:active,.pl-subnav a:active{transform:none}}
+  /* autofit strict (2026-12-06): smartphone base, expand on wider screens */
+  *,*::before,*::after{box-sizing:border-box}
+  img,video,iframe,svg,canvas{max-width:100%}
+  table{max-width:100%}
+  .pl-tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .pl-band{font-size:clamp(1.02rem,4.5vw,1.15rem);padding:clamp(11px,3vw,14px) clamp(12px,4vw,16px);margin-bottom:clamp(8px,2.5vw,12px)}
+  .pl-subhead{font-size:clamp(0.98rem,4vw,1.02rem);margin:clamp(18px,5vw,24px) 0 clamp(8px,2.5vw,10px)}
+  .pl-end{padding:clamp(14px,4vw,18px) clamp(12px,3.5vw,14px)}
+  /* .pl-tiles / .pl-tabbar are fixed-count navigation: repeat(4,minmax(0,1fr))
+     already fits every width; auto-fit 280px would stack and break function. */
 </style>
