@@ -1,0 +1,328 @@
+---
+// 部品カタログ採用29件のうち、下層ページに無かった分だけを追加する層。
+// トップ（index.html）は既存部品が揃っているため対象外。既存の順序・削除・置換はしない。
+import { SERVICES, SERVICE_CATEGORIES } from '../data/services';
+import { SITE } from '../data/site';
+
+interface Props { variant: 'top' | 'end'; path?: string }
+const { variant, path = '/' } = Astro.props;
+const base = '/poinavia';
+// 全排除サービスは新しい導線に出さない
+const EXCLUDED = new Set(['mirapoi', 'tokueru', 'muse', 'chobirich', 'amefuri', 'pointincome']);
+const listed = SERVICES.filter((s) => !EXCLUDED.has(s.slug));
+const categories = SERVICE_CATEGORIES.map((c) => ({
+  label: c.label,
+  count: listed.filter((s) => s.category === c.slug).length,
+})).filter((c) => c.count > 0);
+const LABELS: Record<string, string> = {
+  // 法務3ページはMarkdownLayout側に既存パンくずがあるため重ねない
+  '/search/': '検索', '/contact/': 'お問い合わせ', '/404/': 'ページが見つかりません',
+};
+const showBreadcrumb = Boolean(LABELS[path]);
+const faqs = [
+  ['紹介コードはどこで確認できますか？', 'トップのサービス一覧で、各サービスの特典・条件とあわせて確認できます。コピーボタンも付いています。'],
+  ['特典や条件はいつ時点の情報ですか？', '各サービスカードに確認日を表示しています。最新の条件は各サービスの公式ページでも確認してください。'],
+  ['掲示板でもコードを探せますか？', '探せます。交流掲示板POILINKAでは、みんなが投稿した紹介コードも見られます。'],
+];
+---
+
+{variant === 'top' && (
+  <>
+    <div class="pl-progress" aria-hidden="true"><span data-pl-progress></span></div>
+    {showBreadcrumb && (
+      <p class="pl-breadcrumb"><a href={`${base}/`}>トップ</a> › {LABELS[path]}</p>
+    )}
+    <nav class="pl-subnav" aria-label="ページ内メニュー">
+      <a href={`${base}/#services`}>サービス一覧</a>
+      <a href={`${base}/#deadlines`}>締切が近い順</a>
+      <a href={`${base}/search/`}>検索</a>
+      <a href="#pl-guide">案内</a>
+      <span class="pl-fresh">最終更新 {SITE.dateModified}</span>
+    </nav>
+  </>
+)}
+
+{variant === 'end' && (
+  <>
+    <section class="pl-end" id="pl-guide" aria-label="探し方と案内">
+      <h2 class="pl-band">探し方・案内 <span class="pl-badge">特典・案件一覧へ</span></h2>
+      <p class="pl-trust">最終更新日：{SITE.dateModified}／特典・条件の確認日は各サービスカードに表示しています。公式との更新が遅れ異なる情報もございます。</p>
+
+      <form class="pl-search" role="search" data-pl-search-form>
+        <label class="pl-sr" for="pl-q">サービス名で探す</label>
+        <input id="pl-q" type="search" placeholder="サービス名で探す（例：ワラウ）" autocomplete="off" data-pl-q />
+        <button type="submit">探す</button>
+      </form>
+      <p class="pl-state" role="status" data-pl-state></p>
+
+      <div class="pl-tabs" role="tablist" aria-label="案内の切り替え">
+        <button type="button" role="tab" aria-selected="true" data-pl-tab="0">探す</button>
+        <button type="button" role="tab" aria-selected="false" data-pl-tab="1">始める</button>
+        <button type="button" role="tab" aria-selected="false" data-pl-tab="2">案内</button>
+      </div>
+      <div class="pl-panel" data-pl-panel="0">
+        <ul class="pl-list">
+          <li><a href={`${base}/#services`}>サービス一覧から選ぶ</a></li>
+          <li><a href={`${base}/#deadlines`}>締切が近い順に見る</a></li>
+          <li>上の検索欄でサービス名を絞り込めます。</li>
+        </ul>
+      </div>
+      <div class="pl-panel" data-pl-panel="1" hidden>
+        <ul class="pl-list">
+          <li>気になるサービスのカードで特典と条件を確認します。</li>
+          <li>紹介コードをコピーして、登録のときに入力します。</li>
+          <li><a href={SITE.boardUrl}>掲示板でみんなのコードも探す</a></li>
+        </ul>
+      </div>
+      <div class="pl-panel" data-pl-panel="2" hidden>
+        <ul class="pl-list">
+          <li><a href={`${base}/about/`}>このメディアについて</a></li>
+          <li><a href={`${base}/newsletter/`}>週1回の無料ニュースレター</a></li>
+          <li><a href={`${base}/contact/`}>お問い合わせ</a></li>
+        </ul>
+      </div>
+
+      <div class="pl-tiles" aria-label="近道">
+        <a class="pl-tile" href={`${base}/#services`}><b>🎁</b><span>サービス一覧</span></a>
+        <a class="pl-tile" href={`${base}/#deadlines`}><b>⏰</b><span>締切が近い順</span></a>
+        <a class="pl-tile" href={`${base}/search/`}><b>🔍</b><span>検索</span></a>
+        <a class="pl-tile" href={SITE.boardUrl}><b>📌</b><span>掲示板</span></a>
+      </div>
+
+      <h3 class="pl-subhead">サービスへすぐ移動</h3>
+      <div class="pl-rail" data-pl-rail>
+        {listed.map((s) => (
+          <a class="pl-card" href={`${base}/#svc-${s.slug}`} data-pl-name={s.name}>
+            <span class="pl-icon" style={`background:${s.color}`}>{s.icon}</span>
+            <b>{s.name}</b>
+            <span>{s.categoryLabel}</span>
+          </a>
+        ))}
+      </div>
+
+      <h3 class="pl-subhead">ジャンルごとの掲載数</h3>
+      <div class="pl-tablewrap">
+        <table class="pl-table">
+          <thead><tr><th>ジャンル</th><th>サービス数</th></tr></thead>
+          <tbody>
+            {categories.map((c) => <tr><td>{c.label}</td><td>{c.count}件</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="pl-subhead">よくある質問</h3>
+      <div class="pl-faq">
+        {faqs.map(([q, a]) => (
+          <div class="pl-faq-item">
+            <button type="button" class="pl-faq-q" aria-expanded="false" data-pl-faq>{q}</button>
+            <div class="pl-faq-a" hidden><p>{a}</p></div>
+          </div>
+        ))}
+      </div>
+
+      <div class="pl-cta-card">
+        <b>特典と条件を比べて、合うサービスから始めよう</b>
+        <p>紹介コード・招待コードとポイ活情報をまとめた総合案内です。</p>
+        <a class="pl-cta" href={`${base}/#services`}>特典・案件一覧へ</a>
+      </div>
+    </section>
+
+    <div class="pl-notice" data-pl-notice role="status" hidden>
+      <span>締切チェックは<a href={`${base}/#deadlines`}>締切が近い順</a>で</span>
+      <button type="button" data-pl-notice-close aria-label="通知を閉じる">×</button>
+    </div>
+
+    <nav class="pl-tabbar" aria-label="下部メニュー">
+      <a href={`${base}/`}><b>🏠</b>トップ</a>
+      <button type="button" data-pl-open-search><b>🔍</b>探す</button>
+      <button type="button" data-pl-open-drawer aria-expanded="false"><b>☰</b>メニュー</button>
+      <a class="pl-tab-cta" href={`${base}/#services`}><b>✨</b>特典・案件</a>
+    </nav>
+
+    <div class="pl-scrim" data-pl-scrim hidden></div>
+    <aside class="pl-drawer" data-pl-drawer aria-label="サイトメニュー" hidden>
+      <div class="pl-layer-head"><b>メニュー</b><button type="button" data-pl-close aria-label="閉じる">×</button></div>
+      <nav>
+        <a href={`${base}/`}>トップ</a>
+        <a href={`${base}/#services`}>サービス一覧</a>
+        <a href={`${base}/#deadlines`}>締切が近い順</a>
+        <a href={`${base}/search/`}>検索</a>
+        <a href={`${base}/newsletter/`}>ニュースレター</a>
+        <a href={SITE.boardUrl}>交流掲示板（POILINKA）</a>
+        <a href={`${base}/about/`}>このメディアについて</a>
+        <a href={`${base}/contact/`}>お問い合わせ</a>
+        <a href={`${base}/ad-disclosure/`}>広告・紹介報酬に関する表記</a>
+        <a href={`${base}/privacy/`}>プライバシーポリシー</a>
+        <a href={`${base}/terms/`}>免責事項</a>
+      </nav>
+    </aside>
+    <div class="pl-sheet" data-pl-sheet role="dialog" aria-label="サービス検索" hidden>
+      <div class="pl-layer-head"><b>サービス検索</b><button type="button" data-pl-close aria-label="閉じる">×</button></div>
+      <input type="search" placeholder="サービス名で検索" aria-label="サービス名で検索" data-pl-sheet-q />
+      <div class="pl-skeleton" data-pl-skeleton aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pl-results" data-pl-results></div>
+    </div>
+
+    <script is:inline define:vars={{ index: listed.map((s) => ({ t: s.name, u: `${base}/#svc-${s.slug}` })) }}>
+      (function () {
+        var bar = document.querySelector('[data-pl-progress]');
+        var notice = document.querySelector('[data-pl-notice]');
+        var dismissed = false;
+        function upd() {
+          var y = window.scrollY || 0;
+          var d = document.documentElement;
+          var max = d.scrollHeight - d.clientHeight;
+          if (bar) bar.style.width = (max > 0 ? Math.min(100, y / max * 100) : 0) + '%';
+          if (notice) notice.hidden = dismissed || y < 420;
+        }
+        window.addEventListener('scroll', upd, { passive: true }); upd();
+        var nc = document.querySelector('[data-pl-notice-close]');
+        if (nc) nc.addEventListener('click', function () { dismissed = true; upd(); });
+        var scrim = document.querySelector('[data-pl-scrim]');
+        var drawer = document.querySelector('[data-pl-drawer]');
+        var sheet = document.querySelector('[data-pl-sheet]');
+        function closeLayers() {
+          if (drawer) drawer.hidden = true;
+          if (sheet) sheet.hidden = true;
+          if (scrim) scrim.hidden = true;
+          document.body.classList.remove('pl-locked');
+        }
+        function openLayer(el) {
+          closeLayers();
+          if (el) el.hidden = false;
+          if (scrim) scrim.hidden = false;
+          document.body.classList.add('pl-locked');
+        }
+        var od = document.querySelector('[data-pl-open-drawer]');
+        if (od) od.addEventListener('click', function () { openLayer(drawer); od.setAttribute('aria-expanded', 'true'); });
+        var os = document.querySelector('[data-pl-open-search]');
+        if (os) os.addEventListener('click', function () {
+          openLayer(sheet);
+          var sk = document.querySelector('[data-pl-skeleton]');
+          if (sk) sk.hidden = false;
+          requestAnimationFrame(function () { renderSheet(''); if (sk) sk.hidden = true; });
+          var i = document.querySelector('[data-pl-sheet-q]');
+          if (i) setTimeout(function () { i.focus(); }, 60);
+        });
+        if (scrim) scrim.addEventListener('click', closeLayers);
+        document.querySelectorAll('[data-pl-close]').forEach(function (b) { b.addEventListener('click', closeLayers); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLayers(); });
+        var results = document.querySelector('[data-pl-results]');
+        function renderSheet(q) {
+          if (!results) return;
+          var list = index.filter(function (it) { return !q || it.t.indexOf(q) >= 0; }).slice(0, 12);
+          results.innerHTML = list.length
+            ? list.map(function (it) { return '<a href="' + it.u + '">' + it.t + '</a>'; }).join('')
+            : '<p>該当するサービスが見つかりませんでした。</p>';
+        }
+        var sq = document.querySelector('[data-pl-sheet-q]');
+        if (sq) sq.addEventListener('input', function () { renderSheet(sq.value.trim()); });
+        document.querySelectorAll('[data-pl-tab]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var n = btn.getAttribute('data-pl-tab');
+            document.querySelectorAll('[data-pl-tab]').forEach(function (b) { b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+            document.querySelectorAll('[data-pl-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-pl-panel') !== n; });
+          });
+        });
+        document.querySelectorAll('[data-pl-faq]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var a = btn.nextElementSibling;
+            var open = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+            if (a) a.hidden = open;
+          });
+        });
+        var form = document.querySelector('[data-pl-search-form]');
+        var q = document.querySelector('[data-pl-q]');
+        var state = document.querySelector('[data-pl-state]');
+        function applyFilter() {
+          var w = q ? q.value.trim() : '';
+          var n = 0;
+          document.querySelectorAll('[data-pl-name]').forEach(function (c) {
+            var ok = !w || c.getAttribute('data-pl-name').indexOf(w) >= 0;
+            c.hidden = !ok; if (ok) n++;
+          });
+          if (state) state.textContent = w ? n + 'サービスを表示中' : '';
+        }
+        if (q) q.addEventListener('input', applyFilter);
+        if (form) form.addEventListener('submit', function (e) { e.preventDefault(); applyFilter(); });
+      })();
+    </script>
+  </>
+)}
+
+<style is:global>
+  /* 併用パーツ共通土台（shared/parts-base.css と同一）＋ブランド変数 */
+  :root{--pl-grad:linear-gradient(45deg,#FF8A1E 0%,#F97316 55%,#FFB020 100%);--pl-accent:#F96A16;--pl-track:rgba(11,35,70,.35);--pl-nav:#0B2346;--pl-nav-ink:#fff;--pl-chip:#FFF1E4;--pl-chip-ink:#E85D04;--pl-line:#1E4A5F;--pl-sub:#C7DCE8;--pl-board:#060E22;--pl-board-border:1.5px solid #1E4A5F;--pl-radius:20px;--pl-radius-sm:14px;--pl-ink:#fff;--pl-band:linear-gradient(45deg,#FF8A1E 0%,#F97316 55%,#FFB020 100%);--pl-band-ink:#fff;--pl-badge:#fff;--pl-badge-ink:#E85D04;--pl-input:#0D2B4A;--pl-input-ink:#fff;--pl-state:#F6C453;--pl-tab:#0D2B4A;--pl-panel:#0D2B4A;--pl-link:#F6C453;--pl-card-line:#B97F0E;--pl-cta-card:#0D2B4A;--pl-notice:#0B2346;--pl-focus:#F6C453}
+  /* POINAVIA追加: 金の見出し罫・金額色 */
+  .pl-subhead{border-left:5px solid #F96A16;padding-left:9px}
+
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+  .pl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .pl-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:130;background:var(--pl-track)}
+  .pl-progress span{display:block;height:100%;width:0;background:var(--pl-grad)}
+  .pl-breadcrumb{max-width:960px;margin:10px auto 0;padding:0 14px;font-size:12.5px;box-sizing:border-box}
+  .pl-subnav{position:sticky;top:0;z-index:90;display:flex;gap:7px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:8px 10px;background:var(--pl-nav);border-bottom:3px solid var(--pl-accent)}
+  .pl-subnav::-webkit-scrollbar{display:none}
+  .pl-subnav a{flex:0 0 auto;white-space:nowrap;font-size:12.5px;font-weight:800;color:var(--pl-chip-ink);background:var(--pl-chip);border:1.5px solid var(--pl-line);border-radius:999px;padding:9px 14px;min-height:38px;box-sizing:border-box;text-decoration:none}
+  .pl-subnav a:active{transform:scale(.97)}
+  .pl-fresh{flex:0 0 auto;margin-left:auto;font-size:11px;color:var(--pl-sub);white-space:nowrap;padding-left:6px}
+  .pl-end{max-width:960px;margin:28px auto 10px;padding:18px 14px;box-sizing:border-box;background:var(--pl-board);border:var(--pl-board-border);border-radius:var(--pl-radius);color:var(--pl-ink)}
+  .pl-band{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:1.15rem;padding:14px 16px;border-radius:var(--pl-radius-sm);background:var(--pl-band);color:var(--pl-band-ink);margin:0 0 12px}
+  .pl-badge{font-size:11.5px;background:var(--pl-badge);color:var(--pl-badge-ink);border-radius:999px;padding:4px 10px;font-weight:800}
+  .pl-trust{font-size:12.5px;color:var(--pl-sub)}
+  .pl-search{display:flex;gap:8px;margin:14px 0 4px}
+  .pl-search input{flex:1;min-width:0;box-sizing:border-box;min-height:50px;padding:12px 16px;font-size:1rem;border:2px solid var(--pl-accent);border-radius:999px;background:var(--pl-input);color:var(--pl-input-ink);font-family:inherit}
+  .pl-search button{flex:0 0 auto;min-height:50px;border:0;border-radius:999px;padding:0 20px;background:var(--pl-grad);color:#fff;font-weight:900;font-family:inherit;cursor:pointer}
+  .pl-search button:active{transform:translateY(1px)}
+  .pl-state{margin:6px 4px;font-size:13px;min-height:1em;font-weight:800;color:var(--pl-state)}
+  .pl-tabs{display:flex;gap:7px;margin:12px 0 0}
+  .pl-tabs button{flex:1;min-height:48px;border:1.5px solid var(--pl-line);border-bottom:0;border-radius:var(--pl-radius-sm) var(--pl-radius-sm) 0 0;background:var(--pl-tab);color:var(--pl-ink);font:inherit;font-weight:800;font-size:13px;cursor:pointer}
+  .pl-tabs button[aria-selected="true"]{background:var(--pl-grad);color:#fff;border-color:var(--pl-accent)}
+  .pl-panel{position:relative;border:1.5px solid var(--pl-line);border-radius:0 0 var(--pl-radius-sm) var(--pl-radius-sm);padding:8px 16px;background:var(--pl-panel);color:var(--pl-ink)}
+  .pl-panel a{color:var(--pl-link);font-weight:700}
+  .pl-list{margin:10px 0;padding-left:1.2em;line-height:1.85}
+  .pl-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}
+  .pl-tile{display:flex;flex-direction:column;align-items:center;gap:5px;padding:13px 4px;min-height:78px;box-sizing:border-box;border:1.5px solid var(--pl-line);border-radius:var(--pl-radius-sm);background:var(--pl-panel);color:var(--pl-ink);text-decoration:none;font-size:12.5px;font-weight:800;text-align:center}
+  .pl-tile b{font-size:20px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:var(--pl-grad)}
+  .pl-tile:active,.pl-card:active{transform:scale(.98)}
+  .pl-subhead{margin:24px 0 10px;font-size:1.02rem;color:var(--pl-ink)}
+  .pl-rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .pl-rail::-webkit-scrollbar{display:none}
+  .pl-card{flex:0 0 160px;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;padding:11px;border:1.5px solid var(--pl-card-line);border-radius:var(--pl-radius-sm);background:var(--pl-panel);color:var(--pl-ink);text-decoration:none;font-size:12.5px}
+  .pl-card img{width:100%;height:64px;object-fit:cover;object-position:top;border-radius:8px}
+  .pl-card span{color:var(--pl-state);font-weight:700}
+  .pl-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff !important;font-weight:900;font-size:17px}
+  .pl-tablewrap{overflow-x:auto;border:1.5px solid var(--pl-line);border-radius:var(--pl-radius-sm)}
+  .pl-table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--pl-panel);color:var(--pl-ink)}
+  .pl-table th,.pl-table td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--pl-line)}
+  .pl-table th{background:var(--pl-chip);color:var(--pl-chip-ink);white-space:nowrap}
+  .pl-faq-item{border:1.5px solid var(--pl-line);border-radius:var(--pl-radius-sm);margin:9px 0;background:var(--pl-panel);color:var(--pl-ink)}
+  .pl-faq-q{width:100%;min-height:50px;text-align:left;border:0;background:transparent;color:inherit;font:inherit;font-weight:800;padding:14px;cursor:pointer}
+  .pl-faq-q[aria-expanded="true"]{color:var(--pl-state)}
+  .pl-faq-a{padding:0 14px 8px}
+  .pl-cta-card{position:relative;margin:22px 0 8px;padding:20px 18px;border-radius:var(--pl-radius-sm);background:var(--pl-cta-card);border:2px solid var(--pl-card-line);color:var(--pl-ink);text-align:center}
+  .pl-cta{display:inline-flex;min-height:50px;align-items:center;padding:0 24px;border-radius:999px;background:var(--pl-grad);color:#fff;font-weight:900;text-decoration:none;margin-top:10px}
+  .pl-notice{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:91;display:flex;align-items:center;gap:8px;background:var(--pl-notice);color:var(--pl-ink);border:1.5px solid var(--pl-card-line);border-radius:999px;padding:9px 8px 9px 16px;font-size:13px;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+  .pl-notice[hidden]{display:none}
+  .pl-notice a{color:var(--pl-link)}
+  .pl-notice button{margin-left:auto;border:0;background:rgba(127,127,127,.25);color:inherit;width:34px;height:34px;border-radius:50%;cursor:pointer}
+  .pl-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:grid;grid-template-columns:repeat(4,1fr);background:var(--pl-nav);border-top:3px solid var(--pl-accent);padding-bottom:env(safe-area-inset-bottom)}
+  .pl-tabbar a,.pl-tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;border:0;background:transparent;color:var(--pl-nav-ink);font:inherit;font-size:11px;font-weight:800;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .pl-tabbar b{font-size:18px;line-height:1.15}
+  .pl-tabbar .pl-tab-cta{background:var(--pl-grad);color:#fff}
+  .pl-scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:110}
+  .pl-drawer{position:fixed;top:0;left:0;bottom:0;width:min(84vw,320px);background:var(--pl-nav);color:var(--pl-nav-ink);z-index:120;overflow-y:auto;box-shadow:2px 0 14px rgba(0,0,0,.35);padding-bottom:20px}
+  .pl-drawer nav{display:flex;flex-direction:column;padding:8px 10px}
+  .pl-drawer nav a{padding:13px 8px;min-height:48px;box-sizing:border-box;font-size:14.5px;font-weight:800;color:inherit;text-decoration:none;border-bottom:1px solid var(--pl-line)}
+  .pl-sheet{position:fixed;top:0;left:0;right:0;z-index:120;background:var(--pl-nav);color:var(--pl-nav-ink);border-bottom:3px solid var(--pl-accent);border-radius:0 0 20px 20px;box-shadow:0 12px 30px rgba(0,0,0,.35);padding:14px;max-height:82vh;overflow-y:auto;box-sizing:border-box}
+  .pl-sheet input{width:100%;box-sizing:border-box;min-height:50px;font-size:16px;padding:11px 14px;border:2px solid var(--pl-accent);border-radius:999px;background:var(--pl-input);color:var(--pl-input-ink);font-family:inherit}
+  .pl-layer-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;font-weight:900}
+  .pl-layer-head button{border:0;background:transparent;color:inherit;font-size:22px;cursor:pointer;width:44px;height:44px}
+  .pl-results{display:flex;flex-direction:column;margin-top:6px}
+  .pl-results a{padding:13px 6px;min-height:48px;box-sizing:border-box;color:inherit;text-decoration:none;border-bottom:1px solid var(--pl-line);font-weight:800}
+  .pl-skeleton i{display:block;height:18px;margin:10px 0;border-radius:6px;background:linear-gradient(90deg,var(--pl-panel),var(--pl-chip),var(--pl-panel))}
+  body.pl-locked{overflow:hidden}
+  .pl-end :focus-visible,.pl-tabbar :focus-visible,.pl-subnav :focus-visible,.pl-drawer :focus-visible,.pl-sheet :focus-visible{outline:3px solid var(--pl-focus);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){.pl-tile:active,.pl-card:active,.pl-subnav a:active{transform:none}}
+</style>
