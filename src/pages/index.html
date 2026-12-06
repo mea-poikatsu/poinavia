@@ -715,9 +715,9 @@
 .mh-tabbar a b{font-size:17px;line-height:1}
 .mh-tabbar a.cta{color:#E64A00}
 body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
-.mh-notice{position:fixed;left:12px;right:12px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:91;display:none;align-items:center;gap:8px;background:#2b1608;color:#fff;border-radius:999px;padding:9px 8px 9px 16px;font-size:13px;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.28)}
-.mh-notice.show{display:flex}.mh-notice a{color:#FFB066;text-decoration:none}
-.mh-notice button{margin-left:auto;border:0;background:rgba(255,255,255,.16);color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer}
+.mh-notice{position:fixed;left:12px;right:12px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:91;display:none;align-items:center;gap:4px;background:#2b1608;color:#fff;border-radius:999px;padding:4px 4px 4px 16px;font-size:13px;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.mh-notice.show{display:flex}.mh-notice-link{flex:1;display:flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;cursor:pointer}.mh-notice-link strong{color:#FFB066}
+.mh-notice button{flex:0 0 auto;margin-left:auto;border:0;background:rgba(255,255,255,.16);color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:16px}
 .mh-totop{position:fixed;right:14px;bottom:calc(128px + env(safe-area-inset-bottom));z-index:91;width:44px;height:44px;border-radius:50%;border:0;background:#FF6900;color:#fff;font-size:18px;cursor:pointer;box-shadow:0 6px 16px rgba(200,80,0,.35);display:none}
 .mh-totop.show{display:block}
 :root[data-theme="dark"] .mh-tabbar{background:#0B1830;border-top-color:#1d2c47}
@@ -1849,7 +1849,7 @@ body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
     });
   </script>
 <nav class="mh-tabbar" aria-label="下部タブ"><a href="#top"><b>🏠</b>トップ</a><a href="#services"><b>🎁</b>サービス</a><a href="#deadlines"><b>⏰</b>締切</a><a class="cta" href="#services"><b>✨</b>特典・案件</a></nav>
-<div class="mh-notice" data-mh-notice role="status"><span>締切チェック対象は<a href="#deadlines">5件</a>あります</span><button type="button" data-mh-notice-close aria-label="通知を閉じる">×</button></div>
+<div class="mh-notice" data-mh-notice role="status"><a class="mh-notice-link" href="#deadlines">締切チェック対象は<strong>5件</strong>あります</a><button type="button" data-mh-notice-close aria-label="通知を閉じる">×</button></div>
 <button class="mh-totop" type="button" data-mh-totop aria-label="トップへ戻る">↑</button>
 <p class="share-row"><a class="share-btn" href="https://x.com/intent/post?text=POINAVIA%EF%BC%88%E3%83%9D%E3%82%A4%E3%83%8A%E3%83%93%E3%82%A2%EF%BC%89&url=https%3A%2F%2Fmea-poikatsu.github.io%2Fpoinavia%2F" target="_blank" rel="noopener">Xで共有</a><button class="share-btn" type="button" data-share-copy>URLをコピー</button><span data-share-msg aria-live="polite"></span></p>
 <script>
