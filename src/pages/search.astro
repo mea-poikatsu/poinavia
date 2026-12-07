@@ -10,14 +10,14 @@ import { SITE } from '../data/site';
   noindex={true}
 >
   <div class="wrap">
-    <p class="breadcrumb"><a href="/poinavia/">トップ</a> › 検索</p>
+    <p class="breadcrumb cp-breadcrumb"><a href="/poinavia/">トップ</a> › 検索</p>
     <h1>紹介コード検索</h1>
     <p>サービス名・紹介コード・特典のキーワードで検索できます。全18サービスが対象です。</p>
-    <div class="search-box">
+    <div class="search-box cp-search">
       <input id="q" type="search" placeholder="例：ワラウ / bEs7 / 歩数" aria-label="検索キーワード" />
     </div>
     <p class="search-note" id="count">キーワードを入力してください。</p>
-    <div class="card-grid" id="results"></div>
+    <div class="card-grid cp-grid" id="results"></div>
     <p><a href="/poinavia/">トップへ戻る →</a></p>
   </div>
   <script>
@@ -31,13 +31,13 @@ import { SITE } from '../data/site';
     function render(list) {
       count.textContent = list.length === 0 ? '見つかりませんでした。別のキーワードでお試しください。' : `${list.length}件見つかりました。`;
       results.innerHTML = list.map((a) => `
-        <article class="service-card">
+        <article class="service-card cp-card">
           <span class="category">${a.category}</span>
           <h2><a href="${a.url}">${a.service}</a></h2>
           <p class="benefit">${a.benefit}</p>
           <p class="desc">${a.description}</p>
-          ${a.code ? `<div class="code-row"><code>${a.code}</code><button class="copy-btn" type="button" data-copy="${a.code}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}${a.friendCode ? `<div class="code-row"><code>${a.friendCode}</code><button class="copy-btn" type="button" data-copy="${a.friendCode}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}
-          ${a.registerUrl ? `<a class="register-btn" href="${a.registerUrl}" target="_blank" rel="sponsored noopener">${a.service}に紹介登録する →</a>` : `<p class="conditions">※${a.service}は招待コードのみの紹介です。アプリ・サイト内でコードを入力してください。</p>`}
+          ${a.code ? `<div class="code-row cp-code"><code>${a.code}</code><button class="copy-btn cp-cta cp-cta--sub" type="button" data-copy="${a.code}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}${a.friendCode ? `<div class="code-row cp-code"><code>${a.friendCode}</code><button class="copy-btn cp-cta cp-cta--sub" type="button" data-copy="${a.friendCode}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}
+          ${a.registerUrl ? `<a class="register-btn cp-cta" href="${a.registerUrl}" target="_blank" rel="sponsored noopener">${a.service}に紹介登録する →</a>` : `<p class="conditions cp-summary">※${a.service}は招待コードのみの紹介です。アプリ・サイト内でコードを入力してください。</p>`}
         </article>`).join('');
     }
     input.addEventListener('input', () => {
