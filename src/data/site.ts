@@ -8,7 +8,7 @@ export const SITE = {
     'POINAVIA（ポイナビア）はポイ活の総合ポータル。Freecash・ワラウ・モッピー・ハピタス・ポイントタウン・げん玉・ECナビ・TikTok・TikTok Lite・ぶたまる・dipsファーム・オリくじ・ポケカツ・サンポ・楽天モバイル・PayPay・エアウォレット・メルカリの全18サービスの紹介コード・特典・条件・締切をまとめています。',
   dateModified: '2026-12-07',
   gaMeasurementId: 'G-8BB8V3DRW8',
-  xAccount: 'https://x.com/pppppuririn',
+  xAccount: 'https://x.com/Boukansaizin000',
   noteUrl: 'https://note.com/k_n702',
   boardUrl: 'https://mea-poikatsu.github.io/poilinka/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=footer',
   blogUrl: 'https://mea-poikatsu.github.io/poinavia/',
@@ -94,9 +94,9 @@ export const MEDIA_BLOGS = [
 // 現在地マップ用：SNS（X・Instagram・TikTok・note）
 export const SNS_LINKS = [
   {
-    name: 'X（@pppppuririn）',
+    name: 'X（@Boukansaizin000）',
     note: '毎日のポイ活記録とお得情報を投稿中。フォロー歓迎♪',
-    url: 'https://x.com/pppppuririn',
+    url: 'https://x.com/Boukansaizin000',
   },
   {
     name: 'Instagram（@mea.poikatsu）',
