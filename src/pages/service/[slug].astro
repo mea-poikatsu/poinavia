@@ -1,0 +1,188 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site';
+import { SERVICES } from '../../data/services';
+import type { HubService } from '../../data/services';
+
+// サービス詳細ページ（2026-12-07 新設）。掲載18サービス全件を
+// src/data/services.ts（正本 services-data.json の surfaces.site=true）から生成する。
+// コード・特典・条件・期限・確認日は正本値のまま表示し、ここで事実を作らない。
+export function getStaticPaths() {
+  return SERVICES.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+
+interface Props { service: HubService }
+const { service: s } = Astro.props;
+const related = SERVICES.filter((x) => x.category === s.category && x.slug !== s.slug).slice(0, 6);
+const canonicalPath = `/service/${s.slug}/`;
+const codeText = s.code ? `紹介コード ${s.code}${s.friendCode ? `＋友達招待コード ${s.friendCode}` : ''} と` : '';
+const description = `${s.name}の${codeText}特典「${s.benefit}」の条件・期限・確認日をまとめました。${s.description}`.slice(0, 170);
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: `${SITE.name} トップ`, item: SITE.siteUrl + '/' },
+      { '@type': 'ListItem', position: 2, name: 'サービス一覧', item: SITE.siteUrl + '/#services' },
+      { '@type': 'ListItem', position: 3, name: s.name, item: SITE.siteUrl + canonicalPath },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: s.title,
+    description,
+    url: SITE.siteUrl + canonicalPath,
+    inLanguage: 'ja',
+    dateModified: s.verified,
+  },
+];
+const steps = s.url
+  ? [
+      s.code ? '紹介コードをコピーする（dipsファームは2つのコードを両方控える）' : '紹介リンクを開く準備をする',
+      '紹介リンクから公式ページへ進み、新規登録する',
+      '条件欄の手順（コード入力・認証・利用など）を期限内に完了する',
+    ]
+  : [
+      '紹介コードをコピーする',
+      'アプリ・サイトの登録画面でコードを入力して新規登録する',
+      '条件欄の手順を期限内に完了する',
+    ];
+---
+
+<BaseLayout title={`${s.title}｜${SITE.name}`} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="wrap svc-detail">
+    <p class="breadcrumb"><a href="/poinavia/">トップ</a> › <a href="/poinavia/#services">サービス一覧</a> › {s.name}</p>
+
+    <section class="sd-hero">
+      <div class="sd-logo"><img src={`/poinavia${s.image}`} alt={`${s.name}のロゴ`} width="640" height="360" decoding="async" /></div>
+      <div class="sd-head">
+        <p class="sd-badges">
+          <span class="sd-badge sd-badge-cat">{s.categoryLabel}</span>
+          <span class="sd-badge">確認日 {s.verified}</span>
+          {s.deadline ? <span class="sd-badge sd-badge-limit">期限あり</span> : <span class="sd-badge">期限の定めなし</span>}
+        </p>
+        <h1>{s.name}の紹介コード・特典</h1>
+        <p class="sd-benefit">{s.benefit}</p>
+        <p class="sd-desc">{s.description}</p>
+      </div>
+    </section>
+
+    <section class="sd-card" aria-label="紹介コードと登録先">
+      <h2>紹介コード・登録先</h2>
+      {s.code ? (
+        <div class="code-row">
+          <span class="code-label">{s.slug === 'dips' ? 'インフルエンサーコード' : '紹介コード'}</span>
+          <code>{s.code}</code>
+          <button class="copy-btn" type="button" data-copy={s.code} data-service={s.slug}><span class="copy-label">コピー</span></button>
+        </div>
+      ) : (
+        <p class="conditions">紹介コードはありません。紹介リンクから登録してください。</p>
+      )}
+      {s.friendCode && (
+        <div class="code-row">
+          <span class="code-label">友達招待コード</span>
+          <code>{s.friendCode}</code>
+          <button class="copy-btn" type="button" data-copy={s.friendCode} data-service={s.slug}><span class="copy-label">コピー</span></button>
+        </div>
+      )}
+      {s.slug === 'dips' && <p class="conditions">2つのコードは入力欄が別です。両方入力すると特典が両方もらえます。</p>}
+      {s.url ? (
+        <a class="register-btn sd-cta" href={s.url} target="_blank" rel="sponsored noopener" data-ref-service={s.slug} data-ref-placement="detail">{s.name}に紹介登録する →</a>
+      ) : (
+        <p class="conditions">紹介URLはありません。登録画面でコードを入力してください。</p>
+      )}
+      <p class="sd-note">紹介リンク・紹介コード経由で登録すると、運営者に紹介報酬が支払われる場合があります。利用する方の特典が減ることはありません。</p>
+    </section>
+
+    <section class="sd-card" aria-label="特典の早見表">
+      <h2>特典・条件の早見表</h2>
+      <div class="table-scroll">
+        <table class="sd-table">
+          <tbody>
+            <tr><th>サービス</th><td>{s.name}</td></tr>
+            <tr><th>ジャンル</th><td>{s.categoryLabel}</td></tr>
+            <tr><th>特典（紹介された側）</th><td><strong>{s.benefit}</strong></td></tr>
+            <tr><th>紹介コード</th><td>{s.code ?? 'なし（リンク型）'}{s.friendCode ? `／友達招待コード ${s.friendCode}` : ''}</td></tr>
+            <tr><th>期限</th><td>{s.deadline ?? '期限の定めなし（変更・終了の可能性あり）'}</td></tr>
+            <tr><th>確認日</th><td>{s.verified}（公式情報で確認）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sd-card" aria-label="条件">
+      <h2>特典の条件</h2>
+      <ol class="sd-conds">
+        {s.conditions.map((c, i) => (
+          <li><span class="sd-num" aria-hidden="true">{i + 1}</span><span>{c}</span></li>
+        ))}
+      </ol>
+      <p class="sd-note">条件・金額・期限は確認日時点の公式情報です。登録前に公式ページで最新情報をご確認ください。</p>
+    </section>
+
+    <section class="sd-card" aria-label="始め方">
+      <h2>始め方（3ステップ）</h2>
+      <ol class="sd-steps">
+        {steps.map((step, i) => (
+          <li><span class="sd-num" aria-hidden="true">{i + 1}</span><span>{step}</span></li>
+        ))}
+      </ol>
+    </section>
+
+    {related.length > 0 && (
+      <section class="sd-card" aria-label="同じジャンルのサービス">
+        <h2>同じジャンル（{s.categoryLabel}）のサービス</h2>
+        <div class="sd-related">
+          {related.map((r) => (
+            <a class="sd-rel" href={`/poinavia/service/${r.slug}/`}>
+              <span class="sd-rel-icon" style={`background:${r.color}`} aria-hidden="true">{r.icon}</span>
+              <span class="sd-rel-tx"><b>{r.name}</b><small>{r.benefit}</small></span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <nav class="sd-cross" aria-label="ほかのサイト">
+      <a href="https://mea-poikatsu.github.io/poigamequest/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=service-detail" target="_blank" rel="noopener">ゲーム攻略（POIGAMEQUEST）→</a>
+      <a href="https://mea-poikatsu.github.io/poilinka/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=service-detail" target="_blank" rel="noopener">交流掲示板（POILINKA）→</a>
+      <a href="/poinavia/#services">サービス一覧へ戻る</a>
+    </nav>
+  </div>
+</BaseLayout>
+
+<style>
+  .svc-detail { max-width: 860px; }
+  .sd-hero { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 10px 0 18px; }
+  .sd-logo { background: #fff; border: 1px solid var(--color-primary-line, #f3c6d3); border-radius: 18px; padding: 18px; display: flex; align-items: center; justify-content: center; min-height: 150px; box-sizing: border-box; }
+  .sd-logo img { max-width: 100%; max-height: 180px; width: auto; height: auto; object-fit: contain; }
+  .sd-badges { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 8px; }
+  .sd-badge { font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 999px; background: var(--color-surface, #fff1f5); border: 1px solid var(--color-primary-line, #f3c6d3); }
+  .sd-badge-cat { background: #ff6900; border-color: #ff6900; color: #fff; }
+  .sd-badge-limit { background: #fff1e4; border-color: #ffb020; color: #9a4a00; }
+  .sd-head h1 { margin: 0 0 8px; font-size: clamp(1.35rem, 5.5vw, 2rem); line-height: 1.35; }
+  .sd-benefit { font-size: clamp(1.15rem, 5vw, 1.6rem); font-weight: 900; color: #e85d04; margin: 0 0 8px; overflow-wrap: anywhere; }
+  .sd-desc { line-height: 1.85; margin: 0; }
+  .sd-card { background: var(--color-surface, #fff); border: 1px solid var(--color-primary-line, #f3c6d3); border-radius: 18px; padding: 18px 16px; margin: 0 0 16px; box-sizing: border-box; }
+  .sd-card h2 { margin: 0 0 13px; font-size: 1.12rem; }
+  .sd-cta { display: flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 13px; text-align: center; }
+  .sd-note { font-size: 12.5px; line-height: 1.75; opacity: .85; margin: 11px 0 0; }
+  .sd-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .sd-table th, .sd-table td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--color-primary-line, #f3c6d3); vertical-align: top; overflow-wrap: anywhere; }
+  .sd-table th { width: 38%; white-space: normal; }
+  .sd-conds, .sd-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+  .sd-conds li, .sd-steps li { display: flex; gap: 11px; align-items: flex-start; line-height: 1.75; background: var(--color-surface, #fff8f2); border: 1px solid var(--color-primary-line, #f3c6d3); border-radius: 13px; padding: 12px 13px; }
+  .sd-num { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; background: #ff6900; color: #fff; font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .sd-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 10px; }
+  .sd-rel { display: flex; gap: 11px; align-items: center; text-decoration: none; color: inherit; border: 1px solid var(--color-primary-line, #f3c6d3); border-radius: 14px; padding: 12px; min-height: 58px; box-sizing: border-box; }
+  .sd-rel-icon { flex: 0 0 auto; width: 42px; height: 42px; border-radius: 12px; color: #fff; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+  .sd-rel-tx { display: grid; gap: 2px; min-width: 0; }
+  .sd-rel-tx small { overflow-wrap: anywhere; }
+  .sd-cross { display: flex; flex-wrap: wrap; gap: 9px; margin: 4px 0 18px; }
+  .sd-cross a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #ff6900; color: #c2410c; font-weight: 800; text-decoration: none; font-size: 13.5px; }
+  @media (min-width: 720px) {
+    .sd-hero { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); align-items: stretch; }
+    .sd-table th { width: 220px; }
+  }
+</style>

@@ -8,10 +8,11 @@ export async function GET() {
     category: s.categoryLabel,
     benefit: s.benefit,
     code: s.code ?? '',
+    friendCode: s.friendCode ?? '',
     title: s.title,
     description: s.description,
-    // ハブに個別記事ページはないため、検索結果のリンクはトップページ内のサービス行へ
-    url: `/poinavia/#svc-${s.slug}`,
+    // 検索結果のリンクはサービス詳細ページへ（2026-12-07 新設）
+    url: `/poinavia/service/${s.slug}/`,
     // サンポ・ポケカツは紹介URLがなく、サンポは公式サイトを案内先にする。
     registerUrl: s.url ?? s.officialSite ?? ''
   }));

@@ -2,16 +2,16 @@
 // 空のままならGA4スクリプトは出力されない。
 export const SITE = {
   name: 'POINAVIA（ポイナビア）',
-  operator: 'メア',
+  operator: 'POINAVIA運営事務局',
   siteUrl: 'https://mea-poikatsu.github.io/poinavia',
   description:
-    'メアが集めた紹介コード・招待コードとポイ活情報をぎゅっとまとめた総合案内。Freecash・ワラウ・ハピタス・モッピー・TikTok・TikTok Lite・楽天モバイル・PayPay・エアウォレット・メルカリ・オリくじ・ポケカツ・サンポ・ぶたまる・ミラポイ・トクエル・dipsファームの全18サービス。ブログ・掲示板・note・Xへの入口はこちら。',
-  dateModified: '2026-11-26',
+    'POINAVIA（ポイナビア）はポイ活の総合ポータル。Freecash・ワラウ・モッピー・ハピタス・ポイントタウン・げん玉・ECナビ・TikTok・TikTok Lite・ぶたまる・dipsファーム・オリくじ・ポケカツ・サンポ・楽天モバイル・PayPay・エアウォレット・メルカリの全18サービスの紹介コード・特典・条件・締切をまとめています。',
+  dateModified: '2026-12-07',
   gaMeasurementId: 'G-8BB8V3DRW8',
   xAccount: 'https://x.com/pppppuririn',
   noteUrl: 'https://note.com/k_n702',
   boardUrl: 'https://mea-poikatsu.github.io/poilinka/?utm_source=poinavia&utm_medium=internal&utm_campaign=cross-site&utm_content=footer',
-  blogUrl: 'https://mea-poikatsu.github.io/poishirabe/',
+  blogUrl: 'https://mea-poikatsu.github.io/poinavia/',
 } as const;
 
 // Astro 5ではcontent collectionのentry.idに拡張子（.md）が付くため、URL用スラッグに変換する

@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/MarkdownLayout.astro
 title: "免責事項"
-description: "当サイトの情報の取り扱いに関する免責事項です。"
+description: "POINAVIA（ポイナビア）の免責事項。掲載情報は公式情報に基づきますが完全性・最新性は保証されず、キャンペーン終了や条件変更で実際の特典と異なる場合があることを説明します。"
 canonicalPath: "/terms/"
 ---
 

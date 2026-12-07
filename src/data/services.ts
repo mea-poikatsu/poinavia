@@ -1,6 +1,8 @@
-// このファイルは正本 ~/workspace/site-migration/work/services-data.json（services節＋sites.blog.entries節）から
-// 生成したハブ用データ。正本を直したら再生成すること（事実項目をここで直接編集しない）。
-// アイコン文字・色は雛形 hub-template-yahoo-style.html の見た目の指定。
+// このファイルは正本 ~/workspace/site-migration/work/services-data.json（surfaces.site=true の18件）から
+// 生成したハブ用データ（2026-12-07 再生成：全排除のミラポイ・トクエルを除去し、
+// ECナビ・ポイントタウン・げん玉を追加。コード・URL・特典・条件・期限・確認日は正本値）。
+// 正本を直したら再生成すること（事実項目をここで直接編集しない）。
+// title・description・icon・color・image は表示用。dipsは MEAPOI（code）と友達招待コード（friendCode）を併記する。
 
 export interface HubService {
   slug: string;
@@ -10,12 +12,14 @@ export interface HubService {
   url: string | null;
   officialSite: string | null;
   benefit: string;
+  conditions: string[];
   deadline: string | null;
   verified: string;
   category: string;
   categoryLabel: string;
   title: string;
   description: string;
+  image: string;
   icon: string;
   color: string;
 }
@@ -51,13 +55,20 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://freecash.com/r/3BQLXB",
     "officialSite": null,
-    "benefit": "毎日のルーレットで無条件ボーナス",
+    "benefit": "1,430円分＋毎日のルーレットで無条件ボーナス",
+    "conditions": [
+      "スマホで簡単に始められます",
+      "毎日のルーレットで無条件ボーナス",
+      "ゲームにログインするだけでもらえる報酬",
+      "高額案件が沢山"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
     "title": "Freecashの紹介コード 3BQLXB｜毎日のルーレットで無条件ボーナス",
     "description": "毎日のルーレットで無条件ボーナス、ログインするだけでもらえる報酬、高額案件も沢山。海外発の人気ポイ活サービス。スマホで簡単、初めての方も気軽にチャレンジできます。",
+    "image": "/assets/logo-freecash.png",
     "icon": "F",
     "color": "#01b763"
   },
@@ -68,32 +79,23 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://www.warau.jp/friend/reg/bEs5",
     "officialSite": null,
-    "benefit": "最大2,500pt",
+    "benefit": "2,500円分",
+    "conditions": [
+      "1pt＝1円、最低交換300pt（300円分）から",
+      "紹介経由なら初回ボーナスが300pt→500ptにアップ",
+      "最大2,500ptの内訳：はじめての方限定500pt＋はじめてのお買い物500pt＋アプリ広告最大500pt＋あんしん保証1,000pt",
+      "ワラウコインは別物で10コイン＝1pt",
+      "ポイントの有効期限は最終獲得から1年"
+    ],
     "deadline": "キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）",
-    "verified": "2026-11-29",
+    "verified": "2026-12-03",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
     "title": "ワラウの紹介コード bEs7｜最大2,500pt・1pt＝1円の老舗ポイントサイト",
     "description": "1pt＝1円で分かりやすい老舗ポイントサイト。300ptから交換でき、交換先はVポイント・dポイント・ギフトカード・現金など約40種類。紹介経由なら初回ボーナスが300pt→500ptにアップ。",
+    "image": "/assets/logo-warau.png",
     "icon": "ワ",
     "color": "#e03131"
-  },
-  {
-    "slug": "moppy",
-    "name": "モッピー",
-    "code": "7xaGA123",
-    "friendCode": null,
-    "url": "https://pc.moppy.jp/entry/invite.php?invite=7xaGA123",
-    "officialSite": null,
-    "benefit": "最大7,000P",
-    "deadline": null,
-    "verified": "2026-11-29",
-    "category": "point-sites",
-    "categoryLabel": "ポイントサイト",
-    "title": "モッピーの紹介コード 7xaGA123｜最大7,000P・累計利用者1,400万人突破",
-    "description": "累計利用者1,400万人突破、20年以上の運営実績、東証プライム上場企業のセレスが運営する人気ポイントサイト。登録＋広告利用5,000P以上で最大7,000P。",
-    "icon": "モ",
-    "color": "#12b886"
   },
   {
     "slug": "hapitas",
@@ -102,30 +104,68 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://hapitas.jp/appinvite?i=26164523",
     "officialSite": null,
-    "benefit": "最大2,300P",
-    "deadline": "キャンペーンは2026-11-30まで",
-    "verified": "2026-11-23",
+    "benefit": "2,300円分",
+    "conditions": [
+      "新規登録＋メール認証＋3日連続ログインで100P",
+      "期間中に掲載広告を利用し、有効判定期限までに合計5,000P以上が「有効」で1,400P",
+      "新規登録者向けキャンペーンで最大500P",
+      "ハピタススマート設定で300P（iOS限定）",
+      "1P＝1円、交換は300ptから"
+    ],
+    "deadline": "12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）",
+    "verified": "2026-12-03",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
-    "title": "ハピタスの紹介コード INXAHV｜最大2,300円分・11月限定キャンペーンあり",
+    "title": "ハピタスの紹介コード INXAHV｜条件達成で最大2,300円分",
     "description": "1P＝1円、登録・利用は無料。お買い物以外にもゲームやアプリでもポイントが貯まります。登録＋条件達成で最大2,300P。",
+    "image": "/assets/logo-hapitas.png",
     "icon": "ハ",
     "color": "#f59f00"
+  },
+  {
+    "slug": "moppy",
+    "name": "モッピー",
+    "code": "7xaGA123",
+    "friendCode": null,
+    "url": "https://pc.moppy.jp/entry/invite.php?invite=7xaGA123",
+    "officialSite": null,
+    "benefit": "7,000円分",
+    "conditions": [
+      "対象広告5,000P以上の承認で紹介特典＋2,000P",
+      "達成期限は入会月の翌々月末まで"
+    ],
+    "deadline": null,
+    "verified": "2026-12-03",
+    "category": "point-sites",
+    "categoryLabel": "ポイントサイト",
+    "title": "モッピーの紹介コード 7xaGA123｜最大7,000P・累計利用者1,400万人突破",
+    "description": "累計利用者1,400万人突破、20年以上の運営実績、東証プライム上場企業のセレスが運営する人気ポイントサイト。登録＋広告利用5,000P以上で最大7,000P。",
+    "image": "/assets/logo-moppy.png",
+    "icon": "モ",
+    "color": "#12b886"
   },
   {
     "slug": "tiktok",
     "name": "TikTok",
     "code": "284097117",
     "friendCode": null,
-    "url": "https://www.tiktok.com/d/2/ZS9f73DUaTHEE-3fczb/",
+    "url": "https://www.tiktok.com/d/2/ZS95eXT2BVYrj-ifnut/",
     "officialSite": null,
-    "benefit": "最大6,000円分",
+    "benefit": "6,000円分",
+    "conditions": [
+      "新規登録＋条件達成で最大6,000円分の報酬獲得チャンス",
+      "登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開く",
+      "新規ユーザー限定",
+      "日本に居住している方が対象",
+      "招待コードの入力はアプリのインストール後24時間以内"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "sns-video",
     "categoryLabel": "SNS・動画",
     "title": "TikTokの招待コード 284097117｜新規登録で6,000円分の報酬獲得チャンス",
     "description": "世界中で人気のショート動画アプリ。新規登録＋条件達成で6,000円分の報酬獲得チャンスがあります。登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開くのがコツ。",
+    "image": "/assets/logo-tiktok.jpg",
     "icon": "T",
     "color": "#111111"
   },
@@ -134,15 +174,23 @@ export const SERVICES: HubService[] = [
     "name": "TikTok Lite",
     "code": "890270647",
     "friendCode": null,
-    "url": "https://lite.tiktok.com/t/ZS9f73unLbRXS-wsJMe/",
+    "url": "https://lite.tiktok.com/t/ZS95eCoMwcGnP-vqbvO/",
     "officialSite": null,
     "benefit": "1,400円分",
+    "conditions": [
+      "新規登録で1,400円分の報酬獲得チャンス",
+      "登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開く",
+      "18歳以上が対象",
+      "1端末につき1アカウントまで",
+      "アプリバージョン21.0.0以上が必要"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "sns-video",
     "categoryLabel": "SNS・動画",
     "title": "TikTok Liteの招待コード 890270647｜新規登録で1,400円分の報酬獲得チャンス",
     "description": "TikTokの軽量版。動画視聴などでコツコツポイントが貯まるポイ活向きアプリです。本家TikTokと両方登録するのもOK。",
+    "image": "/assets/logo-tiktok-lite.jpg",
     "icon": "L",
     "color": "#495057"
   },
@@ -153,13 +201,20 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://r10.to/hgZk3d",
     "officialSite": null,
-    "benefit": "最大13,000pt",
+    "benefit": "13,000円分",
+    "conditions": [
+      "他社から乗り換え（MNP）なら13,000ポイント、乗り換え以外なら12,000ポイント",
+      "初めてお申し込みされる方限定",
+      "紹介リンクから楽天IDでログインし、翌々月末日までに申し込み、利用開始後に、申し込んだ回線で Rakuten Link アプリから10秒以上の発信通話",
+      "ポイントは期間限定・6か月有効・3回分割で付与"
+    ],
     "deadline": null,
     "verified": "2026-11-28",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
     "title": "楽天モバイルの紹介キャンペーン｜MNPなら13,000ポイント・新規なら12,000ポイント",
     "description": "初めてお申し込みされる方限定の紹介キャンペーン。料金が安くて電波も良い！と評判のプランです。他社から乗り換え（MNP）なら13,000ポイント、乗り換え以外なら12,000ポイント。",
+    "image": "/assets/svc-rakuten-mobile.webp",
     "icon": "楽",
     "color": "#bf0000"
   },
@@ -170,13 +225,22 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://s.paypay.ne.jp/5HWsZW",
     "officialSite": null,
-    "benefit": "300pt",
+    "benefit": "300円分",
+    "conditions": [
+      "紹介コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300pt",
+      "コード入力と決済はどちらも新規登録から60日以内（期限は登録日時の59日23時間59分後）",
+      "特典は、紹介された側の条件達成の翌日から起算して30日後に付与",
+      "1,000円以上の決済は1回で行うこと（複数回の合算は対象外）",
+      "対象の支払い方法は PayPay残高・PayPayポイント・PayPay残高カード・PayPayクレジット",
+      "紹介した側は最大10名・3,000ポイント／月まで"
+    ],
     "deadline": null,
     "verified": "2026-11-28",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
     "title": "PayPayの紹介コード 02-49XLFP8｜紹介者・被紹介者それぞれ300pt",
     "description": "国内最大級のスマホ決済。コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300pt。どちらも新規登録から60日以内が条件です。",
+    "image": "/assets/logo-paypay.png",
     "icon": "P",
     "color": "#e8112d"
   },
@@ -187,13 +251,20 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://coinplus.go.link/jH372",
     "officialSite": null,
-    "benefit": "COIN+残高300円分",
+    "benefit": "300円分",
+    "conditions": [
+      "招待する側がキャンペーンにエントリーしていること",
+      "招待された側がリクルートID連携と本人確認を完了すること",
+      "特典はCOIN+残高300円分",
+      "特典の加算は2027年1月下旬ごろ"
+    ],
     "deadline": "新ラウンドは2026-12-21まで",
     "verified": "2026-11-24",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
     "title": "エアウォレットの紹介コード 6nzih9k｜新規登録で300円分",
     "description": "銀行口座間の送金が手数料無料でできる便利なアプリ。登録は無料、スマホひとつで簡単に利用できます。紹介リンクから登録するとCOIN+残高300円分がもらえます。",
+    "image": "/assets/logo-coinplus.png",
     "icon": "エ",
     "color": "#1c6fe8"
   },
@@ -205,12 +276,20 @@ export const SERVICES: HubService[] = [
     "url": "https://link.jp.mercari.com/70tO/lpthbfqe",
     "officialSite": null,
     "benefit": "500円分",
+    "conditions": [
+      "アプリをインストールして、登録時に招待コードを入力",
+      "ポイントは登録完了から14日後までに付与",
+      "ポイントの有効期間は獲得日を含めて30日間",
+      "登録完了後は招待コードの入力・変更はできない",
+      "以前に登録した電話番号・メールアドレスは対象外"
+    ],
     "deadline": null,
     "verified": "2026-11-28",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
     "title": "メルカリの招待コード HKRDNM｜500円分お得にお買い物できる招待特典",
     "description": "国内最大級のフリマアプリ。アプリをインストールして登録時に招待コードを入力するだけで500円分お得にお買い物できます。",
+    "image": "/assets/logo-mercari.png",
     "icon": "メ",
     "color": "#e64980"
   },
@@ -221,13 +300,19 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://bit.ly/4fEUA8S",
     "officialSite": null,
-    "benefit": "500pt",
+    "benefit": "500円分",
+    "conditions": [
+      "新規登録後24時間以内に招待コードを入力すると、招待した人・された人の両方に500pt",
+      "コード入力成功後にショップでコインを購入すると、友達招待限定コイン100コインがもらえる。紹介した側も、友達の初回購入で100コイン",
+      "ポイントの有効期限は獲得日から30日間"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "others",
     "categoryLabel": "その他",
     "title": "オリくじの招待コード AZ3pOY｜入力で500pt",
     "description": "0円でも楽しめるオンラインオリパ。招待コード入力で500ptプレゼント。さらに友達がショップで何かを購入すると、追加で引けるチャンスもあります。",
+    "image": "/assets/logo-orikuji.png",
     "icon": "オ",
     "color": "#f76707"
   },
@@ -238,13 +323,23 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": null,
     "officialSite": null,
-    "benefit": "初回チャージ90%OFF",
+    "benefit": "初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン",
+    "conditions": [
+      "登録は無料",
+      "初回チャージ90%OFF",
+      "7日間ガチャ実施中",
+      "招待コードから登録し、累計1,000円以上利用すると300コイン（1人1回）",
+      "紹介した側は、友達の利用額の1%をコインで還元",
+      "初回課金で500コイン無料",
+      "LINE友だち追加で300コインプレゼント"
+    ],
     "deadline": null,
     "verified": "2026-11-23",
     "category": "others",
     "categoryLabel": "その他",
     "title": "ポケカツの招待コード 2BGZ325P｜初回チャージ90%OFFのオンラインオリパ",
     "description": "新規オープンしたオンラインオリパ。目玉はスロットガチャ。登録は無料、初回チャージは90%OFF。7日間ガチャも実施中です。",
+    "image": "/assets/logo-pokekatsu.png",
     "icon": "ポ",
     "color": "#7048e8"
   },
@@ -256,12 +351,18 @@ export const SERVICES: HubService[] = [
     "url": "https://www.sampo.cash/r/GTKZ6E",
     "officialSite": "https://www.sampo.cash/ja",
     "benefit": "4,000pt",
+    "conditions": [
+      "招待コード入力で4,000pt（約36円分、110pt≒1円）",
+      "1,000歩ごとに宝箱",
+      "交換は33,000pt（300円分）からPayPay・楽天ポイント・Amazonギフト券など"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "new-apps",
     "categoryLabel": "新アプリ",
     "title": "サンポの招待コード GTKZ6E｜歩くだけで4,000pt・1,000歩ごとに宝箱",
     "description": "歩くだけでポイントが貯まる無料アプリ。毎日の通勤・通学・お散歩がそのままポイ活になります。1,000歩ごとに宝箱が届くので、歩くのが楽しみになります。",
+    "image": "/assets/logo-sampo.png",
     "icon": "サ",
     "color": "#2f9e44"
   },
@@ -273,48 +374,19 @@ export const SERVICES: HubService[] = [
     "url": "https://app.moneypig.gy/friend_code?friend_code=JUTN9FH",
     "officialSite": null,
     "benefit": "500pt",
+    "conditions": [
+      "招待コード入力＋ブタップ10回＋アカウント作成で500pt",
+      "交換は3,000pt（300円分）から13種類、レートは10pt＝1円"
+    ],
     "deadline": null,
     "verified": "2026-11-24",
     "category": "new-apps",
     "categoryLabel": "新アプリ",
     "title": "ぶたまるの招待コード JUTN9FH｜500pt・歩かなくてもできるポイ活",
     "description": "ぶたの風船をタップして短いCMを見るだけでポイントが貯まるアプリ。歩かなくてもOKなので、スキマ時間に気軽にポイ活できます。",
+    "image": "/assets/tiles/s01-tile-butamaru.jpg",
     "icon": "ぶ",
     "color": "#f06595"
-  },
-  {
-    "slug": "mirapoi",
-    "name": "ミラポイ",
-    "code": "P3CQCWG3",
-    "friendCode": null,
-    "url": "https://mirapoi.go.link?adj_t=2582zjy0&adj_deep_link=mirapoi%3A%2F%2Fref%3Fcode%3DP3CQCWG3&adj_fallback=https%3A%2F%2Fmirapoi.jp%2F%3Fref%3DP3CQCWG3&adj_redirect_macos=https%3A%2F%2Fmirapoi.jp%2F%3Fref%3DP3CQCWG3",
-    "officialSite": null,
-    "benefit": "招待コード入力で400ptゲット",
-    "deadline": null,
-    "verified": "2026-11-28",
-    "category": "new-apps",
-    "categoryLabel": "新アプリ",
-    "title": "ミラポイの招待コード P3CQCWG3｜未来を予想してポイ活・300コインから交換",
-    "description": "野球の勝敗や天気など、未来を予想するポイ活アプリ。予想が的中するとコインが貯まる、新感覚のポイ活が楽しめます。",
-    "icon": "ミ",
-    "color": "#4dabf7"
-  },
-  {
-    "slug": "tokueru",
-    "name": "トクエル",
-    "code": "9459GJ",
-    "friendCode": null,
-    "url": "https://tokueru.jp/invitations/9459GJ",
-    "officialSite": null,
-    "benefit": "5,000ポイント",
-    "deadline": null,
-    "verified": "2026-11-29",
-    "category": "new-apps",
-    "categoryLabel": "新アプリ",
-    "title": "トクエルの招待コード 9459GJ｜新規登録で5,000ポイント・歩数＆タロット＆ミッション",
-    "description": "歩くだけでポイントが貯まるポイ活アプリ。歩数のほか、タロットやミッションでもポイントが貯まるので、自分のペースで楽しめます。新規登録で5,000ポイントもらえます。",
-    "icon": "ト",
-    "color": "#0ca678"
   },
   {
     "slug": "dips",
@@ -324,13 +396,89 @@ export const SERVICES: HubService[] = [
     "url": "https://dips.underduck.io/farm/invite",
     "officialSite": null,
     "benefit": "水1,000g＋高級肥料10個",
+    "conditions": [
+      "メア特別コード（インフルエンサーコード）MEAPOIを登録から24時間以内に入力すると、水1,000g＋高級肥料10個",
+      "友達招待コード9RNR7Nを入力すると、高級肥料5個",
+      "2つのコードは入力欄が別で、両方入力すると特典が両方もらえる"
+    ],
     "deadline": null,
     "verified": "2026-11-29",
     "category": "new-apps",
     "categoryLabel": "新アプリ",
     "title": "dipsファームの特別コード MEAPOI｜水1,000g＋高級肥料10個・育ててギフトカードに挑戦",
     "description": "好きな作物を選んで毎日水をあげて育てると本物のギフトカードに挑戦できる無料ゲーム。メア特別コード入力で水1,000g＋高級肥料10個。登録から24時間以内にコードを入力してください。",
+    "image": "/assets/svc-dips.webp",
     "icon": "d",
     "color": "#66a80f"
+  },
+  {
+    "slug": "ecnavi",
+    "name": "ECナビ",
+    "code": "4o3cz",
+    "friendCode": null,
+    "url": "https://ecnavi.jp/invite/?id=4o3cz",
+    "officialSite": "https://ecnavi.jp/",
+    "benefit": "1,500pt",
+    "conditions": [
+      "紹介経由で登録し、90日以内に本人認証をすると、紹介した人・された人の両方に1,500ポイント",
+      "ポイント加算は、友達は本人認証完了後すぐ、紹介者は翌月中旬",
+      "10pts＝1円"
+    ],
+    "deadline": null,
+    "verified": "2026-11-29",
+    "category": "point-sites",
+    "categoryLabel": "ポイントサイト",
+    "title": "ECナビの紹介コード 4o3cz｜本人認証で1,500ポイント",
+    "description": "紹介経由で登録し、90日以内に本人認証を完了すると紹介した人・された人の両方に1,500ポイント。10pts＝1円で、友達への加算は本人認証完了後すぐです。",
+    "image": "/assets/logo-ecnavi.png",
+    "icon": "E",
+    "color": "#f08c00"
+  },
+  {
+    "slug": "pointtown",
+    "name": "ポイントタウン",
+    "code": "jYVXibYALfx2P",
+    "friendCode": null,
+    "url": "https://www.pointtown.com/registration?intrid=jYVXib8GpEBSJ",
+    "officialSite": "https://www.pointtown.com/",
+    "benefit": "ミッション達成で2,000円分",
+    "conditions": [
+      "友達が登録から60日以内に電話番号認証＋300pt以上獲得すると、紹介者に300pt",
+      "友達が入会月の翌々月末までに承認済み対象案件で5,000pt以上獲得すると、紹介者500pt／友達2,000ptのミッション特典",
+      "レートは1pt＝1円",
+      "紹介投稿には「#PR」等の広告表記が必須"
+    ],
+    "deadline": null,
+    "verified": "2026-11-29",
+    "category": "point-sites",
+    "categoryLabel": "ポイントサイト",
+    "title": "ポイントタウンの紹介コード jYVXibYALfx2P｜ミッション達成で2,000円分",
+    "description": "入会月の翌々月末までに承認済み対象案件で5,000pt以上を獲得すると、友達に2,000ptのミッション特典。1pt＝1円で、紹介コードはアプリ用です。",
+    "image": "/assets/logo-pointtown.png",
+    "icon": "ポ",
+    "color": "#e64980"
+  },
+  {
+    "slug": "gendama",
+    "name": "げん玉",
+    "code": "4djvrxd2",
+    "friendCode": null,
+    "url": "https://www.gendama.jp/invite/?frid=7578477&ref=90000-url",
+    "officialSite": "https://www.gendama.jp/",
+    "benefit": "入会で1,000円分＋ミッションクリアで5,000円分",
+    "conditions": [
+      "入会で即時1,000pt",
+      "登録後30日以内のミッションクリアで5,000pt",
+      "SNSアカウントで登録した場合は紹介コードを入力できない（メールアドレス登録が必要）"
+    ],
+    "deadline": null,
+    "verified": "2026-11-29",
+    "category": "point-sites",
+    "categoryLabel": "ポイントサイト",
+    "title": "げん玉の紹介コード 4djvrxd2｜入会1,000円分＋ミッション5,000円分",
+    "description": "入会で即時1,000pt、登録後30日以内のミッションクリアで5,000pt。紹介コード入力にはメールアドレスでの登録が必要です。",
+    "image": "/assets/logo-gendama.png",
+    "icon": "げ",
+    "color": "#2f9e44"
   }
 ];

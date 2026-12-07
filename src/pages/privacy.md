@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/MarkdownLayout.astro
 title: "プライバシーポリシー（簡易）"
-description: "当サイトの個人情報の取り扱いについての簡易版ポリシーです。"
+description: "POINAVIA（ポイナビア）のプライバシーポリシー（簡易版）。当サイトに登録フォームはなく、リンク先の各サービスにおける個人情報の取り扱いは各運営者のポリシーをご確認ください。"
 canonicalPath: "/privacy/"
 ---
 

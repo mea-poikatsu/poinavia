@@ -7,9 +7,8 @@ import { SITE } from '../data/site';
 interface Props { variant: 'top' | 'end'; path?: string }
 const { variant, path = '/' } = Astro.props;
 const base = '/poinavia';
-// 全排除サービスは新しい導線に出さない
-const EXCLUDED = new Set(['mirapoi', 'tokueru', 'muse', 'chobirich', 'amefuri', 'pointincome']);
-const listed = SERVICES.filter((s) => !EXCLUDED.has(s.slug));
+// services.ts は掲載対象（surfaces.site=true）の18件のみ。全件を詳細ページへ案内する。
+const listed = SERVICES;
 const categories = SERVICE_CATEGORIES.map((c) => ({
   label: c.label,
   count: listed.filter((s) => s.category === c.slug).length,
@@ -91,7 +90,7 @@ const faqs = [
       <h3 class="pl-subhead">サービスへすぐ移動</h3>
       <div class="pl-rail" data-pl-rail>
         {listed.map((s) => (
-          <a class="pl-card" href={`${base}/#svc-${s.slug}`} data-pl-name={s.name}>
+          <a class="pl-card" href={`${base}/service/${s.slug}/`} data-pl-name={s.name}>
             <span class="pl-icon" style={`background:${s.color}`}>{s.icon}</span>
             <b>{s.name}</b>
             <span>{s.categoryLabel}</span>
@@ -161,7 +160,7 @@ const faqs = [
       <div class="pl-results" data-pl-results></div>
     </div>
 
-    <script is:inline define:vars={{ index: listed.map((s) => ({ t: s.name, u: `${base}/#svc-${s.slug}` })) }}>
+    <script is:inline define:vars={{ index: listed.map((s) => ({ t: s.name, u: `${base}/service/${s.slug}/` })) }}>
       (function () {
         var bar = document.querySelector('[data-pl-progress]');
         var notice = document.querySelector('[data-pl-notice]');

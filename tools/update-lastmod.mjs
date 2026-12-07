@@ -13,7 +13,7 @@ const manifestPath = new URL('./lastmod-manifest.json', import.meta.url).pathnam
 let manifest = {};
 try { manifest = JSON.parse(readFileSync(manifestPath, 'utf-8')); } catch {}
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
-const EXCLUDE = [/^\/404\.html$/, /\/search\/$/, /\/newsletter\/thanks\/$/];
+const EXCLUDE = [/^\/404\.html$/, /\/search\/$/, /\/newsletter\/thanks\/$/, /^\/google[0-9a-f]+\.html$/];
 
 function* walk(dir) {
   for (const name of readdirSync(dir)) {
@@ -39,7 +39,7 @@ for (const file of walk(dist)) {
   const key = base + path;
   const hash = bodyHash(readFileSync(file, 'utf-8'));
   const prev = manifest[key];
-  if (!prev || prev.hash !== hash) {
+  if (!prev || !prev.lastmod || prev.hash !== hash) {
     manifest[key] = { hash, lastmod: today };
     changed++;
   }

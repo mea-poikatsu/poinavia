@@ -1,26 +1,98 @@
 {
   "/poinavia/": {
-    "hash": "a49be5823d7986ecbaa6c7691f493234cfa96b0e805b1ec5a50c7bede30e2a98",
-    "lastmod": "2026-12-06"
+    "hash": "ad7aff5f03be6e67ae10bf21053d47f146f111c943470c55934e480141a1fc05",
+    "lastmod": "2026-12-07"
   },
   "/poinavia/about/": {
-    "hash": "86ae60efb9982e2388757290905738f45b3f3e8cbbf27bf68f4de5645d666ff3",
-    "lastmod": null
+    "hash": "b4f70c47d8d73161d188bca9ad0be1e57083d9b27f066be48db96451b45de038",
+    "lastmod": "2026-12-07"
   },
   "/poinavia/ad-disclosure/": {
-    "hash": "d2222077b781d84757299b74a14f5c4534776164231c2dce6cc3a724fc5cba9c",
-    "lastmod": null
+    "hash": "66d6d6f2c4f3169ad1063f41e1807744fa68ccb96b55d5a0a530a73fb6b0baa8",
+    "lastmod": "2026-12-07"
   },
   "/poinavia/contact/": {
-    "hash": "aef3e11f67eccc89f665f16220bafcd25b982796415ce54bd26c45227813d049",
-    "lastmod": null
+    "hash": "a88fc4a4aaa758dcd81b47a66db6e159e6b4be933bf30abab76745f2bb4cf1aa",
+    "lastmod": "2026-12-07"
   },
   "/poinavia/privacy/": {
     "hash": "a4e350cb7800cf89347be775f32965b0d6d4edad20ac5406475bd9994d1b87ef",
-    "lastmod": null
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/airwallet/": {
+    "hash": "770ae02530216c8f100cc65b9afec7951d512d30e4593f35f67adbce5eeb3ad0",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/butamaru/": {
+    "hash": "5f24b8bd8cb8e206babd33a7413570479ad2d18d9c130b67534bbcfa5140731d",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/dips/": {
+    "hash": "b199a1206030ef3e0222bfab2159956c209c7c9f82d2b5fc945d2630d5ec4267",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/ecnavi/": {
+    "hash": "4e2d07fadc26c13d4bba97cd094a7f97ddec9f31e0a09f645a11ae51246e4ebb",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/freecash/": {
+    "hash": "0911c88d016616fe8a1593b50019ac09dffed47fc78e77461a1db373854baa70",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/gendama/": {
+    "hash": "4b2be989e9c892565711e07737219b6f93965477cdd9375f0df16be72572de00",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/hapitas/": {
+    "hash": "b6a445ce9da074553ef2dd258c05624c696008481a188071e0f5e5820a531255",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/mercari/": {
+    "hash": "eff37f5d6873ea8357e5c181d66bb94dd843b6a03a06b36e1a0989c3b1c6238a",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/moppy/": {
+    "hash": "a833ef97615197be54bb818736209cc8ce7a72533118856d1ded6e6d5df6e615",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/orikuji/": {
+    "hash": "bfeb176f08efb519c119892263822bce17dcc201fc2bf64a787b9a66cd4c03be",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/paypay/": {
+    "hash": "65e67237115722230f4d683bb5e54fb71530f064c22f0d125ced04a9b79173ef",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/pointtown/": {
+    "hash": "8a81a523903cbd276104f65adef3478ef1929bce0909d3bc0390d185bf4a1a1e",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/pokekatsu/": {
+    "hash": "7aa2b7093577fc28d6f7ef94a68cc2703bc3ea6ad55e4d20b1c6cf458f785fa5",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/rakuten-mobile/": {
+    "hash": "121fc7f30033afd715fd50feabd703ad91f8c96f4dcc6cc784b5d592ab68c925",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/sampo/": {
+    "hash": "fc5f06a837f135da3f1da88e725dffb173774789e911e2d78743388b47cb1265",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/tiktok-lite/": {
+    "hash": "74fa3cb82c022567625359d30f9afb20806e59c2c92d1959043410d2420f9343",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/tiktok/": {
+    "hash": "fee1bf649ce827911e02f06757800bac851335f8acde5898934e9e8b2121a052",
+    "lastmod": "2026-12-07"
+  },
+  "/poinavia/service/warau/": {
+    "hash": "f8e64b6c079290fd184a153cbcb28f4cac79bf0aede30f506ffc9b0ed4b03155",
+    "lastmod": "2026-12-07"
   },
   "/poinavia/terms/": {
     "hash": "55b8a1108a6722ce33f416683c97ef21ce165465d0ba181c9e47582bea0a6781",
-    "lastmod": null
+    "lastmod": "2026-12-07"
   }
 }

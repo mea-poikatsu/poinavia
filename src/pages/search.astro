@@ -5,7 +5,7 @@ import { SITE } from '../data/site';
 
 <BaseLayout
   title={`紹介コード検索｜${SITE.name}`}
-  description="サービス名・紹介コード・特典から紹介コードを検索できます。全18サービス対象。"
+  description="POINAVIA（ポイナビア）の紹介コード検索。サービス名・紹介コード・特典のキーワードから、全18サービスの特典・条件をまとめた詳細ページと紹介登録先を探せます。"
   canonicalPath="/search/"
   noindex={true}
 >
@@ -36,7 +36,7 @@ import { SITE } from '../data/site';
           <h2><a href="${a.url}">${a.service}</a></h2>
           <p class="benefit">${a.benefit}</p>
           <p class="desc">${a.description}</p>
-          ${a.code ? `<div class="code-row"><code>${a.code}</code><button class="copy-btn" type="button" data-copy="${a.code}"><span class="copy-label">コピー</span></button></div>` : ''}
+          ${a.code ? `<div class="code-row"><code>${a.code}</code><button class="copy-btn" type="button" data-copy="${a.code}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}${a.friendCode ? `<div class="code-row"><code>${a.friendCode}</code><button class="copy-btn" type="button" data-copy="${a.friendCode}" data-service="${a.slug}"><span class="copy-label">コピー</span></button></div>` : ''}
           ${a.registerUrl ? `<a class="register-btn" href="${a.registerUrl}" target="_blank" rel="sponsored noopener">${a.service}に紹介登録する →</a>` : `<p class="conditions">※${a.service}は招待コードのみの紹介です。アプリ・サイト内でコードを入力してください。</p>`}
         </article>`).join('');
     }
