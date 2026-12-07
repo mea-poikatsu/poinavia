@@ -244,7 +244,7 @@ h3 { font-size: var(--text-h3); }
 .empty-state button { min-height: 48px; padding: 10px 18px; border: none; border-radius: var(--radius-pill); background: var(--color-primary-strong); color: #fff; font-weight: 700; cursor: pointer; }
 .filter-chips .chip.active { background: var(--color-primary-strong); border-color: var(--color-primary-strong); color: #fff; }
 .mea-speech { display: flex; gap: 12px; align-items: flex-start; margin: 16px 0; }
-.mea-speech img { width:min(80px,100%);aspect-ratio:80/80;height:auto;min-width:min(80px,100%);min-height:80px; object-fit: cover; border-radius: 50%; flex-shrink: 0; }
+.mea-speech img { width:min(80px,100%);aspect-ratio:80/80;height:auto;min-width:min(80px,100%);min-height:80px; object-fit: contain; border-radius: 50%; flex-shrink: 0; }
 .mea-speech .speech-body { background: #fff; border: 1px solid var(--color-primary-line); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
@@ -371,7 +371,7 @@ tbody tr:hover { background: #fff4ea; }
 /* 空状態・吹き出し */
 .empty-state { background: var(--gradient-soft); border-radius: var(--radius-lg); }
 .empty-state .mascot {
-  width:min(120px,100%);aspect-ratio:120/120;height:auto;min-width:min(120px,100%);min-height:120px; border-radius: 50%; object-fit: cover;
+  width:min(120px,100%);aspect-ratio:120/120;height:auto;min-width:min(120px,100%);min-height:120px; border-radius: 50%; object-fit: contain;
   margin: 0 auto 4px; box-shadow: var(--shadow-card);
 }
 .mea-speech .speech-body { position: relative; box-shadow: var(--shadow-card); }
@@ -557,3 +557,5 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
 img,video{height:auto}
 pre{max-width:100%;overflow-x:auto}
 input,textarea,select{max-width:100%}
+
+img{object-fit:contain!important;box-sizing:border-box}
