@@ -252,7 +252,7 @@
   .idx-tiles{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
   .mobile-only .idx-tiles{grid-template-columns:1fr 1fr 1fr}
   .idx-tile{display:block;border-radius:14px;line-height:0;aspect-ratio:4/3;overflow:hidden;border:1.5px solid var(--line-soft);box-shadow:var(--shadow);background:var(--pale)}
-  .idx-tile img{width:100%;height:100%;object-fit:cover;display:block}
+  .idx-tile img{width:100%;height:100%;object-fit:contain;display:block}
   .idx-tile:hover{opacity:.93}
   .idx-tile-text{aspect-ratio:4/3;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--pale);border:1.5px solid var(--line-soft);text-decoration:none;line-height:1.3;padding:8px}
   .idx-tile-text .tt-nm{font-weight:900;font-size:16px;color:var(--ink);text-align:center}
@@ -267,7 +267,7 @@
   /* ===== 特集 ===== */
   .feature{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
   .feature .f-media{position:relative;aspect-ratio:16/9;overflow:hidden}
-  .feature .f-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+  .feature .f-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center 38%}
   .feature .f-body{padding:10px 13px 12px}
   .feature .f-tag{display:inline-flex;align-items:center;justify-content:center;min-height:28px;height:auto;padding:0 10px;background:#C92418;color:#fff;font-size:11.5px;font-weight:900;line-height:1;border-radius:7px;white-space:nowrap}
   .feature h3{margin:6px 0 0;font-size:clamp(17px,4.4vw,21px);font-weight:900;line-height:1.4}
@@ -305,7 +305,7 @@
   .dl-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .dl-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow);display:flex;flex-direction:column}
   .dl-card .im{position:relative;aspect-ratio:1/1;overflow:hidden}
-  .dl-card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .dl-card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
   .rank{position:absolute;top:8px;left:8px;width:min(26px,100%);aspect-ratio:26/26;height:auto;border-radius:50%;background:var(--gold-light);color:#0B2346;font-family:var(--mono);font-weight:900;font-size:13px;display:grid;place-items:center;border:2px solid #fff;box-shadow:var(--shadow)}
   .dl-card .c-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:3px;flex:1;min-width:0;max-width:100%}
   .dl-card .c-date{font-family:var(--mono);font-weight:900;font-size:13px;color:#C92418}
@@ -349,7 +349,7 @@
   .svc-head .s-top{flex:1;min-width:0}
   /* ロゴ枠：assets/svc-<サービスID>.webp を置けば差し替わる。未配置の間は画像枠ごと隠す（仮置き文言は出さない） */
   .svc-media{position:relative;width:min(84px,100%);aspect-ratio:84/40;height:auto;flex:none;border-radius:7px;overflow:hidden;background:#E7F3F6;display:grid;place-items:center}
-  .svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px}
+  .svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px;box-sizing:border-box}
   /* ハピタスは白地ロゴのため、ブランドグリーンの面の上に置いて両テーマで沈まないようにする */
   .svc-media--hapitas{background:#009944}
   .svc .s-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
@@ -386,7 +386,7 @@
   .upd-list{list-style:none;margin:0;padding:0;border:1px solid var(--line-soft);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
   .upd-list li{display:flex;gap:10px;padding:8px 11px;border-bottom:1px solid var(--line-soft);align-items:flex-start}
   .upd-list li:last-child{border-bottom:0}
-  .upd-list img{width:min(56px,100%);aspect-ratio:56/56;height:auto;min-width:min(56px,100%);min-height:56px;object-fit:cover;border-radius:10px;flex:none}
+  .upd-list img{width:min(56px,100%);aspect-ratio:56/56;height:auto;min-width:min(56px,100%);min-height:56px;object-fit:contain;border-radius:10px;flex:none}
   .upd-list .u-tx{min-width:0;flex:1}
   .upd-list h3{margin:0;font-size:14.5px;font-weight:800;line-height:1.55}
   .upd-list p{margin:3px 0 0;font-size:12.5px;color:var(--ink-sub);line-height:1.65}
