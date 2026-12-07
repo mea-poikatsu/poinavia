@@ -20,75 +20,75 @@
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/airwallet/": {
-    "hash": "770ae02530216c8f100cc65b9afec7951d512d30e4593f35f67adbce5eeb3ad0",
+    "hash": "c67e23bb4b68e37d828c732e2b7d652aeca2164a3767f6d6c1f5ce38b54ec500",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/butamaru/": {
-    "hash": "5f24b8bd8cb8e206babd33a7413570479ad2d18d9c130b67534bbcfa5140731d",
+    "hash": "c19042d82c40b78bac30f48855965a23390f65c7749ed2662b8fff112cdde802",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/dips/": {
-    "hash": "b199a1206030ef3e0222bfab2159956c209c7c9f82d2b5fc945d2630d5ec4267",
+    "hash": "78adda2688acf5006de0742f7c908ddd8a334c587746f3bedfec6cd3358184ea",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/ecnavi/": {
-    "hash": "4e2d07fadc26c13d4bba97cd094a7f97ddec9f31e0a09f645a11ae51246e4ebb",
+    "hash": "e7155b3437a5db687fc6b214d1e3d590a58b38bfc3a49f8c57a8a8f4fe7b5918",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/freecash/": {
-    "hash": "0911c88d016616fe8a1593b50019ac09dffed47fc78e77461a1db373854baa70",
+    "hash": "670736b65cdbdffcc39331249800c7257f07accb2780b5604b7687f9bfb34ec9",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/gendama/": {
-    "hash": "4b2be989e9c892565711e07737219b6f93965477cdd9375f0df16be72572de00",
+    "hash": "d61d3ea5f7d48b71b58562a3b667031ccaf5b923e991919b3507cf9fffb9737e",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/hapitas/": {
-    "hash": "b6a445ce9da074553ef2dd258c05624c696008481a188071e0f5e5820a531255",
+    "hash": "ddbf968fa9f9e92fae490b1d975beb09dc5b0dd292ce4f2e098bd2bb359c6fd1",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/mercari/": {
-    "hash": "eff37f5d6873ea8357e5c181d66bb94dd843b6a03a06b36e1a0989c3b1c6238a",
+    "hash": "bb81a1474daf5979b3be9da32310701f47e4e432b0df95db364e87dae4202fec",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/moppy/": {
-    "hash": "a833ef97615197be54bb818736209cc8ce7a72533118856d1ded6e6d5df6e615",
+    "hash": "555441352eb1023979c07c5b32c7bb2a3e280186059e9226428f8c99f6d93f80",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/orikuji/": {
-    "hash": "bfeb176f08efb519c119892263822bce17dcc201fc2bf64a787b9a66cd4c03be",
+    "hash": "013e3ed85427e3400973c28c05c1d53be273add023c59216e481f3f174f2ca94",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/paypay/": {
-    "hash": "65e67237115722230f4d683bb5e54fb71530f064c22f0d125ced04a9b79173ef",
+    "hash": "d8c98a81c57e98793a68474005dec66c5a2c1f665217732d256dc1889fcd25e6",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/pointtown/": {
-    "hash": "8a81a523903cbd276104f65adef3478ef1929bce0909d3bc0390d185bf4a1a1e",
+    "hash": "06edd4d8a16e0b3ee008c467c6b1c57340c5cb3b2994bb812cc1ef19759f14f1",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/pokekatsu/": {
-    "hash": "7aa2b7093577fc28d6f7ef94a68cc2703bc3ea6ad55e4d20b1c6cf458f785fa5",
+    "hash": "f94bc30ef12bd86979a0e3e7f4581fb1a69767e0eca2e18dd418fc5e05b24a16",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/rakuten-mobile/": {
-    "hash": "121fc7f30033afd715fd50feabd703ad91f8c96f4dcc6cc784b5d592ab68c925",
+    "hash": "2d2d73c6210cc9e95c84d5658f7e3f5b627c297203bf1b195d68a318446e3abf",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/sampo/": {
-    "hash": "fc5f06a837f135da3f1da88e725dffb173774789e911e2d78743388b47cb1265",
+    "hash": "4a37cd8773d3ce99ada1a861a8495800c8e89d11a07e3d55c19be62a57963196",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/tiktok-lite/": {
-    "hash": "74fa3cb82c022567625359d30f9afb20806e59c2c92d1959043410d2420f9343",
+    "hash": "805180a0cb93e5c13d1455c8b81d64660feb8cda8689012a1b03e97a668f1e81",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/tiktok/": {
-    "hash": "fee1bf649ce827911e02f06757800bac851335f8acde5898934e9e8b2121a052",
+    "hash": "386d596836e6263cd48f9e92474b580282b9ad16c9da7b1d5ba8bf6911b70928",
     "lastmod": "2026-12-07"
   },
   "/poinavia/service/warau/": {
-    "hash": "f8e64b6c079290fd184a153cbcb28f4cac79bf0aede30f506ffc9b0ed4b03155",
+    "hash": "109dd38de66bb99e1f02b46287e8540e4983ada07c11e2ba927512a1db78ed42",
     "lastmod": "2026-12-07"
   },
   "/poinavia/terms/": {
