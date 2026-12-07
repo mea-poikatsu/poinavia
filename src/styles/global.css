@@ -529,7 +529,7 @@ p,li,a{overflow-wrap:break-word}
 *,*::before,*::after{box-sizing:border-box}
 img,video,iframe,svg,canvas{max-width:100%}
 table{max-width:100%}
-.table-scroll,.pl-tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-scroll,.cp-tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 :root{
   --text-h1:clamp(1.5rem,6vw,1.9rem);
   --text-h2:clamp(1.25rem,4.5vw,1.45rem);
