@@ -79,9 +79,9 @@ const organizationLd = {
     <script is:inline>(function(){try{var t=localStorage.getItem('poigame-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header cp-header">
       <div class="wrap">
-        <a class="brand" href="/poinavia/" aria-label="POINAVIA（ポイナビア） トップへ"><img class="brand-logo" src="/poinavia/logo-primary.png" width="97" height="34" alt="POINAVIA（ポイナビア）" /></a>
+        <a class="brand" href="/poinavia/" aria-label="POINAVIA（ポイナビア） トップへ"><img class="brand-logo cp-logo-frame" src="/poinavia/logo-primary.png" width="97" height="34" alt="POINAVIA（ポイナビア）" /></a>
         <button class="theme-toggle" type="button" aria-label="表示テーマを切り替える" aria-pressed="false"><span class="tt-icon" aria-hidden="true">🌙</span>テーマ</button>
         <nav class="main-nav" aria-label="メインナビゲーション">
           <a href="/poinavia/">トップ</a>
@@ -95,7 +95,7 @@ const organizationLd = {
     </header>
     <div class="pr-top" role="note" aria-label="広告表示">
       <div class="wrap">
-        <span class="pr-badge">PR</span>
+        <span class="pr-badge cp-badge">PR</span>
         <span>本ページは広告・PR（紹介リンク・アフィリエイト）を含みます。詳しくは<a href="/poinavia/ad-disclosure/">広告・紹介報酬に関する表記</a>をご確認ください。</span>
       </div>
     </div>
@@ -106,9 +106,9 @@ const organizationLd = {
     </main>
     <AdSlot position="bottom" />
     <PartsLayer variant="end" path={canonicalPath} />
-    <footer class="site-footer">
+    <footer class="site-footer cp-footer">
       <div class="wrap">
-        <p class="pr-note">
+        <p class="pr-note cp-notice">
           ※本ページはPR（紹介リンク・アフィリエイト）を含みます。このページの紹介リンク・紹介コード経由で登録し、所定の条件を満たすと、運営者（紹介者）に各サービスの運営会社から紹介報酬が支払われる場合があります。紹介報酬が発生しても、利用する方の特典が減ったり料金が上乗せされたりすることはありません。特典額・条件は各サービスカード・詳細ページに表示した確認日時点の公式キャンペーンに基づきます。最新の条件は各公式ページでご確認ください。紹介コードの無言利用OKです。
         </p>
         <nav class="foot-nav" aria-label="フッターナビゲーション">
@@ -265,8 +265,8 @@ const organizationLd = {
     </script>
 <!-- live-base additive parts: share + to-top (existing composition unchanged) -->
 <style>.lb-share{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px auto;padding:0 14px}.lb-share a,.lb-share button{min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:inherit;font-weight:700;font-size:13px;text-decoration:none;cursor:pointer}.lb-totop{position:fixed;right:14px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:95;width:min(48px,100%);aspect-ratio:48/48;height:auto;min-width:min(48px,100%);min-height:48px;border-radius:50%;border:0;background:#333;color:#fff;font-size:20px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s}.lb-totop.show{opacity:1;pointer-events:auto}</style>
-<div class="lb-share"><a href="https://x.com/intent/post?url=" data-lb-share target="_blank" rel="noopener">Xで共有</a><button type="button" data-lb-copy>URLをコピー</button><span data-lb-msg aria-live="polite"></span></div>
-<button type="button" class="lb-totop" data-lb-totop aria-label="トップへ戻る">↑</button>
+<div class="lb-share cp-share"><a href="https://x.com/intent/post?url=" data-lb-share target="_blank" rel="noopener">Xで共有</a><button type="button" data-lb-copy>URLをコピー</button><span data-lb-msg aria-live="polite"></span></div>
+<button type="button" class="lb-totop cp-to-top" data-lb-totop aria-label="トップへ戻る">↑</button>
 <script is:inline>(function(){var a=document.querySelector('[data-lb-share]');if(a)a.href='https://x.com/intent/post?url='+encodeURIComponent(location.href);var b=document.querySelector('[data-lb-copy]'),msg=document.querySelector('[data-lb-msg]');if(b)b.addEventListener('click',function(){function done(){if(msg)msg.textContent='コピーしました';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(done).catch(done);}else done();});var t=document.querySelector('[data-lb-totop]');function upd(){if(t)t.classList.toggle('show',window.scrollY>600);}window.addEventListener('scroll',upd,{passive:true});upd();if(t)t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
   </body>
 </html>
