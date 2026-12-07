@@ -1,3 +1,6 @@
+*,*::before,*::after {box-sizing:border-box}
+body {margin:0; overflow-x:hidden}
+img,video,iframe {max-width:100%; height:auto; display:block}
 /* POINAVIA — D型（白背景クリーン×オレンジ）・モバイルファースト */
 :root {
   /* === デザインシステム（DESIGN_SYSTEM.md） === */
