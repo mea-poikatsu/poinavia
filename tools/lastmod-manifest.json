@@ -1,98 +1,98 @@
 {
   "/poinavia/": {
-    "hash": "af4452e907c75b846b37a84daa884f6b15ad8be68b2931aec6c9ae0bb0eb8130",
-    "lastmod": "2026-12-07"
+    "hash": "659c19dafb85412b1da54c2f0ea93bb3c4ad9ebe10494bd7069b288ba5c5d05c",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/about/": {
-    "hash": "b4f70c47d8d73161d188bca9ad0be1e57083d9b27f066be48db96451b45de038",
-    "lastmod": "2026-12-07"
+    "hash": "77985e2fda503d8ce4cbbc0411d292ea777c54147719f80a28023557c694e240",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/ad-disclosure/": {
-    "hash": "66d6d6f2c4f3169ad1063f41e1807744fa68ccb96b55d5a0a530a73fb6b0baa8",
-    "lastmod": "2026-12-07"
+    "hash": "4901afa0987c68595da6f6e321018ab124f1e324dd4d5b489aefa7e541c46483",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/contact/": {
-    "hash": "a88fc4a4aaa758dcd81b47a66db6e159e6b4be933bf30abab76745f2bb4cf1aa",
-    "lastmod": "2026-12-07"
+    "hash": "f71a9892069deccf339b90cd56f0e0d1bacba5d5eddb650cfea9a44e5994de90",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/privacy/": {
-    "hash": "a4e350cb7800cf89347be775f32965b0d6d4edad20ac5406475bd9994d1b87ef",
-    "lastmod": "2026-12-07"
+    "hash": "77b87b52e874a47446cae9d1f77cc96ca121c2e911e9f78b2b9c5c8c33cab108",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/airwallet/": {
-    "hash": "c67e23bb4b68e37d828c732e2b7d652aeca2164a3767f6d6c1f5ce38b54ec500",
-    "lastmod": "2026-12-07"
+    "hash": "dc32155f2358928bedfbdb08ae2059fd12518628d005f63ab3d0a7c80e75dd8e",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/butamaru/": {
-    "hash": "c19042d82c40b78bac30f48855965a23390f65c7749ed2662b8fff112cdde802",
-    "lastmod": "2026-12-07"
+    "hash": "018be37b92b0c55b893e8a62eb7baf560b985db1a1ac708407090ec8e5ac45ce",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/dips/": {
-    "hash": "78adda2688acf5006de0742f7c908ddd8a334c587746f3bedfec6cd3358184ea",
-    "lastmod": "2026-12-07"
+    "hash": "b924c6c16c80c8ae00fbd263a1baa892ad5a53e20aefc8e2345f51fbc8819800",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/ecnavi/": {
-    "hash": "e7155b3437a5db687fc6b214d1e3d590a58b38bfc3a49f8c57a8a8f4fe7b5918",
-    "lastmod": "2026-12-07"
+    "hash": "220b9734b1c539f7fac1eeb757d5a8d25772d1211ed94175a0259bb5a9ef0c4f",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/freecash/": {
-    "hash": "670736b65cdbdffcc39331249800c7257f07accb2780b5604b7687f9bfb34ec9",
-    "lastmod": "2026-12-07"
+    "hash": "9b705aba46ee00f3a78ffa9d242fb1f33668434449ac7e21de67f8d0ce83b564",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/gendama/": {
-    "hash": "d61d3ea5f7d48b71b58562a3b667031ccaf5b923e991919b3507cf9fffb9737e",
-    "lastmod": "2026-12-07"
+    "hash": "f149a710be2a233d6b3507abcca72b885ee1e2f69b3bd2822028a18cebb6e6ab",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/hapitas/": {
-    "hash": "ddbf968fa9f9e92fae490b1d975beb09dc5b0dd292ce4f2e098bd2bb359c6fd1",
-    "lastmod": "2026-12-07"
+    "hash": "cd7646349bfbbfbf0f1c1e52521cde54aabe41a9f1a957f405799106927552a9",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/mercari/": {
-    "hash": "bb81a1474daf5979b3be9da32310701f47e4e432b0df95db364e87dae4202fec",
-    "lastmod": "2026-12-07"
+    "hash": "c323a9995680bc2af09c8a56ddbb61965e7768ebf26103e464720bc4e5e3f123",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/moppy/": {
-    "hash": "903f4d7677b9c481e33f7c4667fbaf5dafe166df97fa8c0c2c71fa26ace77ebc",
-    "lastmod": "2026-12-07"
+    "hash": "db5f2b2436077a86dd03e0d16277624231496307fd707a6183a013291c624e19",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/orikuji/": {
-    "hash": "013e3ed85427e3400973c28c05c1d53be273add023c59216e481f3f174f2ca94",
-    "lastmod": "2026-12-07"
+    "hash": "8f5b7dc210143e2db5764247d46e49ffb00ddb785f4e06000a8be9e801e40195",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/paypay/": {
-    "hash": "d8c98a81c57e98793a68474005dec66c5a2c1f665217732d256dc1889fcd25e6",
-    "lastmod": "2026-12-07"
+    "hash": "ac52d3eac4fe821abdfd6092cb11ec919260e861ac7892dfcaea4e50880b7ae8",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/pointtown/": {
-    "hash": "06edd4d8a16e0b3ee008c467c6b1c57340c5cb3b2994bb812cc1ef19759f14f1",
-    "lastmod": "2026-12-07"
+    "hash": "70695d4838ab4fd3d0866dc227d2a6fd751fbe151f3d9fcf94032b9385c54613",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/pokekatsu/": {
-    "hash": "f94bc30ef12bd86979a0e3e7f4581fb1a69767e0eca2e18dd418fc5e05b24a16",
-    "lastmod": "2026-12-07"
+    "hash": "7f70907cefe70e6c869b5979af01302d7ff80a26772c7857a807a90ae224c24c",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/rakuten-mobile/": {
-    "hash": "2d2d73c6210cc9e95c84d5658f7e3f5b627c297203bf1b195d68a318446e3abf",
-    "lastmod": "2026-12-07"
+    "hash": "1729521550f0fdf5319b6308d647616435d31597d567980889c3e674f0c3171b",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/sampo/": {
-    "hash": "4a37cd8773d3ce99ada1a861a8495800c8e89d11a07e3d55c19be62a57963196",
-    "lastmod": "2026-12-07"
+    "hash": "49db6af02d7a827d65f1151b4c9cbeb5c5fe63103a65635279b6ba7b692a2363",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/tiktok-lite/": {
-    "hash": "805180a0cb93e5c13d1455c8b81d64660feb8cda8689012a1b03e97a668f1e81",
-    "lastmod": "2026-12-07"
+    "hash": "cc105df38b499ad17235367b810023288ecae2f0a0731697710fb34278667116",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/tiktok/": {
-    "hash": "386d596836e6263cd48f9e92474b580282b9ad16c9da7b1d5ba8bf6911b70928",
-    "lastmod": "2026-12-07"
+    "hash": "e36670d7a8f23a33b69358618f8556c7043612094ac8e443a18c7080edb8967f",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/service/warau/": {
-    "hash": "109dd38de66bb99e1f02b46287e8540e4983ada07c11e2ba927512a1db78ed42",
-    "lastmod": "2026-12-07"
+    "hash": "3f3a546d4f7e41e5c5e8b49cb619d2924aa4b466f8b53375b976eb500af99ff7",
+    "lastmod": "2026-12-08"
   },
   "/poinavia/terms/": {
-    "hash": "55b8a1108a6722ce33f416683c97ef21ce165465d0ba181c9e47582bea0a6781",
-    "lastmod": "2026-12-07"
+    "hash": "dfdd37cd3413bdf5d77ddc15f3b23500021444ba0195c7a336d5a7ba7cee543c",
+    "lastmod": "2026-12-08"
   }
 }
