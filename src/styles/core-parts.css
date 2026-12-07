@@ -155,3 +155,6 @@
 :where(.cp-header.site-header),:where(.cp-header.mh){display:block;padding:0}
 :where(.cp-sheet.mh-sheet){bottom:auto}
 :where(dialog.cp-modal:not([open])){display:none}
+
+/* ダークテーマ：明るい面（surface-2）に白文字が乗る不整合を防ぐ（2026-12-08） */
+html[data-theme="dark"]{--brand-bg:#171310;--brand-surface:#251C16;--brand-surface-2:#33241A;--brand-text:#F7F0F3;--brand-muted:#D3C0B2;--brand-line:#5A4030;--brand-money:#FFB066;--brand-ok:#7FD6A4;--brand-warn:#F6C453;--brand-danger:#FF9D94;--brand-shadow:0 6px 18px rgb(0 0 0/.5)}
