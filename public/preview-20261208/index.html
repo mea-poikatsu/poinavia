@@ -264,21 +264,218 @@ body{padding-bottom:62px}
 .steps{grid-template-columns:1fr 1fr}
 .sister p{-webkit-line-clamp:3}
 }
+
+/* --- stronger portal face (2026-12-08 second pass) --- */
+.genre-rail button .gi{margin-right:5px}
+.hero{padding:10px 0 2px}
+.hero-copy{background:linear-gradient(135deg,#9a3412,#d1540a 55%,#e8760a);color:#fff;border:0;border-radius:18px;padding:16px 18px 14px;box-shadow:0 10px 24px rgba(154,52,18,.25)}
+.hero .eyebrow{color:#ffe3c7}
+.hero h1{color:#fff}
+.hero .lead{color:#fff7ee;-webkit-line-clamp:2}
+.hero-search input{border:0}
+.hero-search button{background:#33241a}
+.hero .btn{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.55);color:#fff}
+.hero .btn.primary{background:#fff;border-color:#fff;color:var(--brand-dark)}
+.hero .pr-note{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.3);color:#ffe9d6;margin-top:8px;padding:5px 9px;font-size:11px}
+.hero-pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;margin-top:10px;text-decoration:none}
+.hero-pick small{display:block;color:var(--brand);font-weight:900;font-size:11px}
+.hero-pick b{font-size:15px}
+.hero-pick .pick-amt{font-size:20px;font-weight:900;color:var(--brand-dark);white-space:nowrap}
+.hero-pick .pick-go{grid-column:1/-1;font-weight:900;color:var(--brand-dark);font-size:13px}
+.hero-deadline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:12px;font-weight:800}
+.hero-deadline a{color:#fff;text-decoration:none;background:rgba(0,0,0,.22);border-radius:999px;padding:4px 11px}
+.rank-hero{display:grid;grid-template-columns:56px 84px minmax(0,1fr);gap:12px;align-items:center;background:linear-gradient(120deg,#fff7e8,#ffe9cf);border:2px solid #e8a33d;border-radius:16px;padding:12px 14px;margin-bottom:8px}
+.rank-hero .rank-no{font-size:38px;color:#c47b12}
+.rank-hero .rank-logo{background:#fff;border-radius:12px;height:64px;display:grid;place-items:center;padding:8px}
+.rank-hero .rank-logo{overflow:hidden}.rank-hero .rank-logo img{width:100%;height:48px;object-fit:contain}
+.rank-hero a{font-size:17px;font-weight:900;text-decoration:none}
+.rank-hero small{display:block;color:var(--muted)}
+.rank-hero .rank-amt{grid-column:1/-1;font-size:19px;font-weight:900;color:var(--brand-dark)}
+.rank-rail{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.rank-card{flex:0 0 150px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;color:var(--ink)}
+.rank-card .rank-no{font-size:18px;text-align:left}
+.rank-card .rank-logo{background:#fff;border:1px solid var(--line);border-radius:10px;height:44px;display:grid;place-items:center;padding:6px;margin:4px 0}
+.rank-card .rank-logo{overflow:hidden}.rank-card .rank-logo img{width:100%;height:32px;object-fit:contain}
+.rank-card b{display:block;font-size:13px;line-height:1.35;min-height:35px}
+.rank-card .rank-amt{display:block;font-weight:900;color:var(--brand-dark);font-size:13px;margin-top:3px}
+.deadline-list{display:flex;overflow-x:auto;gap:8px;padding:2px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.deadline-list li{flex:0 0 228px;scroll-snap-align:start;grid-template-columns:74px minmax(0,1fr);grid-template-rows:auto auto}
+.deadline-list time{font-size:14px;white-space:nowrap}
+.deadline-list .days-badge{grid-column:1/-1;justify-self:start}
+.offer-rail{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.offer-card{flex:0 0 216px;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--brand);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink)}
+.offer-card[data-offer-cat="card"]{border-top-color:#1d4ed8}
+.offer-card[data-offer-cat="bank"]{border-top-color:#0f766e}
+.offer-card[data-offer-cat="video"]{border-top-color:#7c3aed}
+.offer-top{display:flex;justify-content:space-between;gap:6px;font-size:11px;font-weight:900}
+.offer-site{color:var(--brand-dark)}
+.offer-cat{background:var(--soft);border-radius:999px;padding:2px 8px;color:var(--muted)}
+.offer-logo{background:#fff;border:1px solid var(--line);border-radius:12px;height:56px;display:grid;place-items:center;padding:8px}
+.offer-logo{overflow:hidden}.offer-logo img{width:100%;height:38px;object-fit:contain}
+.offer-title{font-size:15px;line-height:1.35;min-height:40px}
+.offer-amt{font-size:21px;font-weight:900;color:var(--brand-dark)}
+.offer-cond{font-size:12px;color:var(--muted);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
+.offer-meta{margin-top:auto;font-size:12px;font-weight:800;color:var(--brand-dark)}
+.service-card{border-top:5px solid var(--brand)}
+.service-card[data-genre="sns"]{border-top-color:#7c3aed}
+.service-card[data-genre="app"]{border-top-color:#0f766e}
+.service-card[data-genre="payment"]{border-top-color:#1d4ed8}
+.service-card .card-thumb{background:var(--soft)}
+.service-card[data-genre="sns"] .card-thumb{background:#f1eafd}
+.service-card[data-genre="app"] .card-thumb{background:#e2f2ef}
+.service-card[data-genre="payment"] .card-thumb{background:#e3ebfd}
+.service-card .card-thumb img{position:absolute;inset:0;margin:auto;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain;background:#fff;border-radius:12px;padding:8px}
+.service-card .card-badge{top:6px;bottom:auto;left:6px;font-size:11px;padding:3px 8px}
+.service-card .days-left{top:6px;bottom:auto;right:6px}
+.code-line{background:repeating-linear-gradient(90deg,var(--soft) 0 8px,#ffe7d2 8px 16px);border:1.5px dashed var(--brand);border-radius:10px}
+.code-line strong{font-size:16px;letter-spacing:.04em}
+.genre-card .gi{font-size:22px;display:block;margin-bottom:4px}
+.tab-panel,.offer-rail,.rank-rail{transition:opacity .18s}
+@media(max-width:640px){.hero-visual{display:none}.stat-chips{display:none}
+.hero-copy{padding:13px 14px 11px}.hero h1{font-size:21px}.hero .lead{font-size:13px}
+.hero .btn-group{display:none}.hero-pick{padding:8px 12px}.hero .pr-note{font-size:10.5px;line-height:1.45}
+.section-head p{font-size:12px}#genres{display:none}}
 </style></head><body>
 <div class="utility"><div class="container"><span>プレビュー表示中（本番トップではありません）</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/"><img src="/poinavia/logo-primary.png" alt="POINAVIA"><span><small>ポイ活の総合ポータル</small></span></a>
 <nav class="nav-links desktop-nav" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav><details class="mobile-menu"><summary class="menu-toggle">メニュー</summary><nav class="nav-links" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav></details></div></header>
-<nav class="genre-rail" aria-label="ジャンル導線"><div class="container"><button type="button" data-genre-link="all">すべて</button><button type="button" data-genre-link="point">ポイントサイト 7件</button><button type="button" data-genre-link="sns">SNS・動画 2件</button><button type="button" data-genre-link="app">アプリ・その他 5件</button><button type="button" data-genre-link="payment">決済・銀行・通信・フリマ 4件</button><a href="https://mea-poikatsu.github.io/poigamequest/">ゲーム攻略</a><a href="https://mea-poikatsu.github.io/poilinka/">交流掲示板</a></div></nav>
+<nav class="genre-rail" aria-label="ジャンル導線"><div class="container"><button type="button" data-genre-link="all"><span class="gi">◎</span>すべて</button><button type="button" data-genre-link="point"><span class="gi">⬢</span>ポイントサイト 7件</button><button type="button" data-genre-link="sns"><span class="gi">▶</span>SNS・動画 2件</button><button type="button" data-genre-link="app"><span class="gi">▦</span>アプリ・その他 5件</button><button type="button" data-genre-link="payment"><span class="gi">▭</span>決済・銀行・通信・フリマ 4件</button><a href="https://mea-poikatsu.github.io/poigamequest/">ゲーム攻略</a><a href="https://mea-poikatsu.github.io/poilinka/">交流掲示板</a></div></nav>
 <main>
 <section class="hero"><div class="container"><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">2026年12月・おすすめ18サービス比較<span class="preview-badge">プレビュー</span></p><h1>紹介コード・特典・期限を、始める前に比べる</h1><p class="lead">結論：2026年12月は、ポイ活おすすめ18サービスを被紹介者特典・紹介コード・条件・期限で比較し、締切が近いものから確認できます。表では特典と簡単さを見せ、細かい条件は各詳細ページで確認できます。</p>
 <form class="hero-search" id="hero-search-form" role="search"><label class="sr-only" for="hero-search">サービス名・コードで検索</label><input id="hero-search" type="search" placeholder="サービス名・コードで検索" autocomplete="off"><button type="submit">探す</button></form>
 <div class="btn-group"><a class="btn primary" href="#services">一覧を見る</a><a class="btn" href="#compare">比較表</a><a class="btn" href="#ranking" data-open-rank="deadline">締切</a></div>
+<a class="hero-pick" href="/poinavia/preview-20261208/offer/mufg-moppy/"><span><small>モッピーの内部案件ピックアップ</small><b>三菱ＵＦＪカード</b></span><span class="pick-amt">15,000円分</span><span class="pick-go">案件詳細へ →　その先に紹介コード・リンクがあります</span></a>
+<div class="hero-deadline"><span>締切が近い：</span><a href="#ranking">メルカリ 12月15日 <span data-days="2026-12-15"></span></a><a href="#ranking">エアウォレット 12月21日 <span data-days="2026-12-21"></span></a><a href="#offers">内部案件20件</a></div>
 <p class="pr-note"><strong>PR</strong> このページは広告を含みます。紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</p></div>
 <figure class="hero-visual"><img src="/poinavia/assets/feature.webp" alt="ポイナビアの世界観イラスト"><figcaption>特典の大きさだけでなく、期限と始めやすさも一緒に確認できます。</figcaption></figure></div>
 <ul class="stat-chips"><li><strong>18件</strong> ゲーム以外の案件中心</li><li><strong>4分類</strong> ジャンルで絞り込み</li><li><strong>締切順</strong> 残り日数を自動表示</li><li><strong>詳細へ</strong> 細かい条件は個別ページ</li></ul></div></section>
+<section class="block" id="offers"><div class="container"><div class="section-head"><h2>内部案件ピックアップ</h2><p>各ポイントサイトの中の案件です。タイトルを押すと個別ページへ進み、その先に紹介コード・リンクがあります。</p></div>
+<div class="tab-bar" role="group" aria-label="内部案件の種類"><button type="button" class="tab-btn is-active" data-offer-tab="all">すべて20件</button><button type="button" class="tab-btn" data-offer-tab="new">新着</button><button type="button" class="tab-btn" data-offer-tab="card">クレジットカード</button><button type="button" class="tab-btn" data-offer-tab="bank">口座開設</button><button type="button" class="tab-btn" data-offer-tab="video">動画・無料登録</button></div>
+<div class="offer-rail" id="offer-rail"><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/mufg-moppy/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">三菱ＵＦＪカード</strong>
+<span class="offer-amt">15,000円分</span>
+<span class="offer-cond">新規クレジットカード発行完了（カード受取必須）。WEB申込み後45日以内に受取完了</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/property-agent/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">プロパティエージェント 不動産投資WEB面談</strong>
+<span class="offer-amt">80,000円分</span>
+<span class="offer-cond">年収600万円以上・25〜55歳・社会人歴3年以上の正社員など条件あり。90分程度のWEB面談参加と面談後アンケート等が必要</span>
+<span class="offer-meta">確認日：2026年11月29日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/audible/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">Audible（オーディブル）</strong>
+<span class="offer-amt">1,000円分</span>
+<span class="offer-cond">新規登録＋7日以内に再生完了。初めてAudibleを利用する方限定。2026年12月23日まで</span>
+<span class="offer-meta">確認日：2026年12月5日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/azsupport/">
+<span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"></span>
+<strong class="offer-title">アズサポート（シロアリ駆除）</strong>
+<span class="offer-amt">10,500円分</span>
+<span class="offer-cond">新規WEB申込後、60日以内の現地調査と見積り完了。初めてアズサポートを利用する人が対象</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/rakuten-bank/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">楽天銀行 口座開設</strong>
+<span class="offer-amt">12,500円分</span>
+<span class="offer-cond">新規口座開設＋初回ログイン完了。申込みから90日以内に口座開設完了</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" href="/poinavia/preview-20261208/offer/mizuho/">
+<span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">新着</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"></span>
+<strong class="offer-title">みずほ銀行 口座開設</strong>
+<span class="offer-amt">8,000円分</span>
+<span class="offer-cond">WEBでの新規口座開設完了＋みずほダイレクト初回登録完了</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" href="/poinavia/preview-20261208/offer/mufg-gold/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">三菱ＵＦＪカード ゴールド</strong>
+<span class="offer-amt">15,000円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" href="/poinavia/preview-20261208/offer/epos/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">クレジットカード</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">エポスカード</strong>
+<span class="offer-amt">12,000円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" href="/poinavia/preview-20261208/offer/rakuten-card/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">楽天カード</strong>
+<span class="offer-amt">10,600円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" href="/poinavia/preview-20261208/offer/aeon-card/">
+<span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"></span>
+<strong class="offer-title">イオンカード</strong>
+<span class="offer-amt">2,400円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" href="/poinavia/preview-20261208/offer/sbi-sec/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">口座開設</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">SBI証券</strong>
+<span class="offer-amt">13,000円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" href="/poinavia/preview-20261208/offer/sbi-shinsei/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">口座開設</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">SBI新生銀行</strong>
+<span class="offer-amt">2,500円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" href="/poinavia/preview-20261208/offer/dmm-fx/">
+<span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">口座開設</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"></span>
+<strong class="offer-title">DMM FX</strong>
+<span class="offer-amt">4,000円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/unext/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">U-NEXT</strong>
+<span class="offer-amt">2,000円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/unext-mobile/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">U-NEXT MOBILE</strong>
+<span class="offer-amt">1,550円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/niconico/">
+<span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"></span>
+<strong class="offer-title">ニコニコ動画</strong>
+<span class="offer-amt">990円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/dmmtv-moppy/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">DMM TV（無料トライアル）</strong>
+<span class="offer-amt">605円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/dmmtv-hapitas/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">DMM TV</strong>
+<span class="offer-amt">605円分</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/rakuten-ichiba-moppy/">
+<span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"></span>
+<strong class="offer-title">楽天市場</strong>
+<span class="offer-amt">1.0%還元</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" href="/poinavia/preview-20261208/offer/rakuten-ichiba-hapitas/">
+<span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
+<span class="offer-logo"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"></span>
+<strong class="offer-title">楽天市場</strong>
+<span class="offer-amt">1%還元</span>
+<span class="offer-cond">条件は公式案件ページで確認</span>
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a></div>
+<p style="margin:0;color:var(--muted);font-size:12px">金額・条件は2026年12月6日ほか各確認日に公式案件ページ・公式記録で確認した分です。期限が書かれていない案件は個別ページで「未確認」と分けています。</p></div></section>
 <section class="block" id="ranking"><div class="container"><div class="section-head"><h2>まず見るランキング</h2><p>軸を切り替えて比べられます。条件は詳細で確認してください。</p></div>
 <div class="tab-bar" role="tablist" aria-label="ランキングの軸"><button type="button" class="tab-btn is-active" data-rank-tab="benefit" role="tab" aria-selected="true">特典順</button><button type="button" class="tab-btn" data-rank-tab="deadline" role="tab" aria-selected="false">締切順</button><button type="button" class="tab-btn" data-rank-tab="beginner" role="tab" aria-selected="false">初心者向け</button></div>
-<div class="tab-panel"><ol class="rank-list" id="rank-list"></ol></div>
+<div class="tab-panel" id="rank-list"></div>
 <div class="section-head" style="margin-top:14px"><h2>締切が近い順</h2><p>残り日数は今日から自動で数えます。</p></div>
 <ol class="deadline-list">
 <li><time datetime="2026-12-15">12月15日</time><span><a href="/poinavia/service/mercari/">メルカリ</a><small>超メルカリ市 第五弾</small></span><span class="days-badge" data-days="2026-12-15"></span></li>
@@ -333,10 +530,10 @@ body{padding-bottom:62px}
 <div class="table-wrap"><table><thead><tr><th>サービス</th><th>ジャンル</th><th>被紹介者特典</th><th>簡単さ</th><th>コード</th><th>期限</th><th>確認日</th></tr></thead><tbody><tr data-genre="point" data-search="freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb"><th><a href="https://mea-poikatsu.github.io/poinavia/service/freecash/">Freecash</a></th><td>ポイントサイト</td><td><strong>1,430円分＋毎日のルーレットで無条件ボーナス</strong></td><td>スマホで簡単に始められる／ログインするだけでもらえる報酬あり</td><td>3BQLXB</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="point" data-search="ワラウ ポイントサイト 2,500円分 bes7"><th><a href="https://mea-poikatsu.github.io/poinavia/service/warau/">ワラウ</a></th><td>ポイントサイト</td><td><strong>2,500円分</strong></td><td>1ポイント＝1円で分かりやすい／300ポイントから交換</td><td>bEs7</td><td>キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="モッピー ポイントサイト 7,000円分 7xaga123"><th><a href="https://mea-poikatsu.github.io/poinavia/service/moppy/">モッピー</a></th><td>ポイントサイト</td><td><strong>7,000円分</strong></td><td>登録＋対象広告利用の条件達成で特典</td><td>7xaGA123</td><td>12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ハピタス ポイントサイト 2,300円分 inxahv"><th><a href="https://mea-poikatsu.github.io/poinavia/service/hapitas/">ハピタス</a></th><td>ポイントサイト</td><td><strong>2,300円分</strong></td><td>1ポイント＝1円／登録・利用は無料</td><td>INXAHV</td><td>12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ポイントタウン ポイントサイト ミッション達成で2,000円分 jyvxibyalfx2p"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pointtown/">ポイントタウン</a></th><td>ポイントサイト</td><td><strong>ミッション達成で2,000円分</strong></td><td>1ポイント＝1円／ミッション達成で特典</td><td>jYVXibYALfx2P</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="げん玉 ポイントサイト 入会で1,000円分＋ミッションクリアで5,000円分 4djvrxd2"><th><a href="https://mea-poikatsu.github.io/poinavia/service/gendama/">げん玉</a></th><td>ポイントサイト</td><td><strong>入会で1,000円分＋ミッションクリアで5,000円分</strong></td><td>入会で即時特典／ミッションは登録後30日以内</td><td>4djvrxd2</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="ecナビ ポイントサイト 本人認証で1,500ポイント（150円分） 4o3cz"><th><a href="https://mea-poikatsu.github.io/poinavia/service/ecnavi/">ECナビ</a></th><td>ポイントサイト</td><td><strong>本人認証で1,500ポイント（150円分）</strong></td><td>紹介経由の登録＋90日以内の本人認証</td><td>4o3cz</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="sns" data-search="tiktok sns・動画 6,000円分 284097117"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok/">TikTok</a></th><td>SNS・動画</td><td><strong>6,000円分</strong></td><td>新規登録＋条件達成／招待URLを直接開く</td><td>284097117</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="sns" data-search="tiktok lite sns・動画 1,400円分 890270647"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok-lite/">TikTok Lite</a></th><td>SNS・動画</td><td><strong>1,400円分</strong></td><td>新規登録で報酬獲得チャンス／本家と両方登録可</td><td>890270647</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ぶたまる アプリ・その他 500ポイント（50円分） jutn9fh"><th><a href="https://mea-poikatsu.github.io/poinavia/service/butamaru/">ぶたまる</a></th><td>アプリ・その他</td><td><strong>500ポイント（50円分）</strong></td><td>タップと短いCM視聴／歩かなくてもできる</td><td>JUTN9FH</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="dipsファーム アプリ・その他 水1,000g＋高級肥料10個（meapoi入力）＋高級肥料5個（友達コード入力） meapoi＋9rnr7n"><th><a href="https://mea-poikatsu.github.io/poinavia/service/dips/">dipsファーム</a></th><td>アプリ・その他</td><td><strong>水1,000g＋高級肥料10個（MEAPOI入力）＋高級肥料5個（友達コード入力）</strong></td><td>作物を育てる無料ゲーム／コード2つは入力欄が別で両方入力可</td><td>MEAPOI＋9RNR7N</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="app" data-search="オリくじ アプリ・その他 500円分 az3poy"><th><a href="https://mea-poikatsu.github.io/poinavia/service/orikuji/">オリくじ</a></th><td>アプリ・その他</td><td><strong>500円分</strong></td><td>新規登録後24時間以内にコード入力</td><td>AZ3pOY</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ポケカツ アプリ・その他 初回チャージ90%off＋初回課金で500コイン＋line友だち追加で300コイン 2bgz325p"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pokekatsu/">ポケカツ</a></th><td>アプリ・その他</td><td><strong>初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン</strong></td><td>登録は無料／初回特典が3要素</td><td>2BGZ325P</td><td>期限の表示なし</td><td>2026年11月23日</td></tr><tr data-genre="app" data-search="サンポ アプリ・その他 4,000ポイント（約36円分） gtkz6e"><th><a href="https://mea-poikatsu.github.io/poinavia/service/sampo/">サンポ</a></th><td>アプリ・その他</td><td><strong>4,000ポイント（約36円分）</strong></td><td>歩くだけで貯まる無料アプリ／1,000歩ごとに宝箱</td><td>GTKZ6E</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="楽天モバイル 決済・銀行・通信・フリマ 13,000円分（乗り換え）／12,000円分（乗り換え以外） リンク型"><th><a href="https://mea-poikatsu.github.io/poinavia/service/rakuten-mobile/">楽天モバイル</a></th><td>決済・銀行・通信・フリマ</td><td><strong>13,000円分（乗り換え）／12,000円分（乗り換え以外）</strong></td><td>紹介リンクから申し込み／コード入力なし</td><td>リンク型</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="paypay 決済・銀行・通信・フリマ 300円分 02-49xlfp8"><th><a href="https://mea-poikatsu.github.io/poinavia/service/paypay/">PayPay</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>コード入力＋1回1,000円以上の決済</td><td>02-49XLFP8</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="エアウォレット 決済・銀行・通信・フリマ 300円分 6nzih9k"><th><a href="https://mea-poikatsu.github.io/poinavia/service/airwallet/">エアウォレット</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>スマホで利用／リクルートID連携と本人確認</td><td>6nzih9k</td><td>新ラウンドは2026-12-21まで</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="メルカリ 決済・銀行・通信・フリマ 500円分 hkrdnm"><th><a href="https://mea-poikatsu.github.io/poinavia/service/mercari/">メルカリ</a></th><td>決済・銀行・通信・フリマ</td><td><strong>500円分</strong></td><td>アプリ登録時に招待コード入力</td><td>HKRDNM</td><td>期限の表示なし</td><td>2026年11月28日</td></tr></tbody></table></div>
 <p style="margin:8px 0 0;color:var(--muted);font-size:13px">スマホでは表だけ横にスクロールできます。</p></div></details></div></section>
 <section class="block" id="genres"><div class="container"><div class="section-head"><h2>ジャンルから探す</h2><p>横にスクロールできます。</p></div><div class="rail">
-<article class="genre-card"><h3>ポイントサイト 7件</h3><p>広告利用やミッションで貯める定番の入口です。</p><button type="button" data-genre-link="point">このジャンルを見る</button></article>
-<article class="genre-card"><h3>SNS・動画 2件</h3><p>動画アプリの新規登録特典を確認できます。</p><button type="button" data-genre-link="sns">このジャンルを見る</button></article>
-<article class="genre-card"><h3>アプリ・その他 5件</h3><p>歩く、育てる、くじなど日常で続けやすい入口です。</p><button type="button" data-genre-link="app">このジャンルを見る</button></article>
-<article class="genre-card"><h3>決済・銀行・通信・フリマ 4件</h3><p>決済、通信、フリマの紹介特典をまとめています。</p><button type="button" data-genre-link="payment">このジャンルを見る</button></article></div></div></section>
+<article class="genre-card"><span class="gi">⬢</span><h3>ポイントサイト 7件</h3><p>広告利用やミッションで貯める定番の入口です。</p><button type="button" data-genre-link="point">このジャンルを見る</button></article>
+<article class="genre-card"><span class="gi">▶</span><h3>SNS・動画 2件</h3><p>動画アプリの新規登録特典を確認できます。</p><button type="button" data-genre-link="sns">このジャンルを見る</button></article>
+<article class="genre-card"><span class="gi">▦</span><h3>アプリ・その他 5件</h3><p>歩く、育てる、くじなど日常で続けやすい入口です。</p><button type="button" data-genre-link="app">このジャンルを見る</button></article>
+<article class="genre-card"><span class="gi">▭</span><h3>決済・銀行・通信・フリマ 4件</h3><p>決済、通信、フリマの紹介特典をまとめています。</p><button type="button" data-genre-link="payment">このジャンルを見る</button></article></div></div></section>
 <section class="block"><div class="container"><div class="section-head"><h2>専門は姉妹サイトへ</h2></div><div class="sister"><article class="game"><h3>POIGAMEQUEST</h3><p>ゲーム案件の条件、何日で終わるか、攻略の判定線を確認できます。</p><a href="https://mea-poikatsu.github.io/poigamequest/">ゲーム攻略へ</a></article><article class="board"><h3>POILINKA</h3><p>紹介コードの交換や体験談をサービス別に確認できます。</p><a href="https://mea-poikatsu.github.io/poilinka/">交流掲示板へ</a></article></div></div></section>
 <section class="block"><div class="container"><div class="section-head"><h2>始め方</h2><p>共通の流れです。細かい手順は各詳細ページへ。</p></div><ol class="steps"><li><b>1</b><h3>特典・期限</h3><p>被紹介者特典と締切を先に確認します。</p></li><li><b>2</b><h3>コードを控える</h3><p>登録前に紹介コードをコピーします。dipsはMEAPOIも必要です。</p></li><li><b>3</b><h3>条件を見る</h3><p>対象者、達成条件、入力のタイミングを確認します。</p></li><li><b>4</b><h3>公式で申込む</h3><p>最新の条件は公式ページでも確認してください。</p></li></ol></div></section>
 <section class="block" id="faq"><div class="container"><div class="section-head"><h2>よくある質問</h2><p>始める前の確認です。</p></div><div class="faq">
@@ -373,8 +570,11 @@ let list=[...RANK];
 if(rankMode==='benefit')list.sort((a,b)=>b.amount-a.amount||a.beginner-b.beginner);
 if(rankMode==='deadline')list.sort((a,b)=>(a.ddate||'9999')<(b.ddate||'9999')?-1:(a.ddate||'9999')>(b.ddate||'9999')?1:b.amount-a.amount);
 if(rankMode==='beginner')list.sort((a,b)=>a.beginner-b.beginner);
-$('#rank-list').innerHTML=list.slice(0,5).map((x,i)=>
-'<li class="rank-row"><span class="rank-no">'+(i+1)+'</span><img src="'+esc(x.img)+'" alt="'+esc(x.name)+'のロゴ" loading="lazy"><div><a href="'+esc(x.detail)+'">'+esc(x.name)+'</a><small>'+esc(x.ease)+'</small></div><strong>'+esc(x.benefit)+(rankMode==='deadline'&&x.ddate?'<br><span class="days-badge'+(daysLeft(x.ddate)<=14?' urgent':'')+'">'+daysLabel(daysLeft(x.ddate))+'</span>':'')+'</strong></li>').join('');
+const top=list[0],rest=list.slice(1,5);
+const badge=x=>rankMode==='deadline'&&x.ddate?' <span class="days-badge'+(daysLeft(x.ddate)<=14?' urgent':'')+'">'+daysLabel(daysLeft(x.ddate))+'</span>':'';
+$('#rank-list').innerHTML=
+'<div class="rank-hero"><span class="rank-no">1</span><span class="rank-logo"><img src="'+esc(top.img)+'" alt="'+esc(top.name)+'のロゴ"></span><div><a href="'+esc(top.detail)+'">'+esc(top.name)+'</a><small>'+esc(top.ease)+'</small></div><span class="rank-amt">'+esc(top.benefit)+badge(top)+'</span></div>'
++'<div class="rank-rail">'+rest.map((x,i)=>'<a class="rank-card" href="'+esc(x.detail)+'"><span class="rank-no">'+(i+2)+'</span><span class="rank-logo"><img src="'+esc(x.img)+'" alt="'+esc(x.name)+'のロゴ" loading="lazy"></span><b>'+esc(x.name)+'</b><span class="rank-amt">'+esc(x.benefit)+badge(x)+'</span></a>').join('')+'</div>';
 $$('[data-rank-tab]').forEach(b=>{const on=b.dataset.rankTab===rankMode;b.classList.toggle('is-active',on);b.setAttribute('aria-selected',on);});
 }
 $$('[data-rank-tab]').forEach(b=>b.addEventListener('click',()=>{rankMode=b.dataset.rankTab;renderRank();syncUrl();}));
@@ -423,6 +623,12 @@ moreBtn.addEventListener('click',()=>{expanded=!expanded;apply(false);if(!expand
 $$('[data-compare-tag]').forEach(b=>b.addEventListener('click',()=>{
 $$('[data-compare-tag]').forEach(x=>x.classList.toggle('is-active',x===b));
 rows.forEach(r=>r.classList.toggle('is-hidden',!(b.dataset.compareTag==='all'||r.dataset.genre===b.dataset.compareTag)));
+}));
+// internal offer category tabs
+$$('[data-offer-tab]').forEach(b=>b.addEventListener('click',()=>{
+$$('[data-offer-tab]').forEach(x=>x.classList.toggle('is-active',x===b));
+$$('.offer-card').forEach(c=>c.classList.toggle('is-hidden',!(b.dataset.offerTab==='all'||c.dataset.offerCat===b.dataset.offerTab)));
+$('#offer-rail').scrollTo({left:0,behavior:'smooth'});
 }));
 // copy buttons + toast
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1800);}
