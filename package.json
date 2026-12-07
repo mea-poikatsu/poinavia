@@ -1,1 +1,16 @@
-{"dependencies":{"@astrojs/sitemap":"^3.7.6","astro":"^5.0.0"},"description":"メアのポイ活メディア — 全媒体の入口。紹介コード・招待コードの総合案内。Astro＋Markdown、Cloudflare Pagesで公開。","name":"mea-poikatsu-media","private":true,"scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"1.0.0"}
+{
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^5.0.0"
+  },
+  "description": "メアのポイ活メディア — 全媒体の入口。紹介コード・招待コードの総合案内。Astro＋Markdown、Cloudflare Pagesで公開。",
+  "name": "mea-poikatsu-media",
+  "private": true,
+  "scripts": {
+    "build": "astro build && node tools/update-lastmod.mjs /poinavia && astro build",
+    "dev": "astro dev",
+    "preview": "astro preview"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
