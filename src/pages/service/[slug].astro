@@ -15,8 +15,14 @@ interface Props { service: HubService }
 const { service: s } = Astro.props;
 const related = SERVICES.filter((x) => x.category === s.category && x.slug !== s.slug).slice(0, 6);
 const canonicalPath = `/service/${s.slug}/`;
-const codeText = s.code ? `紹介コード ${s.code}${s.friendCode ? `＋友達招待コード ${s.friendCode}` : ''} と` : '';
-const description = `${s.name}の${codeText}特典「${s.benefit}」の条件・期限・確認日をまとめました。${s.description}`.slice(0, 170);
+const codeLabel = s.slug === 'dips' ? 'インフルエンサーコード' : '紹介コード';
+const codeText = s.code ? `${codeLabel} ${s.code}${s.friendCode ? `＋友達招待コード ${s.friendCode}` : ''} と` : '';
+const deadlineText = s.deadline ?? 'キャンペーン期限の定めなし（条件ごとの期限は下記・変更や終了の可能性あり）';
+const [verifiedYear, verifiedMonth, verifiedDay] = s.verified.split('-').map(Number);
+const verifiedLabel = `${verifiedYear}年${verifiedMonth}月${verifiedDay}日`;
+const pageTitle = `【${verifiedYear}年${verifiedMonth}月確認】${s.title}｜${SITE.name}`;
+const descriptionBase = `${s.name}の${codeText}特典「${s.benefit}」。期限は${deadlineText}。${verifiedLabel}確認。`;
+const description = descriptionBase.length + s.description.length <= 170 ? descriptionBase + s.description : descriptionBase;
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -30,7 +36,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: s.title,
+    name: pageTitle,
     description,
     url: SITE.siteUrl + canonicalPath,
     inLanguage: 'ja',
@@ -50,7 +56,7 @@ const steps = s.url
     ];
 ---
 
-<BaseLayout title={`${s.title}｜${SITE.name}`} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+<BaseLayout title={pageTitle} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
   <div class="wrap svc-detail">
     <p class="breadcrumb cp-breadcrumb"><a href="/poinavia/">トップ</a> › <a href="/poinavia/#services">サービス一覧</a> › {s.name}</p>
 
@@ -62,8 +68,9 @@ const steps = s.url
           <span class="sd-badge cp-badge">確認日 {s.verified}</span>
           {s.deadline ? <span class="sd-badge sd-badge-limit cp-badge">期限あり</span> : <span class="sd-badge cp-badge">期限の定めなし</span>}
         </p>
-        <h1>{s.name}の紹介コード・特典</h1>
+        <h1>{s.name}の{s.code ? '紹介コード' : '紹介'}・特典・期限</h1>
         <p class="sd-benefit">{s.benefit}</p>
+        <p class="sd-desc">結論：{s.code ? `${codeLabel} ${s.code}${s.friendCode ? `＋友達招待コード ${s.friendCode}` : ''}で` : '紹介リンクから'}特典「{s.benefit}」。期限は{deadlineText}。{verifiedLabel}確認。</p>
         <p class="sd-desc">{s.description}</p>
       </div>
     </section>
@@ -104,7 +111,7 @@ const steps = s.url
             <tr><th>ジャンル</th><td>{s.categoryLabel}</td></tr>
             <tr><th>特典（紹介された側）</th><td><strong>{s.benefit}</strong></td></tr>
             <tr><th>紹介コード</th><td>{s.code ?? 'なし（リンク型）'}{s.friendCode ? `／友達招待コード ${s.friendCode}` : ''}</td></tr>
-            <tr><th>期限</th><td>{s.deadline ?? '期限の定めなし（変更・終了の可能性あり）'}</td></tr>
+            <tr><th>期限</th><td>{s.deadline ?? 'キャンペーン期限の定めなし（条件ごとの期限は下記・変更や終了の可能性あり）'}</td></tr>
             <tr><th>確認日</th><td>{s.verified}（公式情報で確認）</td></tr>
           </tbody>
         </table>
@@ -132,7 +139,7 @@ const steps = s.url
 
     {related.length > 0 && (
       <section class="sd-card cp-card" aria-label="同じジャンルのサービス">
-        <h2>同じジャンル（{s.categoryLabel}）のサービス</h2>
+        <h2>同じジャンル（{s.categoryLabel}）で比較できるサービス</h2>
         <div class="sd-related">
           {related.map((r) => (
             <a class="sd-rel" href={`/poinavia/service/${r.slug}/`}>
