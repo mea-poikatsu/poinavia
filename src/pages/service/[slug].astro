@@ -52,15 +52,15 @@ const steps = s.url
 
 <BaseLayout title={`${s.title}｜${SITE.name}`} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
   <div class="wrap svc-detail">
-    <p class="breadcrumb"><a href="/poinavia/">トップ</a> › <a href="/poinavia/#services">サービス一覧</a> › {s.name}</p>
+    <p class="breadcrumb cp-breadcrumb"><a href="/poinavia/">トップ</a> › <a href="/poinavia/#services">サービス一覧</a> › {s.name}</p>
 
-    <section class="sd-hero">
-      <div class="sd-logo"><img src={`/poinavia${s.image}`} alt={`${s.name}のロゴ`} width="640" height="360" decoding="async" /></div>
+    <section class="sd-hero cp-hero">
+      <div class="sd-logo cp-logo-frame"><img src={`/poinavia${s.image}`} alt={`${s.name}のロゴ`} width="640" height="360" decoding="async" /></div>
       <div class="sd-head">
         <p class="sd-badges">
-          <span class="sd-badge sd-badge-cat">{s.categoryLabel}</span>
-          <span class="sd-badge">確認日 {s.verified}</span>
-          {s.deadline ? <span class="sd-badge sd-badge-limit">期限あり</span> : <span class="sd-badge">期限の定めなし</span>}
+          <span class="sd-badge sd-badge-cat cp-badge">{s.categoryLabel}</span>
+          <span class="sd-badge cp-badge">確認日 {s.verified}</span>
+          {s.deadline ? <span class="sd-badge sd-badge-limit cp-badge">期限あり</span> : <span class="sd-badge cp-badge">期限の定めなし</span>}
         </p>
         <h1>{s.name}の紹介コード・特典</h1>
         <p class="sd-benefit">{s.benefit}</p>
@@ -68,37 +68,37 @@ const steps = s.url
       </div>
     </section>
 
-    <section class="sd-card" aria-label="紹介コードと登録先">
+    <section class="sd-card cp-card" aria-label="紹介コードと登録先">
       <h2>紹介コード・登録先</h2>
       {s.code ? (
-        <div class="code-row">
+        <div class="code-row cp-code">
           <span class="code-label">{s.slug === 'dips' ? 'インフルエンサーコード' : '紹介コード'}</span>
           <code>{s.code}</code>
-          <button class="copy-btn" type="button" data-copy={s.code} data-service={s.slug}><span class="copy-label">コピー</span></button>
+          <button class="copy-btn cp-cta cp-cta--sub" type="button" data-copy={s.code} data-service={s.slug}><span class="copy-label">コピー</span></button>
         </div>
       ) : (
-        <p class="conditions">紹介コードはありません。紹介リンクから登録してください。</p>
+        <p class="conditions cp-summary">紹介コードはありません。紹介リンクから登録してください。</p>
       )}
       {s.friendCode && (
-        <div class="code-row">
+        <div class="code-row cp-code">
           <span class="code-label">友達招待コード</span>
           <code>{s.friendCode}</code>
-          <button class="copy-btn" type="button" data-copy={s.friendCode} data-service={s.slug}><span class="copy-label">コピー</span></button>
+          <button class="copy-btn cp-cta cp-cta--sub" type="button" data-copy={s.friendCode} data-service={s.slug}><span class="copy-label">コピー</span></button>
         </div>
       )}
-      {s.slug === 'dips' && <p class="conditions">2つのコードは入力欄が別です。両方入力すると特典が両方もらえます。</p>}
+      {s.slug === 'dips' && <p class="conditions cp-summary">2つのコードは入力欄が別です。両方入力すると特典が両方もらえます。</p>}
       {s.url ? (
-        <a class="register-btn sd-cta" href={s.url} target="_blank" rel="sponsored noopener" data-ref-service={s.slug} data-ref-placement="detail">{s.name}に紹介登録する →</a>
+        <a class="register-btn sd-cta cp-cta" href={s.url} target="_blank" rel="sponsored noopener" data-ref-service={s.slug} data-ref-placement="detail">{s.name}に紹介登録する →</a>
       ) : (
-        <p class="conditions">紹介URLはありません。登録画面でコードを入力してください。</p>
+        <p class="conditions cp-summary">紹介URLはありません。登録画面でコードを入力してください。</p>
       )}
       <p class="sd-note">紹介リンク・紹介コード経由で登録すると、運営者に紹介報酬が支払われる場合があります。利用する方の特典が減ることはありません。</p>
     </section>
 
-    <section class="sd-card" aria-label="特典の早見表">
+    <section class="sd-card cp-card" aria-label="特典の早見表">
       <h2>特典・条件の早見表</h2>
-      <div class="table-scroll">
-        <table class="sd-table">
+      <div class="table-scroll cp-table-wrap">
+        <table class="sd-table cp-table">
           <tbody>
             <tr><th>サービス</th><td>{s.name}</td></tr>
             <tr><th>ジャンル</th><td>{s.categoryLabel}</td></tr>
@@ -111,7 +111,7 @@ const steps = s.url
       </div>
     </section>
 
-    <section class="sd-card" aria-label="条件">
+    <section class="sd-card cp-card" aria-label="条件">
       <h2>特典の条件</h2>
       <ol class="sd-conds">
         {s.conditions.map((c, i) => (
@@ -121,7 +121,7 @@ const steps = s.url
       <p class="sd-note">条件・金額・期限は確認日時点の公式情報です。登録前に公式ページで最新情報をご確認ください。</p>
     </section>
 
-    <section class="sd-card" aria-label="始め方">
+    <section class="sd-card cp-card" aria-label="始め方">
       <h2>始め方（3ステップ）</h2>
       <ol class="sd-steps">
         {steps.map((step, i) => (
@@ -131,7 +131,7 @@ const steps = s.url
     </section>
 
     {related.length > 0 && (
-      <section class="sd-card" aria-label="同じジャンルのサービス">
+      <section class="sd-card cp-card" aria-label="同じジャンルのサービス">
         <h2>同じジャンル（{s.categoryLabel}）のサービス</h2>
         <div class="sd-related">
           {related.map((r) => (
