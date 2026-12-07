@@ -134,7 +134,7 @@ export const SERVICES: HubService[] = [
       "対象広告5,000P以上の承認で紹介特典＋2,000P",
       "達成期限は入会月の翌々月末まで"
     ],
-    "deadline": null,
+    "deadline": "12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）",
     "verified": "2026-12-03",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",

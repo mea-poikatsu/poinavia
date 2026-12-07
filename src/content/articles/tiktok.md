@@ -5,7 +5,7 @@ service: "TikTok"
 category: sns-video
 benefit: "新規登録で6,000円分の報酬獲得チャンス"
 code: "284097117"
-url: "https://www.tiktok.com/d/2/ZS9f73DUaTHEE-3fczb/"
+url: "https://www.tiktok.com/d/2/ZS95eXT2BVYrj-ifnut/"
 dateModified: "2026-11-20"
 conditions: "招待経由で新規登録し、イベントに参加"
 image: "https://mea-poikatsu.github.io/poishirabe/images/banner-tiktok.jpg"
