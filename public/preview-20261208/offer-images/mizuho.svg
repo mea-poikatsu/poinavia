@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="みずほ銀行 口座開設">
+<title>みずほ銀行 口座開設</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2f6b"/><stop offset="1" stop-color="#1d6fd1"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="690" cy="40" r="150" fill="#ffffff" opacity=".14"/>
+<circle cx="760" cy="390" r="110" fill="#ffffff" opacity=".12"/>
+<circle cx="70" cy="410" r="90" fill="#000000" opacity=".08"/>
+<path d="M0 360 Q200 310 400 360 T800 350 V450 H0 Z" fill="#ffffff" opacity=".14"/>
+
+<g>
+<rect x="250" y="250" width="380" height="28" rx="8" fill="#ffffff"/>
+<rect x="275" y="278" width="330" height="22" rx="6" fill="#93c5fd"/>
+<path d="M240 150 L440 55 L640 150 Z" fill="#ffffff"/>
+<path d="M285 138 L440 72 L595 138 Z" fill="#005bac"/>
+<circle cx="440" cy="118" r="20" fill="#ffffff"/>
+<g fill="#ffffff"><rect x="285" y="165" width="38" height="85" rx="8"/><rect x="365" y="165" width="38" height="85" rx="8"/><rect x="445" y="165" width="38" height="85" rx="8"/><rect x="525" y="165" width="38" height="85" rx="8"/></g>
+<g fill="#005bac"><rect x="285" y="150" width="38" height="14"/><rect x="365" y="150" width="38" height="14"/><rect x="445" y="150" width="38" height="14"/><rect x="525" y="150" width="38" height="14"/></g>
+<!-- smartphone account -->
+<g transform="rotate(8 650 210)"><rect x="595" y="105" width="115" height="210" rx="22" fill="#172033"/><rect x="607" y="125" width="91" height="150" rx="10" fill="#ffffff"/><circle cx="652" cy="165" r="22" fill="#005bac"/><path d="M622 225 Q652 195 682 225 V245 H622Z" fill="#93c5fd"/><circle cx="652" cy="292" r="8" fill="#ffffff"/></g>
+<path d="M140 110 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z" fill="#ffffff"/>
+</g>
+<rect x="36" y="338" width="476" height="76" rx="18" fill="#ffffff" opacity=".94"/>
+<rect x="36" y="338" width="10" height="76" rx="5" fill="#005bac"/>
+<text x="64" y="388" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#172033">みずほ銀行 口座開設</text>
+</svg>
