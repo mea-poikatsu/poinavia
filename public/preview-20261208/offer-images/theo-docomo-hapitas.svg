@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="THEO+ docomo">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123524"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<rect x="150" y="70" width="500" height="280" rx="20" fill="#fff" opacity=".94"/><path d="M190 300 L300 230 L380 260 L500 150 L610 110" fill="none" stroke="#34d399" stroke-width="14" stroke-linecap="round"/><circle cx="610" cy="110" r="16" fill="#34d399"/><path d="M190 320h420M190 270h420M190 220h420" stroke="#ddd" stroke-width="3"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#123524">THEO+ docomo</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">おまかせ資産運用</text>
+</svg>
