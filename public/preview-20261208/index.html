@@ -116,6 +116,21 @@ p {font-size:clamp(0.875rem,2.5vw,1rem); line-height:1.6}
 .site-s03{--tpl-brand:#92400e;--tpl-surface:#fffbeb}
 .site-template-card{border-top:5px solid var(--tpl-brand)}
 
+/* 2026-12-08追加：ひとつずつやったことの再利用形。色だけ --tpl-brand 等で差し替える。 */
+.tpl-hero-image{display:grid;gap:14px}
+.tpl-hero-image__frame{aspect-ratio:16/9;overflow:hidden;border:1px solid var(--tpl-border);border-radius:14px;background:var(--tpl-surface);box-shadow:0 10px 28px color-mix(in srgb,var(--tpl-brand) 18%,transparent)}
+.tpl-hero-image__frame img{width:100%;height:100%;object-fit:contain;object-position:center}
+.tpl-hero-image__caption{margin:0;padding:10px 16px;color:var(--tpl-muted);font-size:13px;line-height:1.5}
+.tpl-search-synonyms{display:grid;gap:12px}
+.tpl-search-synonyms__input{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--tpl-border);border-radius:9px;font-size:16px;font-family:inherit}
+.tpl-search-examples,.tpl-priority-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tpl-search-examples button,.tpl-priority-tabs button{min-height:44px;padding:8px 14px;border:1px solid var(--tpl-border);border-radius:999px;background:var(--tpl-surface);color:var(--tpl-text);font-size:14px;cursor:pointer}
+.tpl-priority-tabs button[aria-pressed="true"]{background:var(--tpl-brand);border-color:var(--tpl-brand);color:#fff;font-weight:800}
+.tpl-search-counts{margin:0;color:var(--tpl-muted);font-size:13px}
+.tpl-transfer{display:grid;gap:12px;min-height:280px;align-content:center;padding:24px 16px;border:1px solid var(--tpl-border);border-radius:14px;background:var(--tpl-surface)}
+.tpl-transfer__title{margin:0;font-size:26px;line-height:1.3}
+.tpl-transfer__text{margin:0;font-size:15px;line-height:1.6}
+
 
 :root{--brand:#d1540a;--brand-dark:#9a3412;--ink:#33241a;--muted:#6b5548;--line:#f0d8c4;--soft:#fff4ea;--soft2:#fff8f0}
 html{scroll-behavior:smooth;scroll-padding-top:112px}
@@ -512,7 +527,7 @@ footer{padding:16px 0 12px}
 /* brand consistency: same cream tone, 14px radius, line color and soft shadow as the rest of the top */
 .hero-visual{align-self:start;background:var(--soft);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(154,52,18,.12)}
 .hero-visual figcaption{background:var(--soft);color:var(--muted);font-family:inherit;font-size:13px;line-height:1.5;padding:10px 16px}
-.hero-visual img{aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;display:block}
+.hero-visual img{aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;display:block;background:transparent}
 @media(max-width:820px){.hero-visual{display:flex;order:-1}.hero-visual figcaption{display:none}}
 /* --- site search includes internal offers (2026-12-08) --- */
 .search-examples{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:12px;font-weight:800;color:#ffe3c7}
@@ -541,7 +556,7 @@ footer{padding:16px 0 12px}
 <a class="hero-pick" href="/poinavia/preview-20261208/offer/dcard-gold-warau/"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-warau.svg" alt="dカード GOLDのイメージ画像" width="800" height="450"><span><small>ワラウの内部案件ピックアップ</small><b>dカード GOLD</b></span><span class="pick-amt">28,000円分</span><span class="pick-go">案件詳細へ →　その先に紹介コード・リンクがあります</span></a>
 <div class="hero-deadline"><span>締切が近い：</span><a href="#ranking">メルカリ 12月15日 <span data-days="2026-12-15"></span></a><a href="#ranking">エアウォレット 12月21日 <span data-days="2026-12-21"></span></a><a href="#offers">内部案件67件</a></div>
 <p class="pr-note"><strong>PR</strong> このページは広告を含みます。紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</p></div>
-<figure class="hero-visual"><img src="/poinavia/preview-20261208/hero.webp" alt="スマートフォンとポイントコイン、カード、ギフトボックスのイラスト" width="2048" height="1152" fetchpriority="high"><figcaption>特典の大きさだけでなく、期限と始めやすさも一緒に確認できます。</figcaption></figure></div>
+<figure class="hero-visual"><img src="/poinavia/preview-20261208/hero.webp" alt="POINAVIA ポイナビア｜ポイ活の総合ポータル。オレンジの鳥がPコインを押すイラスト" width="2048" height="1152" fetchpriority="high"><figcaption>特典の大きさだけでなく、期限と始めやすさも一緒に確認できます。</figcaption></figure></div>
 <ul class="stat-chips"><li><strong>18件</strong> ゲーム以外の案件中心</li><li><strong>4分類</strong> ジャンルで絞り込み</li><li><strong>締切順</strong> 残り日数を自動表示</li><li><strong>詳細へ</strong> 細かい条件は個別ページ</li></ul></div></section>
 <section class="block" id="offers"><div class="container"><div class="section-head"><h2>内部案件ピックアップ</h2><p><span id="offer-result-count">内部案件67件</span>。ワラウ・モッピー・ハピタスを優先して載せています。それ以外は代表的な数件だけです。タイトルを押すと個別ページへ進み、その先に紹介コード・リンクがあります。</p></div>
 <div class="tab-bar" role="group" aria-label="内部案件のサービス" style="margin-bottom:6px"><button type="button" class="tab-btn is-active" data-offer-service-tab="all">全サービス67件</button><button type="button" class="tab-btn" data-offer-service-tab="warau">ワラウ13件</button><button type="button" class="tab-btn" data-offer-service-tab="moppy">モッピー24件</button><button type="button" class="tab-btn" data-offer-service-tab="hapitas">ハピタス26件</button><button type="button" class="tab-btn" data-offer-service-tab="other">その他4件</button></div>
