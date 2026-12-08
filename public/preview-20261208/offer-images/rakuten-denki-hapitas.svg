@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="楽天でんき">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<path d="M430 40 L250 250 h110 L340 370 L560 150 H440 Z" fill="#fbbf24" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><circle cx="150" cy="110" r="10" fill="#fff"/><circle cx="660" cy="300" r="12" fill="#fff"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#7c2d12">楽天でんき</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">電気の契約</text>
+</svg>
