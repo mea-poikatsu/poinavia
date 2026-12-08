@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="NURO光">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<circle cx="400" cy="200" r="95" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="400" cy="200" rx="45" ry="95" fill="none" stroke="#fff" stroke-width="6"/><path d="M305 200h190M330 130h140M330 270h140" stroke="#fff" stroke-width="6"/><path d="M120 320 C260 240 540 240 680 90" fill="none" stroke="#22d3ee" stroke-width="12" stroke-linecap="round"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#111827">NURO光</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">光回線</text>
+</svg>
