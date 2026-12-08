@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="出光カード">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#fb923c"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<rect x="300" y="70" width="170" height="280" rx="18" fill="#fff"/><rect x="330" y="105" width="110" height="80" rx="10" fill="#fb923c"/><rect x="330" y="215" width="110" height="18" rx="9" fill="#ccc"/><path d="M470 140 h45 l35 55 v120" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><rect x="270" y="345" width="230" height="18" rx="9" fill="#fb923c"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#7f1d1d">出光カード</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">apollostation card</text>
+</svg>
