@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="THEO+ docomo">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b0a12"/><stop offset="1" stop-color="#c9184a"/></linearGradient>
+<linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9184a"/><stop offset="1" stop-color="#ff8fa3"/></linearGradient>
+<linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fa3"/><stop offset=".55" stop-color="#c9184a"/><stop offset="1" stop-color="#2b0a12"/></linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#ff8fa3" opacity=".22"/><circle cx="60" cy="420" r="130" fill="#ff8fa3" opacity=".18"/>
+<circle cx="660" cy="360" r="8" fill="#fff0f3" opacity=".8"/><circle cx="110" cy="70" r="6" fill="#fff0f3" opacity=".8"/><circle cx="730" cy="180" r="5" fill="#fff0f3" opacity=".7"/>
+
+<circle cx="330" cy="195" r="145" fill="#fff" opacity=".14"/>
+<g>
+<line x1="330" y1="62" x2="330" y2="98" stroke="#fff0f3" stroke-width="8" stroke-linecap="round"/><circle cx="330" cy="52" r="16" fill="#ff8fa3" stroke="#fff" stroke-width="4"/>
+<rect x="225" y="98" width="210" height="150" rx="48" fill="url(#main)" stroke="#fff" stroke-width="5"/>
+<circle cx="285" cy="165" r="20" fill="#fff"/><circle cx="375" cy="165" r="20" fill="#fff"/><circle cx="285" cy="165" r="9" fill="#102a43"/><circle cx="375" cy="165" r="9" fill="#102a43"/>
+<path d="M290 210 Q330 235 370 210" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<rect x="190" y="150" width="34" height="70" rx="16" fill="#ff8fa3"/><rect x="436" y="150" width="34" height="70" rx="16" fill="#ff8fa3"/>
+<rect x="265" y="258" width="130" height="82" rx="24" fill="#fff" opacity=".95"/>
+<path d="M330 278 L330 318 L362 300 A22 22 0 1 0 330 278" fill="#c9184a"/><circle cx="355" cy="285" r="14" fill="#ff8fa3"/>
+</g><g transform="rotate(10 590 210)"><rect x="525" y="80" width="130" height="250" rx="24" fill="#111" stroke="#fff0f3" stroke-width="4"/><rect x="540" y="110" width="100" height="180" rx="12" fill="#fff0f3"/><circle cx="590" cy="305" r="9" fill="#fff0f3"/><path d="M560 240 L585 200 L605 220 L625 170" fill="none" stroke="#c9184a" stroke-width="8" stroke-linecap="round"/></g>
+<path d="M110 300 Q180 240 240 285" fill="none" stroke="#fff0f3" stroke-width="7" stroke-dasharray="2 14" stroke-linecap="round"/>
+<rect x="40" y="368" width="720" height="58" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="407" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#2b0a12">THEO+ docomo</text>
+</svg>
