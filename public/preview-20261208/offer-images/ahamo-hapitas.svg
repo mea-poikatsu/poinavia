@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="ahamo">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#f87171"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<rect x="320" y="45" width="160" height="310" rx="28" fill="#111" stroke="#fff" stroke-width="4"/><rect x="338" y="80" width="124" height="230" rx="12" fill="#f87171"/><circle cx="400" cy="332" r="10" fill="#fff"/><path d="M520 110a70 70 0 0 1 0 90M545 85a110 110 0 0 1 0 140" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#7f1d1d">ahamo</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">乗り換えMNP</text>
+</svg>
