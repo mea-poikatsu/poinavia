@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Disney+">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
+<rect x="170" y="70" width="460" height="270" rx="24" fill="#000" opacity=".55" stroke="#fff" stroke-width="4"/><path d="M360 140 L490 205 L360 275 Z" fill="#fff"/><circle cx="230" cy="110" r="7" fill="#fff"/><circle cx="590" cy="300" r="9" fill="#818cf8"/><circle cx="620" cy="110" r="6" fill="#fff"/>
+<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#0b1026">Disney+</text>
+<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">月額プラン</text>
+</svg>
