@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="YouTube Premium（爆アゲセレクション）">
+<title>YouTube Premium（爆アゲセレクション）</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="690" cy="40" r="150" fill="#ffffff" opacity=".14"/><circle cx="760" cy="390" r="110" fill="#ffffff" opacity=".12"/><circle cx="70" cy="410" r="90" fill="#000000" opacity=".08"/>
+<path d="M0 360 Q200 310 400 360 T800 350 V450 H0 Z" fill="#ffffff" opacity=".14"/>
+<g><rect x="185" y="60" width="470" height="265" rx="28" fill="#172033"/><rect x="205" y="80" width="430" height="225" rx="18" fill="#ffffff" opacity=".92"/><circle cx="420" cy="192" r="58" fill="#dc2626"/><path d="M400 158 L462 192 L400 226 Z" fill="#ffffff"/><rect x="240" y="285" width="360" height="8" rx="4" fill="#cbd5e1"/></g>
+<circle cx="150" cy="110" r="18" fill="#ffffff" opacity=".8"/><path d="M700 90 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z" fill="#ffffff" opacity=".9"/>
+<rect x="36" y="308" width="624" height="116" rx="18" fill="#ffffff" opacity=".94"/>
+<rect x="36" y="308" width="10" height="116" rx="5" fill="#dc2626"/>
+<text x="64" y="360" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#172033">YouTube Premi</text><text x="64" y="404" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#172033">um（爆アゲセレクション）</text>
+</svg>
