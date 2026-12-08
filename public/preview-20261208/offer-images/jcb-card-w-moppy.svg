@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="JCB CARD W／JCB CARD W plus L">
+<title>JCB CARD W／JCB CARD W plus L</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="690" cy="40" r="150" fill="#ffffff" opacity=".14"/><circle cx="760" cy="390" r="110" fill="#ffffff" opacity=".12"/><circle cx="70" cy="410" r="90" fill="#000000" opacity=".08"/>
+<path d="M0 360 Q200 310 400 360 T800 350 V450 H0 Z" fill="#ffffff" opacity=".14"/>
+<g transform="rotate(-8 430 190)"><rect x="190" y="70" width="470" height="250" rx="34" fill="#ffffff" opacity=".28"/><rect x="210" y="55" width="470" height="250" rx="34" fill="#ea580c"/><path d="M210 130 H680 V190 Q520 150 380 195 T210 180 Z" fill="#000000" opacity=".25"/><rect x="250" y="105" width="72" height="52" rx="10" fill="#f6c453"/><circle cx="610" cy="250" r="34" fill="#ffffff" opacity=".85"/><circle cx="575" cy="250" r="34" fill="#ffffff" opacity=".45"/><g fill="#ffffff"><circle cx="260" cy="245" r="7"/><circle cx="285" cy="245" r="7"/><circle cx="310" cy="245" r="7"/><circle cx="335" cy="245" r="7"/><circle cx="375" cy="245" r="7"/><circle cx="400" cy="245" r="7"/><circle cx="425" cy="245" r="7"/><circle cx="450" cy="245" r="7"/></g></g>
+<circle cx="150" cy="110" r="18" fill="#ffffff" opacity=".8"/><path d="M700 90 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z" fill="#ffffff" opacity=".9"/>
+<rect x="36" y="308" width="557" height="116" rx="18" fill="#ffffff" opacity=".94"/>
+<rect x="36" y="308" width="10" height="116" rx="5" fill="#ea580c"/>
+<text x="64" y="360" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="36" font-weight="800" fill="#172033">JCB CARD W／JCB</text><text x="64" y="404" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="36" font-weight="800" fill="#172033">CARD W plus L</text>
+</svg>
