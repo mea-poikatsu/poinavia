@@ -509,7 +509,9 @@ footer{padding:16px 0 12px}
 .offer-card{gap:4px}
 .offer-cond{height:19px;-webkit-line-clamp:1}
 /* --- hero image (2026-12-08 user instruction) --- */
-.hero-visual{align-self:start}
+/* brand consistency: same cream tone, 14px radius, line color and soft shadow as the rest of the top */
+.hero-visual{align-self:start;background:var(--soft);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(154,52,18,.12)}
+.hero-visual figcaption{background:var(--soft);color:var(--muted);font-family:inherit;font-size:13px;line-height:1.5;padding:10px 16px}
 .hero-visual img{aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;display:block}
 @media(max-width:820px){.hero-visual{display:flex;order:-1}.hero-visual figcaption{display:none}}
 </style></head><body>
