@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Hulu">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e16"/><stop offset="1" stop-color="#00a651"/></linearGradient>
+<linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a651"/><stop offset="1" stop-color="#7CFC00"/></linearGradient>
+<linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7CFC00"/><stop offset=".55" stop-color="#00a651"/><stop offset="1" stop-color="#052e16"/></linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#7CFC00" opacity=".22"/><circle cx="60" cy="420" r="130" fill="#7CFC00" opacity=".18"/>
+<circle cx="660" cy="360" r="8" fill="#ecfdf5" opacity=".8"/><circle cx="110" cy="70" r="6" fill="#ecfdf5" opacity=".8"/><circle cx="730" cy="180" r="5" fill="#ecfdf5" opacity=".7"/>
+
+<rect x="150" y="60" width="500" height="270" rx="26" fill="#0b1f14" stroke="#7CFC00" stroke-width="6"/>
+<rect x="172" y="82" width="456" height="226" rx="16" fill="url(#main)"/>
+<circle cx="400" cy="195" r="72" fill="#fff" opacity=".95"/>
+<path d="M375 150 L455 195 L375 240 Z" fill="#00a651"/>
+<path d="M185 285 Q300 235 400 270 T615 250" fill="none" stroke="#ecfdf5" stroke-width="7" opacity=".7" stroke-linecap="round"/>
+<path d="M340 330 L460 330 L485 360 L315 360 Z" fill="#ecfdf5"/>
+<circle cx="205" cy="115" r="10" fill="#ecfdf5"/><circle cx="595" cy="115" r="10" fill="#ecfdf5"/>
+<rect x="40" y="368" width="720" height="58" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="407" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#052e16">Hulu</text>
+</svg>
