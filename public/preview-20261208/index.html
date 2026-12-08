@@ -543,17 +543,26 @@ footer{padding:16px 0 12px}
 #no-result{flex-direction:column;gap:8px}
 #no-result .empty-links{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 #no-result a{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--brand);border-radius:999px;background:#fff;color:var(--brand-dark);font-weight:900;font-size:13px;padding:6px 13px;text-decoration:none}
+
+/* --- first-screen tidy, keep A information volume (2026-12-08 user confirmation) --- */
+.brand-text .brand-label{color:var(--muted);font-size:13px;font-weight:800;white-space:nowrap}
+@media(max-width:640px){
+.hero-pick{grid-template-columns:72px minmax(0,1fr);align-items:start}
+.hero-pick small,.hero-pick b{white-space:nowrap}
+.hero-pick .pick-amt{grid-column:2;justify-self:start;font-size:19px;line-height:1.25}
+.hero-pick .pick-go{white-space:nowrap}
+}
 </style></head><body>
 <div class="utility"><div class="container"><span>プレビュー表示中（本番トップではありません）</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/"><img src="/poinavia/logo-primary.png" alt="POINAVIA"><span><small>ポイ活の総合ポータル</small></span></a>
+<header class="site-header"><div class="container header-inner"><a class="brand brand-text" href="/poinavia/" aria-label="POINAVIA トップへ"><span class="brand-label">ポイ活の総合ポータル</span></a>
 <nav class="nav-links desktop-nav" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav><details class="mobile-menu"><summary class="menu-toggle">メニュー</summary><nav class="nav-links" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav></details></div></header>
 <nav class="genre-rail" aria-label="ジャンル導線"><div class="container"><button type="button" data-genre-link="all"><span class="gi">◎</span>すべて</button><button type="button" data-genre-link="point"><span class="gi">⬢</span>ポイントサイト 7件</button><button type="button" data-genre-link="sns"><span class="gi">▶</span>SNS・動画 2件</button><button type="button" data-genre-link="app"><span class="gi">▦</span>アプリ・その他 5件</button><button type="button" data-genre-link="payment"><span class="gi">▭</span>決済・銀行・通信・フリマ 4件</button><a href="https://mea-poikatsu.github.io/poigamequest/">ゲーム攻略</a><a href="https://mea-poikatsu.github.io/poilinka/">交流掲示板</a></div></nav>
 <main>
 <section class="hero"><div class="container"><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">2026年12月・おすすめ18サービス比較<span class="preview-badge">プレビュー</span></p><h1>紹介コード・特典・期限を、始める前に比べる</h1><p class="lead">結論：2026年12月は、ポイ活おすすめ18サービスを被紹介者特典・紹介コード・条件・期限で比較し、締切が近いものから確認できます。表では特典と簡単さを見せ、細かい条件は各詳細ページで確認できます。</p>
-<form class="hero-search" id="hero-search-form" role="search"><label class="sr-only" for="hero-search">案件名・サービス名・金額で検索</label><input id="hero-search" type="search" placeholder="案件名・サービス名・金額で検索" autocomplete="off"><button type="submit">探す</button></form>
+<form class="hero-search" id="hero-search-form" role="search"><label class="sr-only" for="hero-search">案件名・サービス名・金額で検索</label><input id="hero-search" type="search" placeholder="案件名・金額で検索" autocomplete="off"><button type="submit">探す</button></form>
 <div class="search-examples"><span>検索例：</span><button type="button" data-search-example="dカード">dカード</button><button type="button" data-search-example="ワラウ">ワラウ</button><button type="button" data-search-example="クレジットカード">クレジットカード</button><button type="button" data-search-example="28,000">28,000</button></div>
 <div class="btn-group"><a class="btn primary" href="#services">一覧を見る</a><a class="btn" href="#compare">比較表</a><a class="btn" href="#ranking" data-open-rank="deadline">締切</a></div>
-<a class="hero-pick" href="/poinavia/preview-20261208/offer/dcard-gold-warau/"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-warau.svg" alt="dカード GOLDのイメージ画像" width="800" height="450"><span><small>ワラウの内部案件ピックアップ</small><b>dカード GOLD</b></span><span class="pick-amt">28,000円分</span><span class="pick-go">案件詳細へ →　その先に紹介コード・リンクがあります</span></a>
+<a class="hero-pick" href="/poinavia/preview-20261208/offer/dcard-gold-warau/"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-warau.svg" alt="dカード GOLDのイメージ画像" width="800" height="450"><span><small>ワラウの内部案件ピックアップ</small><b>dカード GOLD</b></span><span class="pick-amt">28,000円分</span><span class="pick-go">案件詳細へ → 紹介コード・リンクあり</span></a>
 <div class="hero-deadline"><span>締切が近い：</span><a href="#ranking">メルカリ 12月15日 <span data-days="2026-12-15"></span></a><a href="#ranking">エアウォレット 12月21日 <span data-days="2026-12-21"></span></a><a href="#offers">内部案件67件</a></div>
 <p class="pr-note"><strong>PR</strong> このページは広告を含みます。紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</p></div>
 <figure class="hero-visual"><img src="/poinavia/preview-20261208/hero-brand-20261208.webp" alt="POINAVIA ポイナビア｜ポイ活の総合ポータル。オレンジの鳥がPコインを押すイラスト" width="2048" height="1152" fetchpriority="high"><figcaption>特典の大きさだけでなく、期限と始めやすさも一緒に確認できます。</figcaption></figure></div>
@@ -977,7 +986,7 @@ footer{padding:16px 0 12px}
 <li><time datetime="2026-12-31">12月31日</time><span><a href="/poinavia/service/hapitas/">ハピタス</a><small>12月紹介キャンペーン</small></span><span class="days-badge" data-days="2026-12-31"></span></li>
 <li><time datetime="2027-01-31">1月31日</time><span><a href="/poinavia/service/warau/">ワラウ</a><small>紹介キャンペーン終了</small></span><span class="days-badge" data-days="2027-01-31"></span></li></ol></div></section>
 <section class="block" id="services"><div class="container"><div class="section-head"><h2>全18サービス</h2><p class="result-count" id="result-count">18件中 8件を表示中</p></div>
-<section class="filter-bar" aria-label="検索と絞り込み"><div class="search-controls"><label class="search-box"><span class="sr-only">キーワード検索</span><input id="search" type="search" placeholder="案件名・サービス名・金額で検索" aria-label="案件名・サービス名・金額で検索"></label>
+<section class="filter-bar" aria-label="検索と絞り込み"><div class="search-controls"><label class="search-box"><span class="sr-only">キーワード検索</span><input id="search" type="search" placeholder="案件名・金額で検索" aria-label="案件名・サービス名・金額で検索"></label>
 <div class="filter-actions" role="group" aria-label="並び替え"><button type="button" class="filter-btn is-active" data-sort="all">おすすめ順</button><button type="button" class="filter-btn" data-sort="rating">特典順</button><button type="button" class="filter-btn" data-sort="newest">確認日順</button></div></div>
 <div class="tag-list" role="group" aria-label="ジャンルで絞り込み"><button type="button" class="tag-chip is-selected" data-tag="all">#すべて</button><button type="button" class="tag-chip" data-tag="point">#ポイントサイト</button><button type="button" class="tag-chip" data-tag="sns">#SNS・動画</button><button type="button" class="tag-chip" data-tag="app">#アプリ・その他</button><button type="button" class="tag-chip" data-tag="payment">#決済・通信</button></div></section>
 <div class="service-grid" id="service-grid"><article class="media-card service-card" data-genre="point" data-search="freecash freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb ふりーきゃっしゅ free cash 1430 1,430 1,430円分 0.143万円 0.143万 ポイ活 ポイント 還元" data-amount="1430" data-verified="2026-11-24">
