@@ -514,6 +514,20 @@ footer{padding:16px 0 12px}
 .hero-visual figcaption{background:var(--soft);color:var(--muted);font-family:inherit;font-size:13px;line-height:1.5;padding:10px 16px}
 .hero-visual img{aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;display:block}
 @media(max-width:820px){.hero-visual{display:flex;order:-1}.hero-visual figcaption{display:none}}
+/* --- site search includes internal offers (2026-12-08) --- */
+.search-examples{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:12px;font-weight:800;color:#ffe3c7}
+.search-examples button{min-height:32px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-family:inherit;font-weight:800;font-size:12px;padding:4px 11px;cursor:pointer}
+.offer-rail.is-searching{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(216px,100%),1fr));overflow:visible;scroll-snap-type:none}
+.offer-rail.is-searching .offer-card{flex:none;width:auto;height:auto;min-height:322px}
+@media(max-width:640px){.offer-rail.is-searching{grid-template-columns:1fr 1fr}}
+#offer-result-count{font-weight:900;color:var(--brand-dark)}
+.search-empty{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.search-empty p{margin:0 0 8px;font-weight:800}
+.search-empty .empty-links{display:flex;flex-wrap:wrap;gap:6px}
+.search-empty a{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--brand);border-radius:999px;background:#fff;color:var(--brand-dark);font-weight:900;font-size:13px;padding:6px 13px;text-decoration:none}
+#no-result{flex-direction:column;gap:8px}
+#no-result .empty-links{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+#no-result a{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--brand);border-radius:999px;background:#fff;color:var(--brand-dark);font-weight:900;font-size:13px;padding:6px 13px;text-decoration:none}
 </style></head><body>
 <div class="utility"><div class="container"><span>プレビュー表示中（本番トップではありません）</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/"><img src="/poinavia/logo-primary.png" alt="POINAVIA"><span><small>ポイ活の総合ポータル</small></span></a>
@@ -521,419 +535,421 @@ footer{padding:16px 0 12px}
 <nav class="genre-rail" aria-label="ジャンル導線"><div class="container"><button type="button" data-genre-link="all"><span class="gi">◎</span>すべて</button><button type="button" data-genre-link="point"><span class="gi">⬢</span>ポイントサイト 7件</button><button type="button" data-genre-link="sns"><span class="gi">▶</span>SNS・動画 2件</button><button type="button" data-genre-link="app"><span class="gi">▦</span>アプリ・その他 5件</button><button type="button" data-genre-link="payment"><span class="gi">▭</span>決済・銀行・通信・フリマ 4件</button><a href="https://mea-poikatsu.github.io/poigamequest/">ゲーム攻略</a><a href="https://mea-poikatsu.github.io/poilinka/">交流掲示板</a></div></nav>
 <main>
 <section class="hero"><div class="container"><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">2026年12月・おすすめ18サービス比較<span class="preview-badge">プレビュー</span></p><h1>紹介コード・特典・期限を、始める前に比べる</h1><p class="lead">結論：2026年12月は、ポイ活おすすめ18サービスを被紹介者特典・紹介コード・条件・期限で比較し、締切が近いものから確認できます。表では特典と簡単さを見せ、細かい条件は各詳細ページで確認できます。</p>
-<form class="hero-search" id="hero-search-form" role="search"><label class="sr-only" for="hero-search">サービス名・コードで検索</label><input id="hero-search" type="search" placeholder="サービス名・コードで検索" autocomplete="off"><button type="submit">探す</button></form>
+<form class="hero-search" id="hero-search-form" role="search"><label class="sr-only" for="hero-search">案件名・サービス名・金額で検索</label><input id="hero-search" type="search" placeholder="案件名・サービス名・金額で検索" autocomplete="off"><button type="submit">探す</button></form>
+<div class="search-examples"><span>検索例：</span><button type="button" data-search-example="dカード">dカード</button><button type="button" data-search-example="ワラウ">ワラウ</button><button type="button" data-search-example="クレジットカード">クレジットカード</button><button type="button" data-search-example="28,000">28,000</button></div>
 <div class="btn-group"><a class="btn primary" href="#services">一覧を見る</a><a class="btn" href="#compare">比較表</a><a class="btn" href="#ranking" data-open-rank="deadline">締切</a></div>
 <a class="hero-pick" href="/poinavia/preview-20261208/offer/dcard-gold-warau/"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-warau.svg" alt="dカード GOLDのイメージ画像" width="800" height="450"><span><small>ワラウの内部案件ピックアップ</small><b>dカード GOLD</b></span><span class="pick-amt">28,000円分</span><span class="pick-go">案件詳細へ →　その先に紹介コード・リンクがあります</span></a>
 <div class="hero-deadline"><span>締切が近い：</span><a href="#ranking">メルカリ 12月15日 <span data-days="2026-12-15"></span></a><a href="#ranking">エアウォレット 12月21日 <span data-days="2026-12-21"></span></a><a href="#offers">内部案件67件</a></div>
 <p class="pr-note"><strong>PR</strong> このページは広告を含みます。紹介リンク・紹介コードから登録・申込みをすると、運営者に紹介料が入る場合があります。</p></div>
 <figure class="hero-visual"><img src="/poinavia/preview-20261208/hero.webp" alt="スマートフォンとポイントコイン、カード、ギフトボックスのイラスト" width="2048" height="1152" fetchpriority="high"><figcaption>特典の大きさだけでなく、期限と始めやすさも一緒に確認できます。</figcaption></figure></div>
 <ul class="stat-chips"><li><strong>18件</strong> ゲーム以外の案件中心</li><li><strong>4分類</strong> ジャンルで絞り込み</li><li><strong>締切順</strong> 残り日数を自動表示</li><li><strong>詳細へ</strong> 細かい条件は個別ページ</li></ul></div></section>
-<section class="block" id="offers"><div class="container"><div class="section-head"><h2>内部案件ピックアップ</h2><p>ワラウ・モッピー・ハピタスを優先して載せています。それ以外は代表的な数件だけです。タイトルを押すと個別ページへ進み、その先に紹介コード・リンクがあります。</p></div>
+<section class="block" id="offers"><div class="container"><div class="section-head"><h2>内部案件ピックアップ</h2><p><span id="offer-result-count">内部案件67件</span>。ワラウ・モッピー・ハピタスを優先して載せています。それ以外は代表的な数件だけです。タイトルを押すと個別ページへ進み、その先に紹介コード・リンクがあります。</p></div>
 <div class="tab-bar" role="group" aria-label="内部案件のサービス" style="margin-bottom:6px"><button type="button" class="tab-btn is-active" data-offer-service-tab="all">全サービス67件</button><button type="button" class="tab-btn" data-offer-service-tab="warau">ワラウ13件</button><button type="button" class="tab-btn" data-offer-service-tab="moppy">モッピー24件</button><button type="button" class="tab-btn" data-offer-service-tab="hapitas">ハピタス26件</button><button type="button" class="tab-btn" data-offer-service-tab="other">その他4件</button></div>
 <div class="tab-bar" role="group" aria-label="内部案件の種類"><button type="button" class="tab-btn is-active" data-offer-tab="all">すべて67件</button><button type="button" class="tab-btn" data-offer-tab="new">新着</button><button type="button" class="tab-btn" data-offer-tab="card">クレジットカード</button><button type="button" class="tab-btn" data-offer-tab="bank">口座開設</button><button type="button" class="tab-btn" data-offer-tab="video">動画・無料登録</button><button type="button" class="tab-btn" data-offer-tab="line">通信・回線</button><button type="button" class="tab-btn" data-offer-tab="fx">FX・投資・相談</button></div>
-<div class="offer-rail" id="offer-rail"><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/dcard-gold-warau/">
+<div class="offer-rail" id="offer-rail"><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="dカード gold dcard-gold-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 28,000円分 28000 28,000 28,000円分 2.8万円 2.8万 ポイ活 ポイント 還元 円分 でぃーかーど でぃーかーどかーど              gold ごーるど        " data-amount="28000" href="/poinavia/preview-20261208/offer/dcard-gold-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-warau.svg" alt="dカード GOLDのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">dカード GOLD</strong>
 <span class="offer-amt">28,000円分</span>
 <span class="offer-cond">新規カード発行完了。初めてdカード GOLDに申込み、申込後45日以内に入会。2026年12月31日まで</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/smbc-nl-warau/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="三井住友カード（nl） smbc-nl-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 16,000円分 16000 16,000 16,000円分 1.6万円 1.6万 ポイ活 ポイント 還元 円分 みついすみとも みついすみともかーど           smbc みついすみとも           " data-amount="16000" href="/poinavia/preview-20261208/offer/smbc-nl-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/smbc-nl-warau.svg" alt="三井住友カード（NL）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三井住友カード（NL）</strong>
 <span class="offer-amt">16,000円分</span>
 <span class="offer-cond">Web申込み後60日以内に新規カード発行＋受取完了。2026年12月10日まで</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/mufg-warau/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="三菱ｕｆｊカード mufg-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 15,000円分 15000 15,000 15,000円分 1.5万円 1.5万 ポイ活 ポイント 還元 円分 みつびし みつびしかーど            mufg みつびし          " data-amount="15000" href="/poinavia/preview-20261208/offer/mufg-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-warau.svg" alt="三菱ＵＦＪカードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪカード</strong>
 <span class="offer-amt">15,000円分</span>
 <span class="offer-cond">新規クレジットカード発行完了（カード受取必須）。申込みが初めてで、WEB申込み後45日以内に受取完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/jcb-card-w-warau/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="jcb card w／jcb card w plus l jcb-card-w-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 13,000円分 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元 円分 じぇーしーびー                       " data-amount="13000" href="/poinavia/preview-20261208/offer/jcb-card-w-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/jcb-card-w-warau.svg" alt="JCB CARD W／JCB CARD W plus Lのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">JCB CARD W／JCB CARD W plus L</strong>
 <span class="offer-amt">13,000円分</span>
 <span class="offer-cond">申込み後3ヶ月以内にカード発行＋受取完了。JCB ORIGINAL SERIESを初めて利用し、18歳〜39歳の人が対象。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="warau" href="/poinavia/preview-20261208/offer/azsupport/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="warau" data-search="アズサポート（シロアリ駆除） azsupport ワラウ warau ワラウ 新着 新着 10,500円分 10500 10,500 10,500円分 1.05万円 1.05万 ポイ活 ポイント 還元 円分           シロアリ しろあり 駆除 くじょ            あずさぽーと " data-amount="10500" href="/poinavia/preview-20261208/offer/azsupport/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/azsupport.svg" alt="アズサポート（シロアリ駆除）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">アズサポート（シロアリ駆除）</strong>
 <span class="offer-amt">10,500円分</span>
 <span class="offer-cond">新規WEB申込後、60日以内の現地調査と見積り完了。初めてアズサポートを利用する人が対象</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/mizuho-rakuten-warau/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="みずほ楽天カード mizuho-rakuten-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 10,000円分 10000 10,000 10,000円分 1万円 1万 ポイ活 ポイント 還元 円分 らくてん みずほ らくてんかーど みずほかーど          rakuten らくてん   mizuho         " data-amount="10000" href="/poinavia/preview-20261208/offer/mizuho-rakuten-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mizuho-rakuten-warau.svg" alt="みずほ楽天カードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">みずほ楽天カード</strong>
 <span class="offer-amt">10,000円分</span>
 <span class="offer-cond">みずほ銀行の新規口座開設＋新規クレジットカード発行完了（お支払い口座登録必須）＋1円以上カード利用。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" href="/poinavia/preview-20261208/offer/sbi-sec-warau/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" data-search="sbi証券 sbi-sec-warau ワラウ warau ワラウ 口座開設 口座開設 口座 こうざ 10,000円分 10000 10,000 10,000円分 1万円 1万 ポイ活 ポイント 還元 円分 えすびーあい しょうけん えすびーあいしょうけん しょうけんしょうけん   証券 しょうけん 証券口座                   " data-amount="10000" href="/poinavia/preview-20261208/offer/sbi-sec-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-sec-warau.svg" alt="SBI証券のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI証券</strong>
 <span class="offer-amt">10,000円分</span>
 <span class="offer-cond">新規口座開設完了。口座開設申込み日から翌月の最終営業日前日15:00までに証券総合口座の開設完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="warau" href="/poinavia/preview-20261208/offer/mizuho/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="warau" data-search="みずほ銀行 口座開設 mizuho ワラウ warau ワラウ 新着 新着 8,000円分 8000 8,000 8,000円分 0.8万円 0.8万 ポイ活 ポイント 還元 円分 みずほ こうざ ぎんこう みずほぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座           mizuho         " data-amount="8000" href="/poinavia/preview-20261208/offer/mizuho/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mizuho.svg" alt="みずほ銀行 口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">みずほ銀行 口座開設</strong>
 <span class="offer-amt">8,000円分</span>
 <span class="offer-cond">WEBでの新規口座開設完了＋みずほダイレクト初回登録完了</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" href="/poinavia/preview-20261208/offer/dmm-fx/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" data-search="dmm fx dmm-fx ワラウ warau ワラウ 口座開設 口座開設 口座 こうざ 4,000円分 4000 4,000 4,000円分 0.4万円 0.4万 ポイ活 ポイント 還元 円分 でぃーえむえむ えふえっくす                       " data-amount="4000" href="/poinavia/preview-20261208/offer/dmm-fx/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dmm-fx.svg" alt="DMM FXのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">DMM FX</strong>
 <span class="offer-amt">4,000円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" href="/poinavia/preview-20261208/offer/mufg-bank-warau/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="warau" data-search="三菱ｕｆｊ銀行 普通預金口座開設 mufg-bank-warau ワラウ warau ワラウ 口座開設 口座開設 口座 こうざ 4,000円分 4000 4,000 4,000円分 0.4万円 0.4万 ポイ活 ポイント 還元 円分 みつびし こうざ ぎんこう みつびしぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座          mufg みつびし          " data-amount="4000" href="/poinavia/preview-20261208/offer/mufg-bank-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-bank-warau.svg" alt="三菱ＵＦＪ銀行 普通預金口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪ銀行 普通預金口座開設</strong>
 <span class="offer-amt">4,000円分</span>
 <span class="offer-cond">「スマート口座開設」アプリ経由で口座開設申込後、30日以内の口座開設。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/aeon-card/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="イオンカード aeon-card ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 2,400円分 2400 2,400 2,400円分 0.24万円 0.24万 ポイ活 ポイント 還元 円分 いおん いおんかーど                 aeon     " data-amount="2400" href="/poinavia/preview-20261208/offer/aeon-card/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/aeon-card.svg" alt="イオンカードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">イオンカード</strong>
 <span class="offer-amt">2,400円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" href="/poinavia/preview-20261208/offer/rakuten-card-warau/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="warau" data-search="楽天カード rakuten-card-warau ワラウ warau ワラウ クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 1,300円分 1300 1,300 1,300円分 0.13万円 0.13万 ポイ活 ポイント 還元 円分 らくてん らくてんかーど          rakuten らくてん            " data-amount="1300" href="/poinavia/preview-20261208/offer/rakuten-card-warau/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-card-warau.svg" alt="楽天カードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天カード</strong>
 <span class="offer-amt">1,300円分</span>
 <span class="offer-cond">新規カード発行（カード受取必須）。新規申込み後90日以内にカード発行と受取確認、楽天カード株式会社発行カードを初めて申込む人、クリック後24時間以内の申込みのみ対象。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="warau" href="/poinavia/preview-20261208/offer/niconico/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="warau" data-search="ニコニコ動画 niconico ワラウ warau ワラウ 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 990円分 990 990 990円分 0.099万円 0.099万 ポイ活 ポイント 還元 円分 どうが                       " data-amount="990" href="/poinavia/preview-20261208/offer/niconico/">
 <span class="offer-top"><span class="offer-site">ワラウの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/niconico.svg" alt="ニコニコ動画のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">ニコニコ動画</strong>
 <span class="offer-amt">990円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/property-agent-1000-moppy/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="プロパティエージェント 不動産投資web面談（年収1,000万円以上枠） property-agent-1000-moppy モッピー moppy モッピー  投資 資産運用 とうし 100,000円分 100000 100,000 100,000円分 10万円 10万 ポイ活 ポイント 還元 円分 ふどうさん とうし       面談 めんだん 相談 そうだん              property ぷろぱてぃ  " data-amount="100000" href="/poinavia/preview-20261208/offer/property-agent-1000-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/property-agent-1000-moppy.svg" alt="プロパティエージェント 不動産投資WEB面談（年収1,000万円以上枠）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">プロパティエージェント 不動産投資WEB面談（年収1,000万円以上枠）</strong>
 <span class="offer-amt">100,000円分</span>
 <span class="offer-cond">年収1,000万円以上・25〜55歳・社会人歴3年以上の正社員など全条件クリア。90分程度のWEB面談＋面談後2週間以内にアンケート・源泉徴収票・名刺提出。1世帯1回。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/property-agent/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="moppy" data-search="プロパティエージェント 不動産投資web面談 property-agent モッピー moppy モッピー 新着 新着 80,000円分 80000 80,000 80,000円分 8万円 8万 ポイ活 ポイント 還元 円分 ふどうさん とうし       面談 めんだん 相談 そうだん              property ぷろぱてぃ  " data-amount="80000" href="/poinavia/preview-20261208/offer/property-agent/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/property-agent.svg" alt="プロパティエージェント 不動産投資WEB面談のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">プロパティエージェント 不動産投資WEB面談</strong>
 <span class="offer-amt">80,000円分</span>
 <span class="offer-cond">年収600万円以上・25〜55歳・社会人歴3年以上の正社員など条件あり。90分程度のWEB面談参加と面談後アンケート等が必要</span>
-<span class="offer-meta">確認日：2026年11月29日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/minnano-fx-moppy/">
+<span class="offer-meta">確認日：2026年11月29日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="みんなのfx minnano-fx-moppy モッピー moppy モッピー  投資 資産運用 とうし 29,000円分 29000 29,000 29,000円分 2.9万円 2.9万 ポイ活 ポイント 還元 円分 えふえっくす                       " data-amount="29000" href="/poinavia/preview-20261208/offer/minnano-fx-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/minnano-fx-moppy.svg" alt="みんなのFXのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">みんなのFX</strong>
 <span class="offer-amt">29,000円分</span>
 <span class="offer-cond">通常28,000円分＋チャレンジボーナス1,000円分。新規口座開設申込後90日以内に初回一括30万円以上入金＋新規90lot以上取引完了。初めての申込みのみ。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/light-fx-deposit-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="light fx（初回入金30万円＋新規90lot） light-fx-deposit-moppy モッピー moppy モッピー  投資 資産運用 とうし 24,000円分 24000 24,000 24,000円分 2.4万円 2.4万 ポイ活 ポイント 還元 円分 えふえっくす                       " data-amount="24000" href="/poinavia/preview-20261208/offer/light-fx-deposit-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/light-fx-deposit-moppy.svg" alt="LIGHT FX（初回入金30万円＋新規90lot）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">LIGHT FX（初回入金30万円＋新規90lot）</strong>
 <span class="offer-amt">24,000円分</span>
 <span class="offer-cond">通常21,000円分＋ボーナス3,000円分。新規口座開設申込後90日以内に初回入金30万円＋新規90lot以上取引。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/ahamo-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="moppy" data-search="ahamo（他社から乗り換えmnp） ahamo-moppy モッピー moppy モッピー 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 20,000円分 20000 20,000 20,000円分 2万円 2万 ポイ活 ポイント 還元 円分 あはも        乗り換え のりかえ mnp えむえぬぴー               " data-amount="20000" href="/poinavia/preview-20261208/offer/ahamo-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/ahamo-moppy.svg" alt="ahamo（他社から乗り換えMNP）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">ahamo（他社から乗り換えMNP）</strong>
 <span class="offer-amt">20,000円分</span>
 <span class="offer-cond">Web申込後30日以内にMNP開通完了。SIMのみ・ドコモ系プラン初めての人。公式キャンペーンエントリー・端末購入は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/light-fx-lot-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="light fx（新規90lot取引のみ） light-fx-lot-moppy モッピー moppy モッピー  投資 資産運用 とうし 18,000円分 18000 18,000 18,000円分 1.8万円 1.8万 ポイ活 ポイント 還元 円分 えふえっくす                       " data-amount="18000" href="/poinavia/preview-20261208/offer/light-fx-lot-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/light-fx-lot-moppy.svg" alt="LIGHT FX（新規90lot取引のみ）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">LIGHT FX（新規90lot取引のみ）</strong>
 <span class="offer-amt">18,000円分</span>
 <span class="offer-cond">通常16,000円分＋ボーナス2,000円分。新規口座開設申込後90日以内に新規90lot以上の取引完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/mufg-bank-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" data-search="三菱ｕｆｊ銀行 普通預金口座開設 mufg-bank-moppy モッピー moppy モッピー 口座開設 口座開設 口座 こうざ 16,000円分 16000 16,000 16,000円分 1.6万円 1.6万 ポイ活 ポイント 還元 円分 みつびし こうざ ぎんこう みつびしぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座          mufg みつびし          " data-amount="16000" href="/poinavia/preview-20261208/offer/mufg-bank-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-bank-moppy.svg" alt="三菱ＵＦＪ銀行 普通預金口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪ銀行 普通預金口座開設</strong>
 <span class="offer-amt">16,000円分</span>
 <span class="offer-cond">通常4,000円分＋ボーナス12,000円分。「スマート口座開設」アプリ経由で申込後30日以内の口座開設。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/mufg-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="moppy" data-search="三菱ｕｆｊカード mufg-moppy モッピー moppy モッピー 新着 新着 15,000円分 15000 15,000 15,000円分 1.5万円 1.5万 ポイ活 ポイント 還元 円分 みつびし みつびしかーど クレカ くれか クレジットカード           mufg みつびし          " data-amount="15000" href="/poinavia/preview-20261208/offer/mufg-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-moppy.svg" alt="三菱ＵＦＪカードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪカード</strong>
 <span class="offer-amt">15,000円分</span>
 <span class="offer-cond">新規クレジットカード発行完了（カード受取必須）。WEB申込み後45日以内に受取完了</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/jcb-card-w-moppy/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" data-search="jcb card w／jcb card w plus l jcb-card-w-moppy モッピー moppy モッピー クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 14,000円分 14000 14,000 14,000円分 1.4万円 1.4万 ポイ活 ポイント 還元 円分 じぇーしーびー                       " data-amount="14000" href="/poinavia/preview-20261208/offer/jcb-card-w-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/jcb-card-w-moppy.svg" alt="JCB CARD W／JCB CARD W plus Lのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">JCB CARD W／JCB CARD W plus L</strong>
 <span class="offer-amt">14,000円分</span>
 <span class="offer-cond">申込から3ヶ月以内の新規カード発行。18〜39歳（高校生除く）。オンライン口座設定必須。JCBオリジナルシリーズ既保有者は対象外。2026年12月15日まで限定超還元</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/sbi-sec/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" data-search="sbi証券 sbi-sec モッピー moppy モッピー 口座開設 口座開設 口座 こうざ 13,000円分 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元 円分 えすびーあい しょうけん えすびーあいしょうけん しょうけんしょうけん   証券 しょうけん 証券口座                   " data-amount="13000" href="/poinavia/preview-20261208/offer/sbi-sec/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-sec.svg" alt="SBI証券のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI証券</strong>
 <span class="offer-amt">13,000円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/rakuten-bank-moppy/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" data-search="楽天銀行 口座開設 rakuten-bank-moppy モッピー moppy モッピー 口座開設 口座開設 口座 こうざ 13,000円分 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元 円分 らくてん こうざ ぎんこう らくてんぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座        rakuten らくてん            " data-amount="13000" href="/poinavia/preview-20261208/offer/rakuten-bank-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-bank-moppy.svg" alt="楽天銀行 口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天銀行 口座開設</strong>
 <span class="offer-amt">13,000円分</span>
 <span class="offer-cond">通常1,500円分＋ボーナス11,500円分。無料口座開設後、初回ログイン。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/epos/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" data-search="エポスカード epos モッピー moppy モッピー クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 12,000円分 12000 12,000 12,000円分 1.2万円 1.2万 ポイ活 ポイント 還元 円分 えぽす えぽすかーど                epos      " data-amount="12000" href="/poinavia/preview-20261208/offer/epos/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/epos.svg" alt="エポスカードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">エポスカード</strong>
 <span class="offer-amt">12,000円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/rakuten-card-moppy/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" data-search="楽天カード rakuten-card-moppy モッピー moppy モッピー クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 10,000円分 10000 10,000 10,000円分 1万円 1万 ポイ活 ポイント 還元 円分 らくてん らくてんかーど          rakuten らくてん            " data-amount="10000" href="/poinavia/preview-20261208/offer/rakuten-card-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-card-moppy.svg" alt="楽天カードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天カード</strong>
 <span class="offer-amt">10,000円分</span>
 <span class="offer-cond">新規カード発行（カード到着必須）。広告クリックから24時間以内の申込み。初めての申込みのみ。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/smbc-nl-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="moppy" data-search="三井住友カード（nl） smbc-nl-moppy モッピー moppy モッピー クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 9,000円分 9000 9,000 9,000円分 0.9万円 0.9万 ポイ活 ポイント 還元 円分 みついすみとも みついすみともかーど           smbc みついすみとも           " data-amount="9000" href="/poinavia/preview-20261208/offer/smbc-nl-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/smbc-nl-moppy.svg" alt="三井住友カード（NL）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三井住友カード（NL）</strong>
 <span class="offer-amt">9,000円分</span>
 <span class="offer-cond">新規クレジットカード発行。オーロラデザイン対象外。申込みから60日経過後の発券は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/sbi-fx-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="sbi fxトレード sbi-fx-moppy モッピー moppy モッピー  投資 資産運用 とうし 6,500円分 6500 6,500 6,500円分 0.65万円 0.65万 ポイ活 ポイント 還元 円分 えすびーあい えふえっくす                       " data-amount="6500" href="/poinavia/preview-20261208/offer/sbi-fx-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-fx-moppy.svg" alt="SBI FXトレードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI FXトレード</strong>
 <span class="offer-amt">6,500円分</span>
 <span class="offer-cond">WEB申込後30日以内に新規口座開設（FX口座のみ）。初めての利用のみ。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/mattoco-plus-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="mattoco+（マットコプラス） mattoco-plus-moppy モッピー moppy モッピー  投資 資産運用 とうし 5,000円分 5000 5,000 5,000円分 0.5万円 0.5万 ポイ活 ポイント 還元 円分                        " data-amount="5000" href="/poinavia/preview-20261208/offer/mattoco-plus-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mattoco-plus-moppy.svg" alt="mattoco+（マットコプラス）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">mattoco+（マットコプラス）</strong>
 <span class="offer-amt">5,000円分</span>
 <span class="offer-cond">通常2,000円分＋ボーナス3,000円分。新規Web申込後、口座開設完了から30日以内に投資信託を一度に5,000円以上購入＆購入後30日間保有。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/dmm-fx-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="moppy" data-search="dmm fx dmm-fx-moppy モッピー moppy モッピー  投資 資産運用 とうし 4,000円分 4000 4,000 4,000円分 0.4万円 0.4万 ポイ活 ポイント 還元 円分 でぃーえむえむ えふえっくす                       " data-amount="4000" href="/poinavia/preview-20261208/offer/dmm-fx-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dmm-fx-moppy.svg" alt="DMM FXのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">DMM FX</strong>
 <span class="offer-amt">4,000円分</span>
 <span class="offer-cond">新規アカウント登録後、申込日から60日以内に5万円入金＋新規1lot取引完了。初めての申込みのみ。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/youtube-premium-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="youtube premium（爆アゲセレクション） youtube-premium-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 3,000円分 3000 3,000 3,000円分 0.3万円 0.3万 ポイ活 ポイント 還元 円分 ゆーちゅーぶ ゆちゅぶ                       " data-amount="3000" href="/poinavia/preview-20261208/offer/youtube-premium-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/youtube-premium-moppy.svg" alt="YouTube Premium（爆アゲセレクション）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">YouTube Premium（爆アゲセレクション）</strong>
 <span class="offer-amt">3,000円分</span>
 <span class="offer-cond">通常700円分＋ボーナス2,300円分。爆アゲセレクションでの申込み完了後、YouTube PremiumのWebサイトへ遷移し利用登録完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/sbi-shinsei-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="moppy" data-search="sbi新生銀行 口座開設 sbi-shinsei-moppy モッピー moppy モッピー 口座開設 口座開設 口座 こうざ 2,200円分 2200 2,200 2,200円分 0.22万円 0.22万 ポイ活 ポイント 還元 円分 えすびーあい こうざ ぎんこう えすびーあいぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座                    " data-amount="2200" href="/poinavia/preview-20261208/offer/sbi-shinsei-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-shinsei-moppy.svg" alt="SBI新生銀行 口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI新生銀行 口座開設</strong>
 <span class="offer-amt">2,200円分</span>
 <span class="offer-cond">通常1,500円分＋ボーナス700円分。新規口座開設。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/unext-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="u-next（31日間無料お試し） unext-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 2,000円分 2000 2,000 2,000円分 0.2万円 0.2万 ポイ活 ポイント 還元 円分 ゆーねくすと ゆねくすと                       " data-amount="2000" href="/poinavia/preview-20261208/offer/unext-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/unext-moppy.svg" alt="U-NEXT（31日間無料お試し）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">U-NEXT（31日間無料お試し）</strong>
 <span class="offer-amt">2,000円分</span>
 <span class="offer-cond">無料トライアル登録完了。初めてU-NEXTに申込む人のみ。2026年12月13日まで高還元</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/hulu-disney-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="hulu｜disney+ セットプラン hulu-disney-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 1,890円分 1890 1,890 1,890円分 0.189万円 0.189万 ポイ活 ポイント 還元 円分 でぃずにー でぃずに ふーるー ふる                       " data-amount="1890" href="/poinavia/preview-20261208/offer/hulu-disney-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/hulu-disney-moppy.svg" alt="Hulu｜Disney+ セットプランのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">Hulu｜Disney+ セットプラン</strong>
 <span class="offer-amt">1,890円分</span>
 <span class="offer-cond">通常1,000円分＋ボーナス890円分。Hulu｜Disney+セットプランへの新規入会。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/audible-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="audible（オーディブル） audible-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 850円分 850 850 850円分 0.085万円 0.085万 ポイ活 ポイント 還元 円分 おーでぃぶる おでぃぶる                       " data-amount="850" href="/poinavia/preview-20261208/offer/audible-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/audible-moppy.svg" alt="Audible（オーディブル）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">Audible（オーディブル）</strong>
 <span class="offer-amt">850円分</span>
 <span class="offer-cond">新規登録＋7日以内に再生完了。初めてAudibleを利用する人のみ。2026年11月18日〜12月23日の期間限定</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/dmmtv-moppy/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="dmm tv（無料トライアル） dmmtv-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 605円分 605 605 605円分 0.0605万円 0.0605万 ポイ活 ポイント 還元 円分 でぃーえむえむ                       " data-amount="605" href="/poinavia/preview-20261208/offer/dmmtv-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dmmtv-moppy.svg" alt="DMM TV（無料トライアル）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">DMM TV（無料トライアル）</strong>
 <span class="offer-amt">605円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" href="/poinavia/preview-20261208/offer/rakuten-ichiba-moppy/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="moppy" data-search="楽天市場 rakuten-ichiba-moppy モッピー moppy モッピー 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 1.0%還元 0 0 0円分  ポイ活 ポイント 還元 円分 らくてん         買い物 かいもの ショッピング 市場  rakuten らくてん            " data-amount="0" href="/poinavia/preview-20261208/offer/rakuten-ichiba-moppy/">
 <span class="offer-top"><span class="offer-site">モッピーの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-ichiba-moppy.svg" alt="楽天市場のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天市場</strong>
 <span class="offer-amt">1.0%還元</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/dcard-gold-hapitas/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="dカード gold dcard-gold-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 28,000円分 28000 28,000 28,000円分 2.8万円 2.8万 ポイ活 ポイント 還元 円分 でぃーかーど でぃーかーどかーど              gold ごーるど        " data-amount="28000" href="/poinavia/preview-20261208/offer/dcard-gold-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-hapitas.svg" alt="dカード GOLDのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">dカード GOLD</strong>
 <span class="offer-amt">28,000円分</span>
 <span class="offer-cond">新規カード発行完了（VISA／Mastercard対象）。申込後45日以内に入会手続き完了。初めてdカード GOLDに申込む人のみで、アップグレード・入会申込書は対象外。2026年12月31日まで超還元（公式表示は「12/31まで」）</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/theo-docomo-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="hapitas" data-search="theo（テオプラス）docomo theo-docomo-hapitas ハピタス hapitas ハピタス  投資 資産運用 とうし 20,000円分 20000 20,000 20,000円分 2万円 2万 ポイ活 ポイント 還元 円分 てお                    docomo どこも   " data-amount="20000" href="/poinavia/preview-20261208/offer/theo-docomo-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/theo-docomo-hapitas.svg" alt="THEO（テオプラス）docomoのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">THEO（テオプラス）docomo</strong>
 <span class="offer-amt">20,000円分</span>
 <span class="offer-cond">WEB申込後60日以内に新規口座開設完了＋5万円以上入金して運用開始＋積立設定の初回引き落とし完了。初回利用者のみ、1世帯1回。2026年12月10日までハピタス独占還元（公式表示は「12/10まで」）</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/ahamo-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" data-search="ahamo（他社から乗り換えmnp） ahamo-hapitas ハピタス hapitas ハピタス 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 20,000円分 20000 20,000 20,000円分 2万円 2万 ポイ活 ポイント 還元 円分 あはも        乗り換え のりかえ mnp えむえぬぴー               " data-amount="20000" href="/poinavia/preview-20261208/offer/ahamo-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/ahamo-hapitas.svg" alt="ahamo（他社から乗り換えMNP）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">ahamo（他社から乗り換えMNP）</strong>
 <span class="offer-amt">20,000円分</span>
 <span class="offer-cond">Web申込後30日以内にahamo回線開通（MNP）完了。ahamo初回利用者のみ、他社からのMNPのみ、端末購入を伴わないSIMのみ契約のみ。公式キャンペーンにエントリーした場合は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/nuro-hikari-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" data-search="nuro光 nuro-hikari-hapitas ハピタス hapitas ハピタス 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 19,000円分 19000 19,000 19,000円分 1.9万円 1.9万 ポイ活 ポイント 還元 円分 ぬろ ぬろひかり    光回線 ひかりかいせん ひかり 光                  " data-amount="19000" href="/poinavia/preview-20261208/offer/nuro-hikari-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/nuro-hikari-hapitas.svg" alt="NURO光のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">NURO光</strong>
 <span class="offer-amt">19,000円分</span>
 <span class="offer-cond">新規回線開通完了。web申込後100日以内に回線開通確認。初回利用者のみ。対象は戸建て・マンションの2.5ギガ／10ギガ（契約期間3年）。電話申込等は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/rakuten-denki-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" data-search="楽天でんき rakuten-denki-hapitas ハピタス hapitas ハピタス 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 18,000円分 18000 18,000 18,000円分 1.8万円 1.8万 ポイ活 ポイント 還元 円分 らくてん      電気 でんき 電力     rakuten らくてん            " data-amount="18000" href="/poinavia/preview-20261208/offer/rakuten-denki-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-denki-hapitas.svg" alt="楽天でんきのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天でんき</strong>
 <span class="offer-amt">18,000円分</span>
 <span class="offer-cond">新規契約＋電気供給開始。初回利用者が対象で、申込から120日以内に電気供給開始、1世帯1回。公式の「26,000円相当」は別キャンペーンを含む表示で、ハピタス還元は18,000円分。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/mufg-platinum-amex-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="三菱ｕｆｊカード・プラチナ・アメリカン・エキスプレス mufg-platinum-amex-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 16,000円分 16000 16,000 16,000円分 1.6万円 1.6万 ポイ活 ポイント 還元 円分 みつびし みつびしかーど            mufg みつびし   amex あめっくす アメリカンエキスプレス       " data-amount="16000" href="/poinavia/preview-20261208/offer/mufg-platinum-amex-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-platinum-amex-hapitas.svg" alt="三菱ＵＦＪカード・プラチナ・アメリカン・エキスプレスのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪカード・プラチナ・アメリカン・エキスプレス</strong>
 <span class="offer-amt">16,000円分</span>
 <span class="offer-cond">新規申込後45日以内に初回カード発行完了（受取完了まで）。初めて同カードに申込む人のみ。公式の「合計31,000円相当」は新規入会特典を含む合算表示で、ハピタス還元は16,000円分。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/mufg-gold/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="三菱ｕｆｊカード ゴールド mufg-gold ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 15,000円分 15000 15,000 15,000円分 1.5万円 1.5万 ポイ活 ポイント 還元 円分 みつびし みつびしかーど            mufg みつびし  gold ごーるど        " data-amount="15000" href="/poinavia/preview-20261208/offer/mufg-gold/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mufg-gold.svg" alt="三菱ＵＦＪカード ゴールドのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三菱ＵＦＪカード ゴールド</strong>
 <span class="offer-amt">15,000円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/jcb-card-w-hapitas/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="jcb card w／jcb card w plus l jcb-card-w-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 14,000円分 14000 14,000 14,000円分 1.4万円 1.4万 ポイ活 ポイント 還元 円分 じぇーしーびー                       " data-amount="14000" href="/poinavia/preview-20261208/offer/jcb-card-w-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/jcb-card-w-hapitas.svg" alt="JCB CARD W／JCB CARD W plus Lのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">JCB CARD W／JCB CARD W plus L</strong>
 <span class="offer-amt">14,000円分</span>
 <span class="offer-cond">新規カード発行完了（カード受取必須）。申込から3ヶ月以内に発行完了。18〜39歳。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/smbc-nl-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="三井住友カード（nl） smbc-nl-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 13,500円分 13500 13,500 13,500円分 1.35万円 1.35万 ポイ活 ポイント 還元 円分 みついすみとも みついすみともかーど           smbc みついすみとも           " data-amount="13500" href="/poinavia/preview-20261208/offer/smbc-nl-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/smbc-nl-hapitas.svg" alt="三井住友カード（NL）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三井住友カード（NL）</strong>
 <span class="offer-amt">13,500円分</span>
 <span class="offer-cond">新規クレジットカード発行完了（カード受取必須）。初めての申込みでWEB申込み後60日以内に発行完了。オーロラデザイン対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/sbi-sec-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" data-search="sbi証券 sbi-sec-hapitas ハピタス hapitas ハピタス 口座開設 口座開設 口座 こうざ 13,000円分 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元 円分 えすびーあい しょうけん えすびーあいしょうけん しょうけんしょうけん   証券 しょうけん 証券口座                   " data-amount="13000" href="/poinavia/preview-20261208/offer/sbi-sec-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-sec-hapitas.svg" alt="SBI証券のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI証券</strong>
 <span class="offer-amt">13,000円分</span>
 <span class="offer-cond">新規口座開設後、証券総合口座からドコモSMTBネット銀行のSBIハイブリッド預金へ一括50,000円以上振替。入金・振替は申込翌月最終営業日の前営業日15:00手続き分まで。既存利用者・法人口座・未成年口座・電話申込は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/smbc-gold-nl-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="三井住友カード ゴールド（nl） smbc-gold-nl-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 13,000円分 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元 円分 みついすみとも みついすみともかーど           smbc みついすみとも   gold ごーるど        " data-amount="13000" href="/poinavia/preview-20261208/offer/smbc-gold-nl-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/smbc-gold-nl-hapitas.svg" alt="三井住友カード ゴールド（NL）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">三井住友カード ゴールド（NL）</strong>
 <span class="offer-amt">13,000円分</span>
 <span class="offer-cond">新規クレジットカード発行完了（カード受取必須）。申込みが初めてで、WEB申込み後60日以内に発行完了。オーロラデザインは対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/rakuten-bank/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="hapitas" data-search="楽天銀行 口座開設 rakuten-bank ハピタス hapitas ハピタス 新着 新着 12,500円分 12500 12,500 12,500円分 1.25万円 1.25万 ポイ活 ポイント 還元 円分 らくてん こうざ ぎんこう らくてんぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座        rakuten らくてん            " data-amount="12500" href="/poinavia/preview-20261208/offer/rakuten-bank/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-bank.svg" alt="楽天銀行 口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天銀行 口座開設</strong>
 <span class="offer-amt">12,500円分</span>
 <span class="offer-cond">新規口座開設＋初回ログイン完了。申込みから90日以内に口座開設完了</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/epos-hapitas/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="エポスカード epos-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 12,000円分 12000 12,000 12,000円分 1.2万円 1.2万 ポイ活 ポイント 還元 円分 えぽす えぽすかーど                epos      " data-amount="12000" href="/poinavia/preview-20261208/offer/epos-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/epos-hapitas.svg" alt="エポスカードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">エポスカード</strong>
 <span class="offer-amt">12,000円分</span>
 <span class="offer-cond">新規カード発行完了。初めてエポスカードに申込む人のみ。ご紹介番号入力は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/mizuho-deposit-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" data-search="みずほ銀行口座開設「10万円以上入金」 mizuho-deposit-hapitas ハピタス hapitas ハピタス 口座開設 口座開設 口座 こうざ 11,500円分 11500 11,500 11,500円分 1.15万円 1.15万 ポイ活 ポイント 還元 円分 みずほ こうざ ぎんこう みずほぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座           mizuho         " data-amount="11500" href="/poinavia/preview-20261208/offer/mizuho-deposit-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mizuho-deposit-hapitas.svg" alt="みずほ銀行口座開設「10万円以上入金」のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">みずほ銀行口座開設「10万円以上入金」</strong>
 <span class="offer-amt">11,500円分</span>
 <span class="offer-cond">新規口座開設＋10万円以上入金完了。初めてみずほ銀行を利用し、WEB申込み後30日以内に口座開設完了、口座開設日から20日以内にみずほダイレクト初回登録完了。入金判定日などの細かい条件は公式案件ページで確認。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/rakuten-card/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="楽天カード rakuten-card ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 10,600円分 10600 10,600 10,600円分 1.06万円 1.06万 ポイ活 ポイント 還元 円分 らくてん らくてんかーど          rakuten らくてん            " data-amount="10600" href="/poinavia/preview-20261208/offer/rakuten-card/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-card.svg" alt="楽天カードのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天カード</strong>
 <span class="offer-amt">10,600円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/cosmo-opus-hapitas/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="コスモ・ザ・カード・オーパス（mastercard） cosmo-opus-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 8,800円分 8800 8,800 8,800円分 0.88万円 0.88万 ポイ活 ポイント 還元 円分                    cosmo こすも オーパス    " data-amount="8800" href="/poinavia/preview-20261208/offer/cosmo-opus-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/cosmo-opus-hapitas.svg" alt="コスモ・ザ・カード・オーパス（Mastercard）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">コスモ・ザ・カード・オーパス（Mastercard）</strong>
 <span class="offer-amt">8,800円分</span>
 <span class="offer-cond">新規カード発行（Mastercardブランド）＋累計15L以上の給油。初めての申込みのみ。申込は2026年12月1日〜12月31日、給油は2027年1月31日まで</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/mizuho-bank-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" data-search="みずほ銀行 口座開設 mizuho-bank-hapitas ハピタス hapitas ハピタス 口座開設 口座開設 口座 こうざ 8,000円分 8000 8,000 8,000円分 0.8万円 0.8万 ポイ活 ポイント 還元 円分 みずほ こうざ ぎんこう みずほぎんこう こうざぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座           mizuho         " data-amount="8000" href="/poinavia/preview-20261208/offer/mizuho-bank-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/mizuho-bank-hapitas.svg" alt="みずほ銀行 口座開設のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">みずほ銀行 口座開設</strong>
 <span class="offer-amt">8,000円分</span>
 <span class="offer-cond">WEBでの新規口座開設完了＋口座開設日から20日以内にみずほダイレクト初回登録完了。初めてみずほ銀行を利用し、クリックから30日以内に口座開設完了。口座開設だけでは対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/idemitsu-card-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="hapitas" data-search="出光カード apollostation card idemitsu-card-hapitas ハピタス hapitas ハピタス クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 6,000円分 6000 6,000 6,000円分 0.6万円 0.6万 ポイ活 ポイント 還元 円分 いでみつ いでみつかーど                      " data-amount="6000" href="/poinavia/preview-20261208/offer/idemitsu-card-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/idemitsu-card-hapitas.svg" alt="出光カード apollostation cardのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">出光カード apollostation card</strong>
 <span class="offer-amt">6,000円分</span>
 <span class="offer-cond">新規カード発行＋カード利用完了。申込みが初めてで、入会月の翌月末までに合計5,000円（税込）以上のカード利用完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/povo-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="hapitas" data-search="povo2.0 povo-hapitas ハピタス hapitas ハピタス 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 3,300円分 3300 3,300 3,300円分 0.33万円 0.33万 ポイ活 ポイント 還元 円分 ぽゔぉ ぽぼ                       " data-amount="3300" href="/poinavia/preview-20261208/offer/povo-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/povo-hapitas.svg" alt="povo2.0のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">povo2.0</strong>
 <span class="offer-amt">3,300円分</span>
 <span class="offer-cond">povo2.0新規申込みのeSIM有効化＋有効化当日を含む3日以内のトッピング購入完了。SIMタイプはeSIM必須、キャンペーンコード入力必須（コードは公式案件ページで確認）。過去に申込み済みの人・物理SIMは対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/disney-plus-hapitas/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" data-search="disney+（ディズニープラス）月額 disney-plus-hapitas ハピタス hapitas ハピタス 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 2,600円分 2600 2,600 2,600円分 0.26万円 0.26万 ポイ活 ポイント 還元 円分 でぃずにー でぃずに                       " data-amount="2600" href="/poinavia/preview-20261208/offer/disney-plus-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/disney-plus-hapitas.svg" alt="Disney+（ディズニープラス）月額のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">Disney+（ディズニープラス）月額</strong>
 <span class="offer-amt">2,600円分</span>
 <span class="offer-cond">新規有料会員登録完了（入金確認必須）。Disney+利用が初めてで、月額のスタンダード／プレミアムのみ対象、dアカウント以外からの登録のみ対象。年額・アプリ・dアカウント申込は対象外。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/sbi-shinsei/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="bank" data-offer-service="hapitas" data-search="sbi新生銀行 sbi-shinsei ハピタス hapitas ハピタス 口座開設 口座開設 口座 こうざ 2,500円分 2500 2,500 2,500円分 0.25万円 0.25万 ポイ活 ポイント 還元 円分 えすびーあい ぎんこう えすびーあいぎんこう ぎんこうぎんこう  銀行 ぎんこう bank 銀行口座                    " data-amount="2500" href="/poinavia/preview-20261208/offer/sbi-shinsei/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">口座開設</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/sbi-shinsei.svg" alt="SBI新生銀行のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">SBI新生銀行</strong>
 <span class="offer-amt">2,500円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/unext/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" data-search="u-next unext ハピタス hapitas ハピタス 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 2,000円分 2000 2,000 2,000円分 0.2万円 0.2万 ポイ活 ポイント 還元 円分 ゆーねくすと ゆねくすと                       " data-amount="2000" href="/poinavia/preview-20261208/offer/unext/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/unext.svg" alt="U-NEXTのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">U-NEXT</strong>
 <span class="offer-amt">2,000円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/unext-mobile/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" data-search="u-next mobile unext-mobile ハピタス hapitas ハピタス 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 1,550円分 1550 1,550 1,550円分 0.155万円 0.155万 ポイ活 ポイント 還元 円分 ゆーねくすと ゆねくすと                       " data-amount="1550" href="/poinavia/preview-20261208/offer/unext-mobile/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/unext-mobile.svg" alt="U-NEXT MOBILEのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">U-NEXT MOBILE</strong>
 <span class="offer-amt">1,550円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/audible/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="new" data-offer-service="hapitas" data-search="audible（オーディブル） audible ハピタス hapitas ハピタス 新着 新着 1,000円分 1000 1,000 1,000円分 0.1万円 0.1万 ポイ活 ポイント 還元 円分 おーでぃぶる おでぃぶる                       " data-amount="1000" href="/poinavia/preview-20261208/offer/audible/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">新着</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/audible.svg" alt="Audible（オーディブル）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">Audible（オーディブル）</strong>
 <span class="offer-amt">1,000円分</span>
 <span class="offer-cond">新規登録＋7日以内に再生完了。初めてAudibleを利用する方限定。2026年12月23日まで</span>
-<span class="offer-meta">確認日：2026年12月5日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/dmmtv-hapitas/">
+<span class="offer-meta">確認日：2026年12月5日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" data-search="dmm tv dmmtv-hapitas ハピタス hapitas ハピタス 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 605円分 605 605 605円分 0.0605万円 0.0605万 ポイ活 ポイント 還元 円分 でぃーえむえむ                       " data-amount="605" href="/poinavia/preview-20261208/offer/dmmtv-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dmmtv-hapitas.svg" alt="DMM TVのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">DMM TV</strong>
 <span class="offer-amt">605円分</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" href="/poinavia/preview-20261208/offer/rakuten-ichiba-hapitas/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="video" data-offer-service="hapitas" data-search="楽天市場 rakuten-ichiba-hapitas ハピタス hapitas ハピタス 動画・無料登録 動画 無料登録 動画配信 無料 サブスク どうが むりょう はいしん 1%還元 0 0 0円分  ポイ活 ポイント 還元 円分 らくてん         買い物 かいもの ショッピング 市場  rakuten らくてん            " data-amount="0" href="/poinavia/preview-20261208/offer/rakuten-ichiba-hapitas/">
 <span class="offer-top"><span class="offer-site">ハピタスの内部案件</span><span class="offer-cat">動画・無料登録</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/rakuten-ichiba-hapitas.svg" alt="楽天市場のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">楽天市場</strong>
 <span class="offer-amt">1%還元</span>
 <span class="offer-cond">条件は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="pointtown" href="/poinavia/preview-20261208/offer/au-hikari-pointtown/">
+<span class="offer-meta">確認日：2026年12月6日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="pointtown" data-search="auひかり au-hikari-pointtown ポイントタウン pointtown ポイントタウン 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 48,000円分 48000 48,000 48,000円分 4.8万円 4.8万 ポイ活 ポイント 還元 円分 えーゆー     光回線 ひかりかいせん ひかり 光                  " data-amount="48000" href="/poinavia/preview-20261208/offer/au-hikari-pointtown/">
 <span class="offer-top"><span class="offer-site">ポイントタウンの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/au-hikari-pointtown.svg" alt="auひかりのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">auひかり</strong>
 <span class="offer-amt">48,000円分</span>
 <span class="offer-cond">auひかりに新規お申し込みし、半年以内に開通。お申込みは1人1回まで。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="pointtown" href="/poinavia/preview-20261208/offer/docomo-hikari-pointtown/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="line" data-offer-service="pointtown" data-search="ドコモ光（gmoとくとくbb） docomo-hikari-pointtown ポイントタウン pointtown ポイントタウン 通信・回線 通信 回線 スマホ 携帯 つうしん かいせん 38,000円分 38000 38,000 38,000円分 3.8万円 3.8万 ポイ活 ポイント 還元 円分      光回線 ひかりかいせん ひかり 光               docomo どこも   " data-amount="38000" href="/poinavia/preview-20261208/offer/docomo-hikari-pointtown/">
 <span class="offer-top"><span class="offer-site">ポイントタウンの内部案件</span><span class="offer-cat">通信・回線</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/docomo-hikari-pointtown.svg" alt="ドコモ光（GMOとくとくBB）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">ドコモ光（GMOとくとくBB）</strong>
 <span class="offer-amt">38,000円分</span>
 <span class="offer-cond">新規申し込み完了後の開通完了。期限は公式案件ページで確認</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="pointtown" href="/poinavia/preview-20261208/offer/dcard-gold-pointtown/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="card" data-offer-service="pointtown" data-search="dカード gold dcard-gold-pointtown ポイントタウン pointtown ポイントタウン クレジットカード クレジットカード カード クレカ くれか カード発行 credit card 28,000円分 28000 28,000 28,000円分 2.8万円 2.8万 ポイ活 ポイント 還元 円分 でぃーかーど でぃーかーどかーど              gold ごーるど        " data-amount="28000" href="/poinavia/preview-20261208/offer/dcard-gold-pointtown/">
 <span class="offer-top"><span class="offer-site">ポイントタウンの内部案件</span><span class="offer-cat">クレジットカード</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/dcard-gold-pointtown.svg" alt="dカード GOLDのイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">dカード GOLD</strong>
 <span class="offer-amt">28,000円分</span>
 <span class="offer-cond">新規カード発行完了。初めてdカード GOLDに申込む人が対象で、申込みから45日以内に本人確認を含む入会手続き完了。2026年12月31日までポイントアップ（期限は第三者確認、金額・条件は公式案件ページで確認）</span>
-<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="ecnavi" href="/poinavia/preview-20261208/offer/asset-consult-ecnavi/">
+<span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a><a class="offer-card" data-offer-cat="fx" data-offer-service="ecnavi" data-search="資産運用のオンライン相談（アドバイザーナビ） asset-consult-ecnavi ecナビ ecnavi ecナビ  投資 資産運用 とうし 10,000円分 10000 10,000 10,000円分 1万円 1万 ポイ活 ポイント 還元 円分 しさんうんよう そうだん       面談 めんだん 相談 そうだん                あどばいざーなび" data-amount="10000" href="/poinavia/preview-20261208/offer/asset-consult-ecnavi/">
 <span class="offer-top"><span class="offer-site">ECナビの内部案件</span><span class="offer-cat">FX・投資・相談</span></span>
 <span class="offer-logo"><img src="/poinavia/preview-20261208/offer-images/asset-consult-ecnavi.svg" alt="資産運用のオンライン相談（アドバイザーナビ）のイメージ画像" width="800" height="450" loading="lazy"></span>
 <strong class="offer-title">資産運用のオンライン相談（アドバイザーナビ）</strong>
 <span class="offer-amt">10,000円分</span>
 <span class="offer-cond">本人名義の金融資産合計3,000万円以上かつ預貯金1,000万円以上、40歳以上70歳未満が対象。コンサルタントとの無料カウンセリング（zoom面談30分・カメラオン）実施。初めての利用、1世帯1回。WEB申込みから3日以内に面談設定し申込み後30日以内に面談完了。期限は公式案件ページで確認</span>
 <span class="offer-meta">確認日：2026年12月8日　詳細へ →</span></a></div>
+<div class="search-empty is-hidden" id="search-empty"><p>見つかりませんでした。案件名、サービス名、種類、金額で探してみてください。人気の内部案件はこちらです。</p><div class="empty-links"><a href="/poinavia/preview-20261208/offer/dcard-gold-warau/">ワラウ dカード GOLD 28,000円分</a><a href="/poinavia/preview-20261208/offer/property-agent-1000-moppy/">モッピー 不動産投資WEB面談 100,000円分</a><a href="/poinavia/preview-20261208/offer/au-hikari-pointtown/">ポイントタウン auひかり 48,000円分</a><a href="#services">全18サービスを見る</a></div></div>
 <p style="margin:0;color:var(--muted);font-size:12px">金額・条件は2026年12月6日ほか各確認日に公式案件ページ・公式記録で確認した分です。期限が書かれていない案件は個別ページで「未確認」と分けています。</p></div></section>
 <section class="block" id="ranking"><div class="container"><div class="section-head"><h2>まず見るランキング</h2><p>軸を切り替えて比べられます。条件は詳細で確認してください。</p></div>
 <div class="tab-bar" role="tablist" aria-label="ランキングの軸"><button type="button" class="tab-btn is-active" data-rank-tab="benefit" role="tab" aria-selected="true">特典順</button><button type="button" class="tab-btn" data-rank-tab="deadline" role="tab" aria-selected="false">締切順</button><button type="button" class="tab-btn" data-rank-tab="beginner" role="tab" aria-selected="false">初心者向け</button></div>
@@ -946,50 +962,50 @@ footer{padding:16px 0 12px}
 <li><time datetime="2026-12-31">12月31日</time><span><a href="/poinavia/service/hapitas/">ハピタス</a><small>12月紹介キャンペーン</small></span><span class="days-badge" data-days="2026-12-31"></span></li>
 <li><time datetime="2027-01-31">1月31日</time><span><a href="/poinavia/service/warau/">ワラウ</a><small>紹介キャンペーン終了</small></span><span class="days-badge" data-days="2027-01-31"></span></li></ol></div></section>
 <section class="block" id="services"><div class="container"><div class="section-head"><h2>全18サービス</h2><p class="result-count" id="result-count">18件中 8件を表示中</p></div>
-<section class="filter-bar" aria-label="検索と絞り込み"><div class="search-controls"><label class="search-box"><span class="sr-only">キーワード検索</span><input id="search" type="search" placeholder="サービス名・コードで検索" aria-label="サービス名・コードで検索"></label>
+<section class="filter-bar" aria-label="検索と絞り込み"><div class="search-controls"><label class="search-box"><span class="sr-only">キーワード検索</span><input id="search" type="search" placeholder="案件名・サービス名・金額で検索" aria-label="案件名・サービス名・金額で検索"></label>
 <div class="filter-actions" role="group" aria-label="並び替え"><button type="button" class="filter-btn is-active" data-sort="all">おすすめ順</button><button type="button" class="filter-btn" data-sort="rating">特典順</button><button type="button" class="filter-btn" data-sort="newest">確認日順</button></div></div>
 <div class="tag-list" role="group" aria-label="ジャンルで絞り込み"><button type="button" class="tag-chip is-selected" data-tag="all">#すべて</button><button type="button" class="tag-chip" data-tag="point">#ポイントサイト</button><button type="button" class="tag-chip" data-tag="sns">#SNS・動画</button><button type="button" class="tag-chip" data-tag="app">#アプリ・その他</button><button type="button" class="tag-chip" data-tag="payment">#決済・通信</button></div></section>
-<div class="service-grid" id="service-grid"><article class="media-card service-card" data-genre="point" data-search="freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb" data-amount="1430" data-verified="2026-11-24">
+<div class="service-grid" id="service-grid"><article class="media-card service-card" data-genre="point" data-search="freecash freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb ふりーきゃっしゅ free cash 1430 1,430 1,430円分 0.143万円 0.143万 ポイ活 ポイント 還元" data-amount="1430" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-freecash.png" alt="Freecashのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span></div>
-    <div class="card-body"><h3 class="card-title">Freecash</h3><p class="benefit">1,430円分＋毎日のルーレットで無条件ボーナス</p><p class="card-text">スマホで簡単に始められる／ログインするだけでもらえる報酬あり</p><div class="code-line"><span>紹介コード</span><strong>3BQLXB</strong><button type="button" data-copy="3BQLXB">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/freecash/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ワラウ ポイントサイト 2,500円分 bes7" data-amount="2500" data-verified="2026-12-03">
+    <div class="card-body"><h3 class="card-title">Freecash</h3><p class="benefit">1,430円分＋毎日のルーレットで無条件ボーナス</p><p class="card-text">スマホで簡単に始められる／ログインするだけでもらえる報酬あり</p><div class="code-line"><span>紹介コード</span><strong>3BQLXB</strong><button type="button" data-copy="3BQLXB">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/freecash/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ワラウ warau ポイントサイト 2,500円分 bes7 わらう 2500 2,500 2,500円分 0.25万円 0.25万 ポイ活 ポイント 還元" data-amount="2500" data-verified="2026-12-03">
     <div class="card-thumb"><img src="/poinavia/assets/logo-warau.png" alt="ワラウのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span><span class="days-left" data-days="2027-01-31"></span></div>
-    <div class="card-body"><h3 class="card-title">ワラウ</h3><p class="benefit">2,500円分</p><p class="card-text">1ポイント＝1円で分かりやすい／300ポイントから交換</p><div class="code-line"><span>紹介コード</span><strong>bEs7</strong><button type="button" data-copy="bEs7">コピー</button></div><p class="meta">期限：キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/warau/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="モッピー ポイントサイト 7,000円分 7xaga123" data-amount="7000" data-verified="2026-12-03">
+    <div class="card-body"><h3 class="card-title">ワラウ</h3><p class="benefit">2,500円分</p><p class="card-text">1ポイント＝1円で分かりやすい／300ポイントから交換</p><div class="code-line"><span>紹介コード</span><strong>bEs7</strong><button type="button" data-copy="bEs7">コピー</button></div><p class="meta">期限：キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/warau/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="モッピー moppy ポイントサイト 7,000円分 7xaga123 もっぴー もっぴ mopi 7000 7,000 7,000円分 0.7万円 0.7万 ポイ活 ポイント 還元" data-amount="7000" data-verified="2026-12-03">
     <div class="card-thumb"><img src="/poinavia/assets/logo-moppy.png" alt="モッピーのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span><span class="days-left" data-days="2026-12-31"></span></div>
-    <div class="card-body"><h3 class="card-title">モッピー</h3><p class="benefit">7,000円分</p><p class="card-text">登録＋対象広告利用の条件達成で特典</p><div class="code-line"><span>紹介コード</span><strong>7xaGA123</strong><button type="button" data-copy="7xaGA123">コピー</button></div><p class="meta">期限：12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/moppy/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ハピタス ポイントサイト 2,300円分 inxahv" data-amount="2300" data-verified="2026-12-03">
+    <div class="card-body"><h3 class="card-title">モッピー</h3><p class="benefit">7,000円分</p><p class="card-text">登録＋対象広告利用の条件達成で特典</p><div class="code-line"><span>紹介コード</span><strong>7xaGA123</strong><button type="button" data-copy="7xaGA123">コピー</button></div><p class="meta">期限：12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/moppy/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ハピタス hapitas ポイントサイト 2,300円分 inxahv はぴたす 2300 2,300 2,300円分 0.23万円 0.23万 ポイ活 ポイント 還元" data-amount="2300" data-verified="2026-12-03">
     <div class="card-thumb"><img src="/poinavia/assets/logo-hapitas.png" alt="ハピタスのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span><span class="days-left" data-days="2026-12-31"></span></div>
-    <div class="card-body"><h3 class="card-title">ハピタス</h3><p class="benefit">2,300円分</p><p class="card-text">1ポイント＝1円／登録・利用は無料</p><div class="code-line"><span>紹介コード</span><strong>INXAHV</strong><button type="button" data-copy="INXAHV">コピー</button></div><p class="meta">期限：12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/hapitas/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ポイントタウン ポイントサイト ミッション達成で2,000円分 jyvxibyalfx2p" data-amount="2000" data-verified="2026-11-29">
+    <div class="card-body"><h3 class="card-title">ハピタス</h3><p class="benefit">2,300円分</p><p class="card-text">1ポイント＝1円／登録・利用は無料</p><div class="code-line"><span>紹介コード</span><strong>INXAHV</strong><button type="button" data-copy="INXAHV">コピー</button></div><p class="meta">期限：12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）<br>確認日：2026年12月3日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/hapitas/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ポイントタウン pointtown ポイントサイト ミッション達成で2,000円分 jyvxibyalfx2p ぽいんとたうん ぽいたうん point town 2000 2,000 2,000円分 0.2万円 0.2万 ポイ活 ポイント 還元" data-amount="2000" data-verified="2026-11-29">
     <div class="card-thumb"><img src="/poinavia/assets/logo-pointtown.png" alt="ポイントタウンのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span></div>
-    <div class="card-body"><h3 class="card-title">ポイントタウン</h3><p class="benefit">ミッション達成で2,000円分</p><p class="card-text">1ポイント＝1円／ミッション達成で特典</p><div class="code-line"><span>紹介コード</span><strong>jYVXibYALfx2P</strong><button type="button" data-copy="jYVXibYALfx2P">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/pointtown/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="げん玉 ポイントサイト 入会で1,000円分＋ミッションクリアで5,000円分 4djvrxd2" data-amount="6000" data-verified="2026-11-29">
+    <div class="card-body"><h3 class="card-title">ポイントタウン</h3><p class="benefit">ミッション達成で2,000円分</p><p class="card-text">1ポイント＝1円／ミッション達成で特典</p><div class="code-line"><span>紹介コード</span><strong>jYVXibYALfx2P</strong><button type="button" data-copy="jYVXibYALfx2P">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/pointtown/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="げん玉 gendama ポイントサイト 入会で1,000円分＋ミッションクリアで5,000円分 4djvrxd2 げんだま 6000 6,000 6,000円分 0.6万円 0.6万 ポイ活 ポイント 還元" data-amount="6000" data-verified="2026-11-29">
     <div class="card-thumb"><img src="/poinavia/assets/logo-gendama.png" alt="げん玉のロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span></div>
-    <div class="card-body"><h3 class="card-title">げん玉</h3><p class="benefit">入会で1,000円分＋ミッションクリアで5,000円分</p><p class="card-text">入会で即時特典／ミッションは登録後30日以内</p><div class="code-line"><span>紹介コード</span><strong>4djvrxd2</strong><button type="button" data-copy="4djvrxd2">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/gendama/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ecナビ ポイントサイト 本人認証で1,500ポイント（150円分） 4o3cz" data-amount="150" data-verified="2026-11-29">
+    <div class="card-body"><h3 class="card-title">げん玉</h3><p class="benefit">入会で1,000円分＋ミッションクリアで5,000円分</p><p class="card-text">入会で即時特典／ミッションは登録後30日以内</p><div class="code-line"><span>紹介コード</span><strong>4djvrxd2</strong><button type="button" data-copy="4djvrxd2">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/gendama/">詳細へ</a></div></article><article class="media-card service-card" data-genre="point" data-search="ecナビ ecnavi ポイントサイト 本人認証で1,500ポイント（150円分） 4o3cz いーしーなび えくなび ec navi 150 150 150円分 0.015万円 0.015万 ポイ活 ポイント 還元" data-amount="150" data-verified="2026-11-29">
     <div class="card-thumb"><img src="/poinavia/assets/logo-ecnavi.png" alt="ECナビのロゴ" loading="lazy"><span class="card-badge">ポイントサイト</span></div>
-    <div class="card-body"><h3 class="card-title">ECナビ</h3><p class="benefit">本人認証で1,500ポイント（150円分）</p><p class="card-text">紹介経由の登録＋90日以内の本人認証</p><div class="code-line"><span>紹介コード</span><strong>4o3cz</strong><button type="button" data-copy="4o3cz">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/ecnavi/">詳細へ</a></div></article><article class="media-card service-card" data-genre="sns" data-search="tiktok sns・動画 6,000円分 284097117" data-amount="6000" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">ECナビ</h3><p class="benefit">本人認証で1,500ポイント（150円分）</p><p class="card-text">紹介経由の登録＋90日以内の本人認証</p><div class="code-line"><span>紹介コード</span><strong>4o3cz</strong><button type="button" data-copy="4o3cz">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/ecnavi/">詳細へ</a></div></article><article class="media-card service-card" data-genre="sns" data-search="tiktok tiktok sns・動画 6,000円分 284097117 てぃっくとっく tik tok どうが 動画 6000 6,000 6,000円分 0.6万円 0.6万 ポイ活 ポイント 還元" data-amount="6000" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-tiktok.jpg" alt="TikTokのロゴ" loading="lazy"><span class="card-badge">SNS・動画</span></div>
-    <div class="card-body"><h3 class="card-title">TikTok</h3><p class="benefit">6,000円分</p><p class="card-text">新規登録＋条件達成／招待URLを直接開く</p><div class="code-line"><span>紹介コード</span><strong>284097117</strong><button type="button" data-copy="284097117">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/tiktok/">詳細へ</a></div></article><article class="media-card service-card" data-genre="sns" data-search="tiktok lite sns・動画 1,400円分 890270647" data-amount="1400" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">TikTok</h3><p class="benefit">6,000円分</p><p class="card-text">新規登録＋条件達成／招待URLを直接開く</p><div class="code-line"><span>紹介コード</span><strong>284097117</strong><button type="button" data-copy="284097117">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/tiktok/">詳細へ</a></div></article><article class="media-card service-card" data-genre="sns" data-search="tiktok lite tiktok-lite sns・動画 1,400円分 890270647 てぃっくとっくらいと lite どうが 動画 1400 1,400 1,400円分 0.14万円 0.14万 ポイ活 ポイント 還元" data-amount="1400" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-tiktok-lite.jpg" alt="TikTok Liteのロゴ" loading="lazy"><span class="card-badge">SNS・動画</span></div>
-    <div class="card-body"><h3 class="card-title">TikTok Lite</h3><p class="benefit">1,400円分</p><p class="card-text">新規登録で報酬獲得チャンス／本家と両方登録可</p><div class="code-line"><span>紹介コード</span><strong>890270647</strong><button type="button" data-copy="890270647">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/tiktok-lite/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="ぶたまる アプリ・その他 500ポイント（50円分） jutn9fh" data-amount="50" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">TikTok Lite</h3><p class="benefit">1,400円分</p><p class="card-text">新規登録で報酬獲得チャンス／本家と両方登録可</p><div class="code-line"><span>紹介コード</span><strong>890270647</strong><button type="button" data-copy="890270647">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/tiktok-lite/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="ぶたまる butamaru アプリ・その他 500ポイント（50円分） jutn9fh ぶたまる 50 50 50円分 0.005万円 0.005万 ポイ活 ポイント 還元" data-amount="50" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-butamaru.webp" alt="ぶたまるのロゴ" loading="lazy"><span class="card-badge">アプリ・その他</span></div>
-    <div class="card-body"><h3 class="card-title">ぶたまる</h3><p class="benefit">500ポイント（50円分）</p><p class="card-text">タップと短いCM視聴／歩かなくてもできる</p><div class="code-line"><span>紹介コード</span><strong>JUTN9FH</strong><button type="button" data-copy="JUTN9FH">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/butamaru/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="dipsファーム アプリ・その他 水1,000g＋高級肥料10個（meapoi入力）＋高級肥料5個（友達コード入力） meapoi＋9rnr7n" data-amount="0" data-verified="2026-11-29">
+    <div class="card-body"><h3 class="card-title">ぶたまる</h3><p class="benefit">500ポイント（50円分）</p><p class="card-text">タップと短いCM視聴／歩かなくてもできる</p><div class="code-line"><span>紹介コード</span><strong>JUTN9FH</strong><button type="button" data-copy="JUTN9FH">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/butamaru/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="dipsファーム dips アプリ・その他 水1,000g＋高級肥料10個（meapoi入力）＋高級肥料5個（友達コード入力） meapoi＋9rnr7n でぃっぷす でぃっぷすふぁーむ dips farm 0 0 0円分  ポイ活 ポイント 還元" data-amount="0" data-verified="2026-11-29">
     <div class="card-thumb"><img src="/poinavia/assets/logo-dips.jpg" alt="dipsファームのロゴ" loading="lazy"><span class="card-badge">アプリ・その他</span></div>
-    <div class="card-body"><h3 class="card-title">dipsファーム</h3><p class="benefit">水1,000g＋高級肥料10個（MEAPOI入力）＋高級肥料5個（友達コード入力）</p><p class="card-text">作物を育てる無料ゲーム／コード2つは入力欄が別で両方入力可</p><div class="code-line"><span>インフルエンサーコード</span><strong>MEAPOI</strong><button type="button" data-copy="MEAPOI">コピー</button></div><div class="code-line"><span>友達コード</span><strong>9RNR7N</strong><button type="button" data-copy="9RNR7N">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/dips/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="オリくじ アプリ・その他 500円分 az3poy" data-amount="500" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">dipsファーム</h3><p class="benefit">水1,000g＋高級肥料10個（MEAPOI入力）＋高級肥料5個（友達コード入力）</p><p class="card-text">作物を育てる無料ゲーム／コード2つは入力欄が別で両方入力可</p><div class="code-line"><span>インフルエンサーコード</span><strong>MEAPOI</strong><button type="button" data-copy="MEAPOI">コピー</button></div><div class="code-line"><span>友達コード</span><strong>9RNR7N</strong><button type="button" data-copy="9RNR7N">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月29日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/dips/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="オリくじ orikuji アプリ・その他 500円分 az3poy おりくじ 500 500 500円分 0.05万円 0.05万 ポイ活 ポイント 還元" data-amount="500" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-orikuji.png" alt="オリくじのロゴ" loading="lazy"><span class="card-badge">アプリ・その他</span></div>
-    <div class="card-body"><h3 class="card-title">オリくじ</h3><p class="benefit">500円分</p><p class="card-text">新規登録後24時間以内にコード入力</p><div class="code-line"><span>紹介コード</span><strong>AZ3pOY</strong><button type="button" data-copy="AZ3pOY">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/orikuji/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="ポケカツ アプリ・その他 初回チャージ90%off＋初回課金で500コイン＋line友だち追加で300コイン 2bgz325p" data-amount="0" data-verified="2026-11-23">
+    <div class="card-body"><h3 class="card-title">オリくじ</h3><p class="benefit">500円分</p><p class="card-text">新規登録後24時間以内にコード入力</p><div class="code-line"><span>紹介コード</span><strong>AZ3pOY</strong><button type="button" data-copy="AZ3pOY">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/orikuji/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="ポケカツ pokekatsu アプリ・その他 初回チャージ90%off＋初回課金で500コイン＋line友だち追加で300コイン 2bgz325p ぽけかつ 0 0 0円分  ポイ活 ポイント 還元" data-amount="0" data-verified="2026-11-23">
     <div class="card-thumb"><img src="/poinavia/assets/logo-pokekatsu.png" alt="ポケカツのロゴ" loading="lazy"><span class="card-badge">アプリ・その他</span></div>
-    <div class="card-body"><h3 class="card-title">ポケカツ</h3><p class="benefit">初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン</p><p class="card-text">登録は無料／初回特典が3要素</p><div class="code-line"><span>紹介コード</span><strong>2BGZ325P</strong><button type="button" data-copy="2BGZ325P">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月23日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/pokekatsu/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="サンポ アプリ・その他 4,000ポイント（約36円分） gtkz6e" data-amount="36" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">ポケカツ</h3><p class="benefit">初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン</p><p class="card-text">登録は無料／初回特典が3要素</p><div class="code-line"><span>紹介コード</span><strong>2BGZ325P</strong><button type="button" data-copy="2BGZ325P">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月23日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/pokekatsu/">詳細へ</a></div></article><article class="media-card service-card" data-genre="app" data-search="サンポ sampo アプリ・その他 4,000ポイント（約36円分） gtkz6e さんぽ sanpo 36 36 36円分 0.0036万円 0.0036万 ポイ活 ポイント 還元" data-amount="36" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-sampo.png" alt="サンポのロゴ" loading="lazy"><span class="card-badge">アプリ・その他</span></div>
-    <div class="card-body"><h3 class="card-title">サンポ</h3><p class="benefit">4,000ポイント（約36円分）</p><p class="card-text">歩くだけで貯まる無料アプリ／1,000歩ごとに宝箱</p><div class="code-line"><span>紹介コード</span><strong>GTKZ6E</strong><button type="button" data-copy="GTKZ6E">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/sampo/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="楽天モバイル 決済・銀行・通信・フリマ 13,000円分（乗り換え）／12,000円分（乗り換え以外） リンク型" data-amount="13000" data-verified="2026-11-28">
+    <div class="card-body"><h3 class="card-title">サンポ</h3><p class="benefit">4,000ポイント（約36円分）</p><p class="card-text">歩くだけで貯まる無料アプリ／1,000歩ごとに宝箱</p><div class="code-line"><span>紹介コード</span><strong>GTKZ6E</strong><button type="button" data-copy="GTKZ6E">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/sampo/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="楽天モバイル rakuten-mobile 決済・銀行・通信・フリマ 13,000円分（乗り換え）／12,000円分（乗り換え以外） リンク型 らくてんもばいる らくてん rakuten mobile rakuten つうしん 通信 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元" data-amount="13000" data-verified="2026-11-28">
     <div class="card-thumb"><img src="/poinavia/assets/tiles/s01-tile-rakuten-mobile.jpg" alt="楽天モバイルのロゴ" loading="lazy"><span class="card-badge">決済・銀行・通信・フリマ</span></div>
-    <div class="card-body"><h3 class="card-title">楽天モバイル</h3><p class="benefit">13,000円分（乗り換え）／12,000円分（乗り換え以外）</p><p class="card-text">紹介リンクから申し込み／コード入力なし</p><div class="code-line"><span>紹介リンク型</span><strong>コードなし</strong></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/rakuten-mobile/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="paypay 決済・銀行・通信・フリマ 300円分 02-49xlfp8" data-amount="300" data-verified="2026-11-28">
+    <div class="card-body"><h3 class="card-title">楽天モバイル</h3><p class="benefit">13,000円分（乗り換え）／12,000円分（乗り換え以外）</p><p class="card-text">紹介リンクから申し込み／コード入力なし</p><div class="code-line"><span>紹介リンク型</span><strong>コードなし</strong></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/rakuten-mobile/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="paypay paypay 決済・銀行・通信・フリマ 300円分 02-49xlfp8 ぺいぺい pay pay 300 300 300円分 0.03万円 0.03万 ポイ活 ポイント 還元" data-amount="300" data-verified="2026-11-28">
     <div class="card-thumb"><img src="/poinavia/assets/logo-paypay.png" alt="PayPayのロゴ" loading="lazy"><span class="card-badge">決済・銀行・通信・フリマ</span></div>
-    <div class="card-body"><h3 class="card-title">PayPay</h3><p class="benefit">300円分</p><p class="card-text">コード入力＋1回1,000円以上の決済</p><div class="code-line"><span>紹介コード</span><strong>02-49XLFP8</strong><button type="button" data-copy="02-49XLFP8">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/paypay/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="エアウォレット 決済・銀行・通信・フリマ 300円分 6nzih9k" data-amount="300" data-verified="2026-11-24">
+    <div class="card-body"><h3 class="card-title">PayPay</h3><p class="benefit">300円分</p><p class="card-text">コード入力＋1回1,000円以上の決済</p><div class="code-line"><span>紹介コード</span><strong>02-49XLFP8</strong><button type="button" data-copy="02-49XLFP8">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/paypay/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="エアウォレット airwallet 決済・銀行・通信・フリマ 300円分 6nzih9k えあうぉれっと air wallet 300 300 300円分 0.03万円 0.03万 ポイ活 ポイント 還元" data-amount="300" data-verified="2026-11-24">
     <div class="card-thumb"><img src="/poinavia/assets/logo-coinplus.png" alt="エアウォレットのロゴ" loading="lazy"><span class="card-badge">決済・銀行・通信・フリマ</span><span class="days-left" data-days="2026-12-21"></span></div>
-    <div class="card-body"><h3 class="card-title">エアウォレット</h3><p class="benefit">300円分</p><p class="card-text">スマホで利用／リクルートID連携と本人確認</p><div class="code-line"><span>紹介コード</span><strong>6nzih9k</strong><button type="button" data-copy="6nzih9k">コピー</button></div><p class="meta">期限：新ラウンドは2026-12-21まで<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/airwallet/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="メルカリ 決済・銀行・通信・フリマ 500円分 hkrdnm" data-amount="500" data-verified="2026-11-28">
+    <div class="card-body"><h3 class="card-title">エアウォレット</h3><p class="benefit">300円分</p><p class="card-text">スマホで利用／リクルートID連携と本人確認</p><div class="code-line"><span>紹介コード</span><strong>6nzih9k</strong><button type="button" data-copy="6nzih9k">コピー</button></div><p class="meta">期限：新ラウンドは2026-12-21まで<br>確認日：2026年11月24日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/airwallet/">詳細へ</a></div></article><article class="media-card service-card" data-genre="payment" data-search="メルカリ mercari 決済・銀行・通信・フリマ 500円分 hkrdnm めるかり 500 500 500円分 0.05万円 0.05万 ポイ活 ポイント 還元" data-amount="500" data-verified="2026-11-28">
     <div class="card-thumb"><img src="/poinavia/assets/logo-mercari.png" alt="メルカリのロゴ" loading="lazy"><span class="card-badge">決済・銀行・通信・フリマ</span></div>
-    <div class="card-body"><h3 class="card-title">メルカリ</h3><p class="benefit">500円分</p><p class="card-text">アプリ登録時に招待コード入力</p><div class="code-line"><span>紹介コード</span><strong>HKRDNM</strong><button type="button" data-copy="HKRDNM">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/mercari/">詳細へ</a></div></article></div><p id="no-result" class="panel is-hidden">見つかりませんでした。サービス名か紹介コードで探してみてください。</p>
+    <div class="card-body"><h3 class="card-title">メルカリ</h3><p class="benefit">500円分</p><p class="card-text">アプリ登録時に招待コード入力</p><div class="code-line"><span>紹介コード</span><strong>HKRDNM</strong><button type="button" data-copy="HKRDNM">コピー</button></div><p class="meta">期限：期限の表示なし<br>確認日：2026年11月28日</p><a class="detail-link" href="https://mea-poikatsu.github.io/poinavia/service/mercari/">詳細へ</a></div></article></div><div id="no-result" class="panel is-hidden"><p style="margin:0">見つかりませんでした。案件名、サービス名、種類、金額で探してみてください。</p><div class="empty-links"><a href="/poinavia/preview-20261208/offer/dcard-gold-warau/">人気：dカード GOLD 28,000円分</a><a href="#offers">内部案件67件を見る</a><a href="#ranking">ランキングを見る</a></div></div>
 <div class="more-wrap"><button type="button" class="more-btn" id="more-btn" aria-expanded="false">残り10件を見る</button></div></div></section>
 <section class="block" id="compare"><div class="container"><details class="compare-details" id="compare-details"><summary><span>比較表を開く（全18件）</span><span class="chev">▼</span></summary><div class="compare-inner">
 <div class="tab-bar" role="group" aria-label="比較表のジャンル" style="margin-bottom:8px"><button type="button" class="tab-btn is-active" data-compare-tag="all">すべて</button><button type="button" class="tab-btn" data-compare-tag="point">ポイントサイト</button><button type="button" class="tab-btn" data-compare-tag="sns">SNS・動画</button><button type="button" class="tab-btn" data-compare-tag="app">アプリ・その他</button><button type="button" class="tab-btn" data-compare-tag="payment">決済・通信</button></div>
-<div class="table-wrap"><table><thead><tr><th>サービス</th><th>ジャンル</th><th>被紹介者特典</th><th>簡単さ</th><th>コード</th><th>期限</th><th>確認日</th></tr></thead><tbody><tr data-genre="point" data-search="freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb"><th><a href="https://mea-poikatsu.github.io/poinavia/service/freecash/">Freecash</a></th><td>ポイントサイト</td><td><strong>1,430円分＋毎日のルーレットで無条件ボーナス</strong></td><td>スマホで簡単に始められる／ログインするだけでもらえる報酬あり</td><td>3BQLXB</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="point" data-search="ワラウ ポイントサイト 2,500円分 bes7"><th><a href="https://mea-poikatsu.github.io/poinavia/service/warau/">ワラウ</a></th><td>ポイントサイト</td><td><strong>2,500円分</strong></td><td>1ポイント＝1円で分かりやすい／300ポイントから交換</td><td>bEs7</td><td>キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="モッピー ポイントサイト 7,000円分 7xaga123"><th><a href="https://mea-poikatsu.github.io/poinavia/service/moppy/">モッピー</a></th><td>ポイントサイト</td><td><strong>7,000円分</strong></td><td>登録＋対象広告利用の条件達成で特典</td><td>7xaGA123</td><td>12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ハピタス ポイントサイト 2,300円分 inxahv"><th><a href="https://mea-poikatsu.github.io/poinavia/service/hapitas/">ハピタス</a></th><td>ポイントサイト</td><td><strong>2,300円分</strong></td><td>1ポイント＝1円／登録・利用は無料</td><td>INXAHV</td><td>12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ポイントタウン ポイントサイト ミッション達成で2,000円分 jyvxibyalfx2p"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pointtown/">ポイントタウン</a></th><td>ポイントサイト</td><td><strong>ミッション達成で2,000円分</strong></td><td>1ポイント＝1円／ミッション達成で特典</td><td>jYVXibYALfx2P</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="げん玉 ポイントサイト 入会で1,000円分＋ミッションクリアで5,000円分 4djvrxd2"><th><a href="https://mea-poikatsu.github.io/poinavia/service/gendama/">げん玉</a></th><td>ポイントサイト</td><td><strong>入会で1,000円分＋ミッションクリアで5,000円分</strong></td><td>入会で即時特典／ミッションは登録後30日以内</td><td>4djvrxd2</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="ecナビ ポイントサイト 本人認証で1,500ポイント（150円分） 4o3cz"><th><a href="https://mea-poikatsu.github.io/poinavia/service/ecnavi/">ECナビ</a></th><td>ポイントサイト</td><td><strong>本人認証で1,500ポイント（150円分）</strong></td><td>紹介経由の登録＋90日以内の本人認証</td><td>4o3cz</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="sns" data-search="tiktok sns・動画 6,000円分 284097117"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok/">TikTok</a></th><td>SNS・動画</td><td><strong>6,000円分</strong></td><td>新規登録＋条件達成／招待URLを直接開く</td><td>284097117</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="sns" data-search="tiktok lite sns・動画 1,400円分 890270647"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok-lite/">TikTok Lite</a></th><td>SNS・動画</td><td><strong>1,400円分</strong></td><td>新規登録で報酬獲得チャンス／本家と両方登録可</td><td>890270647</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ぶたまる アプリ・その他 500ポイント（50円分） jutn9fh"><th><a href="https://mea-poikatsu.github.io/poinavia/service/butamaru/">ぶたまる</a></th><td>アプリ・その他</td><td><strong>500ポイント（50円分）</strong></td><td>タップと短いCM視聴／歩かなくてもできる</td><td>JUTN9FH</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="dipsファーム アプリ・その他 水1,000g＋高級肥料10個（meapoi入力）＋高級肥料5個（友達コード入力） meapoi＋9rnr7n"><th><a href="https://mea-poikatsu.github.io/poinavia/service/dips/">dipsファーム</a></th><td>アプリ・その他</td><td><strong>水1,000g＋高級肥料10個（MEAPOI入力）＋高級肥料5個（友達コード入力）</strong></td><td>作物を育てる無料ゲーム／コード2つは入力欄が別で両方入力可</td><td>MEAPOI＋9RNR7N</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="app" data-search="オリくじ アプリ・その他 500円分 az3poy"><th><a href="https://mea-poikatsu.github.io/poinavia/service/orikuji/">オリくじ</a></th><td>アプリ・その他</td><td><strong>500円分</strong></td><td>新規登録後24時間以内にコード入力</td><td>AZ3pOY</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ポケカツ アプリ・その他 初回チャージ90%off＋初回課金で500コイン＋line友だち追加で300コイン 2bgz325p"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pokekatsu/">ポケカツ</a></th><td>アプリ・その他</td><td><strong>初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン</strong></td><td>登録は無料／初回特典が3要素</td><td>2BGZ325P</td><td>期限の表示なし</td><td>2026年11月23日</td></tr><tr data-genre="app" data-search="サンポ アプリ・その他 4,000ポイント（約36円分） gtkz6e"><th><a href="https://mea-poikatsu.github.io/poinavia/service/sampo/">サンポ</a></th><td>アプリ・その他</td><td><strong>4,000ポイント（約36円分）</strong></td><td>歩くだけで貯まる無料アプリ／1,000歩ごとに宝箱</td><td>GTKZ6E</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="楽天モバイル 決済・銀行・通信・フリマ 13,000円分（乗り換え）／12,000円分（乗り換え以外） リンク型"><th><a href="https://mea-poikatsu.github.io/poinavia/service/rakuten-mobile/">楽天モバイル</a></th><td>決済・銀行・通信・フリマ</td><td><strong>13,000円分（乗り換え）／12,000円分（乗り換え以外）</strong></td><td>紹介リンクから申し込み／コード入力なし</td><td>リンク型</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="paypay 決済・銀行・通信・フリマ 300円分 02-49xlfp8"><th><a href="https://mea-poikatsu.github.io/poinavia/service/paypay/">PayPay</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>コード入力＋1回1,000円以上の決済</td><td>02-49XLFP8</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="エアウォレット 決済・銀行・通信・フリマ 300円分 6nzih9k"><th><a href="https://mea-poikatsu.github.io/poinavia/service/airwallet/">エアウォレット</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>スマホで利用／リクルートID連携と本人確認</td><td>6nzih9k</td><td>新ラウンドは2026-12-21まで</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="メルカリ 決済・銀行・通信・フリマ 500円分 hkrdnm"><th><a href="https://mea-poikatsu.github.io/poinavia/service/mercari/">メルカリ</a></th><td>決済・銀行・通信・フリマ</td><td><strong>500円分</strong></td><td>アプリ登録時に招待コード入力</td><td>HKRDNM</td><td>期限の表示なし</td><td>2026年11月28日</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>サービス</th><th>ジャンル</th><th>被紹介者特典</th><th>簡単さ</th><th>コード</th><th>期限</th><th>確認日</th></tr></thead><tbody><tr data-genre="point" data-search="freecash freecash ポイントサイト 1,430円分＋毎日のルーレットで無条件ボーナス 3bqlxb ふりーきゃっしゅ free cash 1430 1,430 1,430円分 0.143万円 0.143万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/freecash/">Freecash</a></th><td>ポイントサイト</td><td><strong>1,430円分＋毎日のルーレットで無条件ボーナス</strong></td><td>スマホで簡単に始められる／ログインするだけでもらえる報酬あり</td><td>3BQLXB</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="point" data-search="ワラウ warau ポイントサイト 2,500円分 bes7 わらう 2500 2,500 2,500円分 0.25万円 0.25万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/warau/">ワラウ</a></th><td>ポイントサイト</td><td><strong>2,500円分</strong></td><td>1ポイント＝1円で分かりやすい／300ポイントから交換</td><td>bEs7</td><td>キャンペーンは2027-01-31まで（個別条件は登録から60日以内に達成）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="モッピー moppy ポイントサイト 7,000円分 7xaga123 もっぴー もっぴ mopi 7000 7,000 7,000円分 0.7万円 0.7万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/moppy/">モッピー</a></th><td>ポイントサイト</td><td><strong>7,000円分</strong></td><td>登録＋対象広告利用の条件達成で特典</td><td>7xaGA123</td><td>12月友達紹介キャンペーンは2026-12-31まで（常時特典の達成期限は入会月の翌々月末まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ハピタス hapitas ポイントサイト 2,300円分 inxahv はぴたす 2300 2,300 2,300円分 0.23万円 0.23万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/hapitas/">ハピタス</a></th><td>ポイントサイト</td><td><strong>2,300円分</strong></td><td>1ポイント＝1円／登録・利用は無料</td><td>INXAHV</td><td>12月紹介キャンペーンは2026-12-31まで（有効判定期限は2027-01-31まで）</td><td>2026年12月3日</td></tr><tr data-genre="point" data-search="ポイントタウン pointtown ポイントサイト ミッション達成で2,000円分 jyvxibyalfx2p ぽいんとたうん ぽいたうん point town 2000 2,000 2,000円分 0.2万円 0.2万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pointtown/">ポイントタウン</a></th><td>ポイントサイト</td><td><strong>ミッション達成で2,000円分</strong></td><td>1ポイント＝1円／ミッション達成で特典</td><td>jYVXibYALfx2P</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="げん玉 gendama ポイントサイト 入会で1,000円分＋ミッションクリアで5,000円分 4djvrxd2 げんだま 6000 6,000 6,000円分 0.6万円 0.6万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/gendama/">げん玉</a></th><td>ポイントサイト</td><td><strong>入会で1,000円分＋ミッションクリアで5,000円分</strong></td><td>入会で即時特典／ミッションは登録後30日以内</td><td>4djvrxd2</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="point" data-search="ecナビ ecnavi ポイントサイト 本人認証で1,500ポイント（150円分） 4o3cz いーしーなび えくなび ec navi 150 150 150円分 0.015万円 0.015万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/ecnavi/">ECナビ</a></th><td>ポイントサイト</td><td><strong>本人認証で1,500ポイント（150円分）</strong></td><td>紹介経由の登録＋90日以内の本人認証</td><td>4o3cz</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="sns" data-search="tiktok tiktok sns・動画 6,000円分 284097117 てぃっくとっく tik tok どうが 動画 6000 6,000 6,000円分 0.6万円 0.6万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok/">TikTok</a></th><td>SNS・動画</td><td><strong>6,000円分</strong></td><td>新規登録＋条件達成／招待URLを直接開く</td><td>284097117</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="sns" data-search="tiktok lite tiktok-lite sns・動画 1,400円分 890270647 てぃっくとっくらいと lite どうが 動画 1400 1,400 1,400円分 0.14万円 0.14万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/tiktok-lite/">TikTok Lite</a></th><td>SNS・動画</td><td><strong>1,400円分</strong></td><td>新規登録で報酬獲得チャンス／本家と両方登録可</td><td>890270647</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ぶたまる butamaru アプリ・その他 500ポイント（50円分） jutn9fh ぶたまる 50 50 50円分 0.005万円 0.005万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/butamaru/">ぶたまる</a></th><td>アプリ・その他</td><td><strong>500ポイント（50円分）</strong></td><td>タップと短いCM視聴／歩かなくてもできる</td><td>JUTN9FH</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="dipsファーム dips アプリ・その他 水1,000g＋高級肥料10個（meapoi入力）＋高級肥料5個（友達コード入力） meapoi＋9rnr7n でぃっぷす でぃっぷすふぁーむ dips farm 0 0 0円分  ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/dips/">dipsファーム</a></th><td>アプリ・その他</td><td><strong>水1,000g＋高級肥料10個（MEAPOI入力）＋高級肥料5個（友達コード入力）</strong></td><td>作物を育てる無料ゲーム／コード2つは入力欄が別で両方入力可</td><td>MEAPOI＋9RNR7N</td><td>期限の表示なし</td><td>2026年11月29日</td></tr><tr data-genre="app" data-search="オリくじ orikuji アプリ・その他 500円分 az3poy おりくじ 500 500 500円分 0.05万円 0.05万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/orikuji/">オリくじ</a></th><td>アプリ・その他</td><td><strong>500円分</strong></td><td>新規登録後24時間以内にコード入力</td><td>AZ3pOY</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="app" data-search="ポケカツ pokekatsu アプリ・その他 初回チャージ90%off＋初回課金で500コイン＋line友だち追加で300コイン 2bgz325p ぽけかつ 0 0 0円分  ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/pokekatsu/">ポケカツ</a></th><td>アプリ・その他</td><td><strong>初回チャージ90%OFF＋初回課金で500コイン＋LINE友だち追加で300コイン</strong></td><td>登録は無料／初回特典が3要素</td><td>2BGZ325P</td><td>期限の表示なし</td><td>2026年11月23日</td></tr><tr data-genre="app" data-search="サンポ sampo アプリ・その他 4,000ポイント（約36円分） gtkz6e さんぽ sanpo 36 36 36円分 0.0036万円 0.0036万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/sampo/">サンポ</a></th><td>アプリ・その他</td><td><strong>4,000ポイント（約36円分）</strong></td><td>歩くだけで貯まる無料アプリ／1,000歩ごとに宝箱</td><td>GTKZ6E</td><td>期限の表示なし</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="楽天モバイル rakuten-mobile 決済・銀行・通信・フリマ 13,000円分（乗り換え）／12,000円分（乗り換え以外） リンク型 らくてんもばいる らくてん rakuten mobile rakuten つうしん 通信 13000 13,000 13,000円分 1.3万円 1.3万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/rakuten-mobile/">楽天モバイル</a></th><td>決済・銀行・通信・フリマ</td><td><strong>13,000円分（乗り換え）／12,000円分（乗り換え以外）</strong></td><td>紹介リンクから申し込み／コード入力なし</td><td>リンク型</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="paypay paypay 決済・銀行・通信・フリマ 300円分 02-49xlfp8 ぺいぺい pay pay 300 300 300円分 0.03万円 0.03万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/paypay/">PayPay</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>コード入力＋1回1,000円以上の決済</td><td>02-49XLFP8</td><td>期限の表示なし</td><td>2026年11月28日</td></tr><tr data-genre="payment" data-search="エアウォレット airwallet 決済・銀行・通信・フリマ 300円分 6nzih9k えあうぉれっと air wallet 300 300 300円分 0.03万円 0.03万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/airwallet/">エアウォレット</a></th><td>決済・銀行・通信・フリマ</td><td><strong>300円分</strong></td><td>スマホで利用／リクルートID連携と本人確認</td><td>6nzih9k</td><td>新ラウンドは2026-12-21まで</td><td>2026年11月24日</td></tr><tr data-genre="payment" data-search="メルカリ mercari 決済・銀行・通信・フリマ 500円分 hkrdnm めるかり 500 500 500円分 0.05万円 0.05万 ポイ活 ポイント 還元"><th><a href="https://mea-poikatsu.github.io/poinavia/service/mercari/">メルカリ</a></th><td>決済・銀行・通信・フリマ</td><td><strong>500円分</strong></td><td>アプリ登録時に招待コード入力</td><td>HKRDNM</td><td>期限の表示なし</td><td>2026年11月28日</td></tr></tbody></table></div>
 <p style="margin:8px 0 0;color:var(--muted);font-size:13px">スマホでは表だけ横にスクロールできます。</p></div></details></div></section>
 <section class="block" id="genres"><div class="container"><div class="section-head"><h2>ジャンルから探す</h2><p>横にスクロールできます。</p></div><div class="rail">
 <article class="genre-card"><span class="gi">⬢</span><h3>ポイントサイト 7件</h3><p>広告利用やミッションで貯める定番の入口です。</p><button type="button" data-genre-link="point">このジャンルを見る</button></article>
@@ -1022,6 +1038,10 @@ const input=$('#search'),heroInput=$('#hero-search');
 const count=$('#result-count'),none=$('#no-result'),moreBtn=$('#more-btn');
 let genre='all',sort='all',rankMode='benefit',expanded=false,timer=null,toastTimer=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// absorb width/case/kana/comma variants so offers are findable by name, service, kind and amount
+const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[ー－-]/g,'').replace(/[\s,、・／/()（）.+＋_]/g,'').replace(/[ぁぃぅぇぉっゃゅょゎ]/g,c=>'あいうえおつやゆよわ'['ぁぃぅぇぉっゃゅょゎ'.indexOf(c)]);
+const hit=(el,q)=>{if(!q)return true;if(!el.dataset.searchNorm)el.dataset.searchNorm=norm(el.dataset.search||'');return el.dataset.searchNorm.includes(q);};
+let lastOfferHits=0;
 function daysLeft(dateStr){const t=new Date();t.setHours(0,0,0,0);const d=new Date(dateStr+'T00:00:00');return Math.round((d-t)/86400000);}
 function daysLabel(n){return n<0?'終了':n===0?'今日まで':'あと'+n+'日';}
 // remaining-days badges (cards + deadline tab)
@@ -1042,20 +1062,22 @@ $$('[data-rank-tab]').forEach(b=>{const on=b.dataset.rankTab===rankMode;b.classL
 $$('[data-rank-tab]').forEach(b=>b.addEventListener('click',()=>{rankMode=b.dataset.rankTab;renderRank();syncUrl();}));
 // services filter / search / sort / show-more
 function apply(updateUrl=true){
-const q=input.value.trim().toLowerCase();
+const q=norm(input.value);
 const ordered=[...cards].sort((a,b)=>
 sort==='rating'?Number(b.dataset.amount)-Number(a.dataset.amount):
 sort==='newest'?(a.dataset.verified<b.dataset.verified?1:-1):
 cards.indexOf(a)-cards.indexOf(b));
 ordered.forEach(c=>grid.appendChild(c));
-const matching=ordered.filter(c=>(genre==='all'||c.dataset.genre===genre)&&(!q||c.dataset.search.includes(q)));
+const matching=ordered.filter(c=>(genre==='all'||c.dataset.genre===genre)&&hit(c,q));
 const filtering=genre!=='all'||q!==''||sort!=='all';
 const limit=(filtering||expanded)?matching.length:8;
 cards.forEach(c=>c.classList.add('is-hidden'));
 matching.slice(0,limit).forEach(c=>c.classList.remove('is-hidden'));
-rows.forEach(r=>r.classList.toggle('is-hidden',!((genre==='all'||r.dataset.genre===genre)&&(!q||r.dataset.search.includes(q)))));
-count.textContent=matching.length+'件中 '+Math.min(limit,matching.length)+'件を表示中';
-none.classList.toggle('is-hidden',matching.length!==0);
+rows.forEach(r=>r.classList.toggle('is-hidden',!((genre==='all'||r.dataset.genre===genre)&&hit(r,q))));
+lastOfferHits=applyOffers();
+count.textContent=q?('検索結果：サービス'+matching.length+'件・内部案件'+lastOfferHits+'件'):(matching.length+'件中 '+Math.min(limit,matching.length)+'件を表示中');
+none.classList.toggle('is-hidden',!(matching.length===0&&lastOfferHits===0));
+const se=$('#search-empty');if(se)se.classList.toggle('is-hidden',!(q&&matching.length===0&&lastOfferHits===0));
 moreBtn.classList.toggle('is-hidden',filtering||matching.length<=8);
 moreBtn.textContent=expanded?'閉じる':'残り'+(matching.length-8)+'件を見る';
 moreBtn.setAttribute('aria-expanded',expanded);
@@ -1076,7 +1098,8 @@ history.replaceState(null,'',location.pathname+(p.toString()?'?'+p.toString():''
 function schedule(){clearTimeout(timer);timer=setTimeout(()=>apply(true),200);}
 input.addEventListener('input',()=>{heroInput.value=input.value;schedule();});
 heroInput.addEventListener('input',()=>{input.value=heroInput.value;schedule();});
-$('#hero-search-form').addEventListener('submit',e=>{e.preventDefault();apply(true);$('#services').scrollIntoView({behavior:'smooth'});});
+$('#hero-search-form').addEventListener('submit',e=>{e.preventDefault();apply(true);$(lastOfferHits>0?'#offers':'#services').scrollIntoView({behavior:'smooth'});});
+$$('[data-search-example]').forEach(b=>b.addEventListener('click',()=>{input.value=heroInput.value=b.dataset.searchExample;apply(true);$('#offers').scrollIntoView({behavior:'smooth'});}));
 $$('[data-tag]').forEach(b=>b.addEventListener('click',()=>{genre=b.dataset.tag;apply(true);}));
 $$('[data-sort]').forEach(b=>b.addEventListener('click',()=>{sort=b.dataset.sort;apply(true);}));
 $$('[data-genre-link]').forEach(b=>b.addEventListener('click',()=>{genre=b.dataset.genreLink;apply(true);$('#services').scrollIntoView({behavior:'smooth'});}));
@@ -1088,9 +1111,18 @@ rows.forEach(r=>r.classList.toggle('is-hidden',!(b.dataset.compareTag==='all'||r
 }));
 // internal offer category tabs
 let offerCat='all',offerSvc='all';
-function applyOffers(){$$('.offer-card').forEach(c=>c.classList.toggle('is-hidden',!((offerCat==='all'||c.dataset.offerCat===offerCat)&&(offerSvc==='all'||c.dataset.offerService===offerSvc||(offerSvc==='other'&&!['warau','moppy','hapitas'].includes(c.dataset.offerService))))));$('#offer-rail').scrollTo({left:0,behavior:'smooth'});}
-$$('[data-offer-tab]').forEach(b=>b.addEventListener('click',()=>{offerCat=b.dataset.offerTab;$$('[data-offer-tab]').forEach(x=>x.classList.toggle('is-active',x===b));applyOffers();}));
-$$('[data-offer-service-tab]').forEach(b=>b.addEventListener('click',()=>{offerSvc=b.dataset.offerServiceTab;$$('[data-offer-service-tab]').forEach(x=>x.classList.toggle('is-active',x===b));applyOffers();}));
+function applyOffers(){
+const q=norm(input.value);let n=0;
+$$('#offer-rail .offer-card').forEach(c=>{
+const show=q?hit(c,q):((offerCat==='all'||c.dataset.offerCat===offerCat)&&(offerSvc==='all'||c.dataset.offerService===offerSvc||(offerSvc==='other'&&!['warau','moppy','hapitas'].includes(c.dataset.offerService))));
+c.classList.toggle('is-hidden',!show);if(show)n++;});
+const rail=$('#offer-rail');rail.classList.toggle('is-searching',!!q);
+if(!q)rail.scrollTo({left:0,behavior:'smooth'});
+const oc=$('#offer-result-count');if(oc)oc.textContent=q?('内部案件の検索結果 '+n+'件'):('内部案件 '+n+'件');
+return n;}
+function clearSearch(){input.value=heroInput.value='';}
+$$('[data-offer-tab]').forEach(b=>b.addEventListener('click',()=>{clearSearch();offerCat=b.dataset.offerTab;$$('[data-offer-tab]').forEach(x=>x.classList.toggle('is-active',x===b));apply(true);}));
+$$('[data-offer-service-tab]').forEach(b=>b.addEventListener('click',()=>{clearSearch();offerSvc=b.dataset.offerServiceTab;$$('[data-offer-service-tab]').forEach(x=>x.classList.toggle('is-active',x===b));apply(true);}));
 // copy buttons + toast
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1800);}
 $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
