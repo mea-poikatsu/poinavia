@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="SBI証券">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06283d"/><stop offset="1" stop-color="#0b7285"/></linearGradient>
+<linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7285"/><stop offset="1" stop-color="#20c997"/></linearGradient>
+<linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c997"/><stop offset=".55" stop-color="#0b7285"/><stop offset="1" stop-color="#06283d"/></linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="700" cy="40" r="150" fill="#20c997" opacity=".22"/><circle cx="60" cy="420" r="130" fill="#20c997" opacity=".18"/>
+<circle cx="660" cy="360" r="8" fill="#e0f7fa" opacity=".8"/><circle cx="110" cy="70" r="6" fill="#e0f7fa" opacity=".8"/><circle cx="730" cy="180" r="5" fill="#e0f7fa" opacity=".7"/>
+
+<rect x="130" y="55" width="540" height="285" rx="24" fill="#ffffff" opacity=".96"/>
+<path d="M165 300H635M165 240H635M165 180H635M165 120H635" stroke="#0b7285" stroke-width="2" opacity=".18"/>
+<rect x="210" y="210" width="38" height="80" rx="6" fill="#20c997"/><line x1="229" y1="185" x2="229" y2="305" stroke="#e0f7fa" stroke-width="5"/><rect x="285" y="160" width="38" height="100" rx="6" fill="#20c997"/><line x1="304" y1="135" x2="304" y2="275" stroke="#e0f7fa" stroke-width="5"/><rect x="360" y="130" width="38" height="145" rx="6" fill="#20c997"/><line x1="379" y1="105" x2="379" y2="290" stroke="#e0f7fa" stroke-width="5"/><rect x="435" y="100" width="38" height="120" rx="6" fill="#20c997"/><line x1="454" y1="75" x2="454" y2="235" stroke="#e0f7fa" stroke-width="5"/><rect x="510" y="80" width="38" height="155" rx="6" fill="#20c997"/><line x1="529" y1="55" x2="529" y2="250" stroke="#e0f7fa" stroke-width="5"/>
+<polyline points="180,285 280,225 380,240 480,150 600,95" fill="none" stroke="#0b7285" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 95 l-42 2 24 34z" fill="#0b7285"/>
+<circle cx="180" cy="285" r="10" fill="#20c997"/><circle cx="480" cy="150" r="10" fill="#20c997"/>
+<rect x="40" y="368" width="720" height="58" rx="16" fill="#ffffff" opacity=".96"/>
+<text x="400" y="407" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#06283d">SBI証券</text>
+</svg>
