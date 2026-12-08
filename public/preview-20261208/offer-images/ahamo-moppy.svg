@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="ahamo（他社から乗り換えMNP）">
+<title>ahamo（他社から乗り換えMNP）</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="690" cy="40" r="150" fill="#ffffff" opacity=".14"/><circle cx="760" cy="390" r="110" fill="#ffffff" opacity=".12"/><circle cx="70" cy="410" r="90" fill="#000000" opacity=".08"/>
+<path d="M0 360 Q200 310 400 360 T800 350 V450 H0 Z" fill="#ffffff" opacity=".14"/>
+<g fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"><path d="M285 250 Q400 145 515 250"/><path d="M330 285 Q400 215 470 285"/><path d="M368 312 Q400 275 432 312"/></g><circle cx="400" cy="330" r="20" fill="#ffffff"/><g><rect x="590" y="80" width="90" height="160" rx="18" fill="#172033"/><rect x="602" y="98" width="66" height="110" rx="8" fill="#e0f2fe"/><circle cx="635" cy="222" r="7" fill="#ffffff"/></g><path d="M120 320 Q260 240 400 320 T680 320" fill="none" stroke="#dc2626" stroke-width="10" opacity=".8"/>
+<circle cx="150" cy="110" r="18" fill="#ffffff" opacity=".8"/><path d="M700 90 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z" fill="#ffffff" opacity=".9"/>
+<rect x="36" y="308" width="581" height="116" rx="18" fill="#ffffff" opacity=".94"/>
+<rect x="36" y="308" width="10" height="116" rx="5" fill="#dc2626"/>
+<text x="64" y="360" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#172033">ahamo（</text><text x="64" y="404" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="44" font-weight="800" fill="#172033">他社から乗り換えMNP）</text>
+</svg>
