@@ -644,6 +644,12 @@ html body.s01-app-visual .toast{bottom:calc(98px + env(safe-area-inset-bottom))}
 .code-line{flex-wrap:wrap}
 .code-line>span{display:block;flex:1 1 100%}
 }
+</style><style>/* Post-publish visual fix isolated (2026-12-10): keep code and copy on one row */
+.code-line{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:6px;row-gap:4px;flex-wrap:nowrap}
+.code-line>span{grid-column:1/-1;display:block;white-space:nowrap}
+.code-line strong{min-width:0;white-space:nowrap;overflow-wrap:normal;font-size:min(15px,4vw)}
+.code-line strong.code-long{font-size:min(13px,3.4vw)}
+.code-line button{grid-column:2;justify-self:end;margin-left:0;width:auto;white-space:nowrap}
 </style></head><body class="s01-app-visual" data-app-visual="s01">
 <div class="utility"><div class="container"><span>ポイ活の総合ポータル</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/" aria-label="POINAVIA トップへ"><span class="brand-logo-frame"><span class="brand-logo-plate"><img src="/poinavia/logo-header-20261208.png" alt="POINAVIA" width="640" height="150"></span></span><span class="brand-tagline">ポイ活の<br>総合ポータル</span></a>
