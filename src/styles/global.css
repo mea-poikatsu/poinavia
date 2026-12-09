@@ -562,3 +562,18 @@ pre{max-width:100%;overflow-x:auto}
 input,textarea,select{max-width:100%}
 
 img{object-fit:contain!important;box-sizing:border-box}
+
+/* サービス詳細の表示崩れ修正（2026-12-09実機指摘3件・共通部品側）
+   1) コード欄ラベルが縦に潰れる: ラベルは縮めず横書き固定、コード側が縮む
+   2) 早見表の濃紺行が読めない: cp-table既定の濃紺面をS01の白基調へ適応
+   3) 登録前チェックが右端の細列に潰れる: cp-summary（dl用2列grid）を
+      p/divへ付けた箇所は通常ブロックに戻す */
+.code-row .code-label{flex:0 0 auto;white-space:nowrap}
+.code-row code{flex:1 1 auto;min-width:0}
+.cp-summary:not(dl){display:block}
+.cp-table-wrap{background:#fff}
+table.sd-table{min-width:0;background:#fff;color:var(--color-text)}
+table.sd-table th{background:var(--color-primary-soft);color:var(--color-text)}
+table.sd-table td{background:#fff;color:var(--color-text)}
+table.sd-table tbody tr:nth-child(even) td{background:#fffaf4}
+.code-row.cp-code{background:var(--color-primary-soft);color:var(--color-text)}
