@@ -150,11 +150,11 @@ const organizationLd = {
           // パラメータは service／placement／site_id。紹介先URL自体は変更しない。内部リンクには付けない。
           const refService = anchor.getAttribute('data-ref-service');
           if (refService) {
-            sendGaEvent('referral_click', { service: refService, placement: anchor.getAttribute('data-ref-placement') || '', site_id: 's01' });
+            sendGaEvent('referral_click', { service: refService, placement: anchor.getAttribute('data-ref-placement') || '', site_id: 's01', page_type: gaPageType });
           }
           const relTokens = (anchor.getAttribute('rel') || '').split(/\s+/);
           if (!refService && relTokens.includes('sponsored')) {
-            sendGaEvent('referral_click', { service: anchor.getAttribute('data-service') || gaServiceFromPath(), page_type: gaPageType });
+            sendGaEvent('referral_click', { service: anchor.getAttribute('data-service') || gaServiceFromPath(), placement: anchor.getAttribute('data-ref-placement') || anchor.getAttribute('data-position') || '', site_id: 's01', page_type: gaPageType });
           }
           if (anchor.classList.contains('register-btn') || anchor.classList.contains('btn-primary')) {
             sendGaEvent('cta_click', { service: anchor.getAttribute('data-service') || gaServiceFromPath(), position: anchor.getAttribute('data-position') || 'card' });
@@ -182,6 +182,7 @@ const organizationLd = {
           copied();
         }
       });
+      document.addEventListener('submit', (e) => { const f = e.target as HTMLElement; if (f.matches && f.matches('[data-cp-search-form]')) sendGaEvent('search', { site_id: 's01', page_type: gaPageType }); });
       // 表は横スクロール可能なラッパーで包み、ページ全体の横スクロールを防ぐ
       document.querySelectorAll('main table').forEach((t) => {
         const parent = t.parentElement;
