@@ -620,7 +620,14 @@ body{background:#eef0f6}
 .brand-logo-plate{display:inline-flex;background:#fff;border-radius:9px;padding:2px 8px}
 .brand-logo-plate img{width:auto;height:28px;object-fit:contain;display:block}
 .brand-tagline{font-size:11px;line-height:1.3;font-weight:800;color:var(--muted);white-space:nowrap}
-</style></head><body>
+html body.s01-app-visual{--app-main:#f97316;--app-main2:#f43f5e;--app-soft:#fff1e6;--app-bg:#fff8f2;background:var(--app-bg);padding-bottom:110px!important}
+html body.s01-app-visual [data-cpl].cp-tabbar,html body.s01-app-visual .bottom-tabbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:95;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid #f0d8c4;border-radius:24px;background:rgba(255,255,255,.97);box-shadow:0 14px 36px rgba(0,0,0,.18);padding:8px;overflow:hidden}
+html body.s01-app-visual [data-cpl].cp-tabbar a,html body.s01-app-visual [data-cpl].cp-tabbar button,html body.s01-app-visual .bottom-tabbar a{min-height:56px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+html body.s01-app-visual [data-cpl].cp-tabbar [data-cpl].cp-tab-cta{background:linear-gradient(135deg,var(--app-main),var(--app-main2));color:#fff}
+@media(min-width:760px){html body.s01-app-visual [data-cpl].cp-tabbar,html body.s01-app-visual .bottom-tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(640px,calc(100% - 32px))}}
+html body.s01-app-visual .to-top{bottom:calc(98px + env(safe-area-inset-bottom))}
+html body.s01-app-visual .toast{bottom:calc(98px + env(safe-area-inset-bottom))}
+</style></head><body class="s01-app-visual" data-app-visual="s01">
 <div class="utility"><div class="container"><span>ポイ活の総合ポータル</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/" aria-label="POINAVIA トップへ"><span class="brand-logo-frame"><span class="brand-logo-plate"><img src="/poinavia/logo-header-20261208.png" alt="POINAVIA" width="640" height="150"></span></span><span class="brand-tagline">ポイ活の<br>総合ポータル</span></a>
 <nav class="nav-links desktop-nav" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav><details class="mobile-menu"><summary class="menu-toggle">メニュー</summary><nav class="nav-links" aria-label="メインナビゲーション"><a href="#ranking">ランキング</a><a href="#services">サービス一覧</a><a href="#compare">比較表</a><a href="#genres">ジャンル</a><a href="#faq">よくある質問</a></nav></details></div></header>
