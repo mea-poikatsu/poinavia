@@ -627,6 +627,23 @@ html body.s01-app-visual [data-cpl].cp-tabbar [data-cpl].cp-tab-cta{background:l
 @media(min-width:760px){html body.s01-app-visual [data-cpl].cp-tabbar,html body.s01-app-visual .bottom-tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(640px,calc(100% - 32px))}}
 html body.s01-app-visual .to-top{bottom:calc(98px + env(safe-area-inset-bottom))}
 html body.s01-app-visual .toast{bottom:calc(98px + env(safe-area-inset-bottom))}
+
+/* --- S01 card code/meta overlap fix (2026-12-10 iPhone real-device check) ---
+   Label must never shrink into vertical wrap; fixed heights let the
+   code box spill over card-text/meta. Common to all service cards. */
+.code-line{height:auto;min-height:48px;flex-wrap:wrap}
+.code-line>span{flex:0 0 auto;white-space:nowrap;word-break:keep-all}
+.code-line strong{flex:0 0 auto;white-space:nowrap;overflow-wrap:normal}
+.code-line button{flex:0 0 auto;white-space:nowrap}
+.service-card .card-body{height:auto;min-height:323px}
+.service-card .card-text{height:auto;min-height:34px}
+.benefit{height:auto;min-height:36px}
+.meta{height:auto;min-height:34px}
+@media(max-width:520px){
+.service-card .card-body{min-height:284px}
+.code-line{flex-wrap:wrap}
+.code-line>span{display:block;flex:1 1 100%}
+}
 </style></head><body class="s01-app-visual" data-app-visual="s01">
 <div class="utility"><div class="container"><span>ポイ活の総合ポータル</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全18サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/" aria-label="POINAVIA トップへ"><span class="brand-logo-frame"><span class="brand-logo-plate"><img src="/poinavia/logo-header-20261208.png" alt="POINAVIA" width="640" height="150"></span></span><span class="brand-tagline">ポイ活の<br>総合ポータル</span></a>
