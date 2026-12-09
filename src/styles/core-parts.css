@@ -158,3 +158,17 @@
 
 /* ダークテーマ：明るい面（surface-2）に白文字が乗る不整合を防ぐ（2026-12-08） */
 html[data-theme="dark"]{--brand-bg:#171310;--brand-surface:#251C16;--brand-surface-2:#33241A;--brand-text:#F7F0F3;--brand-muted:#D3C0B2;--brand-line:#5A4030;--brand-money:#FFB066;--brand-ok:#7FD6A4;--brand-warn:#F6C453;--brand-danger:#FF9D94;--brand-shadow:0 6px 18px rgb(0 0 0/.5)}
+
+/* APP-VISUAL S01 isolated 2026-12-09: 7 parts, orange #f97316->#f43f5e */
+html body.s01-app-visual{--app-main:#f97316;--app-main2:#f43f5e;--app-soft:#fff1e6;--app-bg:#fff8f2;background:var(--app-bg);padding-bottom:110px!important}
+html body.s01-app-visual [data-cpl].cp-tabbar,html body.s01-app-visual .bottom-tabbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:95;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid #f0d8c4;border-radius:24px;background:rgba(255,255,255,.97);box-shadow:0 14px 36px rgba(0,0,0,.18);padding:8px;overflow:hidden}
+html body.s01-app-visual [data-cpl].cp-tabbar a,html body.s01-app-visual [data-cpl].cp-tabbar button,html body.s01-app-visual .bottom-tabbar a{min-height:56px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+html body.s01-app-visual [data-cpl].cp-tabbar [data-cpl].cp-tab-cta{background:linear-gradient(135deg,var(--app-main),var(--app-main2));color:#fff}
+@media(min-width:760px){html body.s01-app-visual [data-cpl].cp-tabbar,html body.s01-app-visual .bottom-tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(640px,calc(100% - 32px))}}
+html body.s01-app-visual .cp-card,html body.s01-app-visual .paper,html body.s01-app-visual .note,html body.s01-app-visual .cp-tile,html body.s01-app-visual .cp-panel,html body.s01-app-visual .media-card,html body.s01-app-visual .offer-card,html body.s01-app-visual .rank-card,html body.s01-app-visual .genre-card,html body.s01-app-visual .panel,html body.s01-app-visual .info-card{border-radius:24px!important;box-shadow:0 10px 24px rgba(154,52,18,.12)}
+html body.s01-app-visual .btn,html body.s01-app-visual [data-cpl].cp-cta,html body.s01-app-visual .copy-btn,html body.s01-app-visual .code-line button,html body.s01-app-visual .ticket button,html body.s01-app-visual .go-link,html body.s01-app-visual .tab-btn,html body.s01-app-visual .filter-btn,html body.s01-app-visual .tag-chip,html body.s01-app-visual .faq summary,html body.s01-app-visual [data-cpl].cp-faq-q,html body.s01-app-visual .theme-toggle,html body.s01-app-visual .main-nav a,html body.s01-app-visual .foot-nav a,html body.s01-app-visual .search-examples button,html body.s01-app-visual .empty-links a,html body.s01-app-visual .genre-rail button,html body.s01-app-visual .genre-rail a{min-height:52px!important}
+html body.s01-app-visual input[type="search"]{min-height:52px!important;border-radius:22px!important}
+html body.s01-app-visual .hero,html body.s01-app-visual .cp-hero,html body.s01-app-visual .cp-page-head,html body.s01-app-visual .offer-hero{border-radius:28px!important}
+html body.s01-app-visual .rank-hero{border-radius:24px!important}
+html body.s01-app-visual .table-wrap,html body.s01-app-visual [data-cpl].cp-tablewrap{overflow-x:auto;max-width:100%}
+html body.s01-app-visual table{min-width:0!important}
