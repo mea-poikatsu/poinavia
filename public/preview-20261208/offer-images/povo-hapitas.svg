@@ -1,9 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="povo2.0">
+<title>povo2.0</title>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
 <rect width="800" height="450" fill="url(#bg)"/>
-<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
-<rect x="320" y="45" width="160" height="310" rx="28" fill="#111" stroke="#fff" stroke-width="4"/><rect x="338" y="80" width="124" height="230" rx="12" fill="#a78bfa"/><circle cx="400" cy="332" r="10" fill="#fff"/><path d="M520 110a70 70 0 0 1 0 90M545 85a110 110 0 0 1 0 140" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
-<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
-<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#2e1065">povo2.0</text>
-<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">eSIM</text>
+<circle cx="735" cy="35" r="95" fill="#ffffff" opacity=".16"/><circle cx="45" cy="305" r="60" fill="#ffffff" opacity=".12"/>
+<rect x="45" y="44" width="710" height="262" rx="26" fill="#000000" opacity=".18"/>
+<rect x="45" y="32" width="710" height="262" rx="26" fill="#ffffff"/>
+<rect x="45" y="32" width="14" height="262" rx="7" fill="#a78bfa"/>
+<g transform="translate(75,75)" fill="none" stroke="#a78bfa" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><rect x="58" y="14" width="84" height="172" rx="18" fill="#a78bfa" stroke="none"/><rect x="70" y="36" width="60" height="104" rx="6" fill="#ffffff" stroke="none"/><circle cx="100" cy="162" r="8" fill="#ffffff" stroke="none"/><path d="M152 44 a44 44 0 0 1 30 30 M152 18 a72 72 0 0 1 52 52"/></g>
+<text x="310" y="193" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="50" font-weight="800" fill="#172033">povo2.0</text>
+<polygon points="0,424 800,358 800,450 0,450" fill="#f97316"/>
+<line x1="0" y1="424" x2="800" y2="358" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+<circle cx="712" cy="392" r="34" fill="#fbbf24" stroke="#ffffff" stroke-width="5"/>
+<text x="712" y="408" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="900" fill="#92400e">P</text>
 </svg>
