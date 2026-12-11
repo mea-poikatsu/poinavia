@@ -61,7 +61,7 @@ const steps = s.url
     <p class="breadcrumb cp-breadcrumb"><a href="/poinavia/">トップ</a> › <a href="/poinavia/#services">サービス一覧</a> › {s.name}</p>
 
     <section class="sd-hero cp-hero">
-      <div class="sd-logo cp-logo-frame"><img src={`/poinavia${s.image}`} alt={`${s.name}のロゴ`} width="640" height="360" decoding="async" /></div>
+      <div class="sd-logo cp-logo-frame"><img src={`/poinavia${s.image}`} alt={`${s.name}のイメージ画像`} width="1600" height="900" decoding="async" /></div>
       <div class="sd-head">
         <p class="sd-badges">
           <span class="sd-badge sd-badge-cat cp-badge">{s.categoryLabel}</span>
@@ -182,8 +182,8 @@ const steps = s.url
 <style>
   .svc-detail { max-width: 860px; }
   .sd-hero { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 10px 0 18px; }
-  .sd-logo { background: #fff; border: 1px solid var(--color-primary-line, #f3c6d3); border-radius: 18px; padding: 18px; display: flex; align-items: center; justify-content: center; min-height: 150px; box-sizing: border-box; }
-  .sd-logo img { max-width: 100%; max-height: 180px; width: auto; height: auto; object-fit: contain; }
+  .sd-logo { background: transparent; border: none; border-radius: 18px; padding: 0; overflow: hidden; box-sizing: border-box; }
+  .sd-logo img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; display: block; }
   .sd-badges { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 8px; }
   .sd-badge { font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 999px; background: var(--color-surface, #fff1f5); border: 1px solid var(--color-primary-line, #f3c6d3); }
   .sd-badge-cat { background: #ff6900; border-color: #ff6900; color: #fff; }
