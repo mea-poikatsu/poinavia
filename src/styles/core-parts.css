@@ -173,3 +173,11 @@ html body.s01-app-visual .hero,html body.s01-app-visual .cp-hero,html body.s01-a
 html body.s01-app-visual .rank-hero{border-radius:24px!important}
 html body.s01-app-visual .table-wrap,html body.s01-app-visual [data-cpl].cp-tablewrap{overflow-x:auto;max-width:100%}
 html body.s01-app-visual table{min-width:0!important}
+
+/* 表共通部品（2026-12-12 S01/S02/S03統一）: 部品名.tscroll・CSS値はS02と同一、色はサイト別変数 */
+.tscroll,.autofit-table-wrap,.table-wrap,.table-scroll,.cp-tablewrap,.cp-table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;margin:10px 0;border:1px solid var(--brand-line,#d7e3f2);border-radius:14px}
+html body table,html body.s01-app-visual table,html body.s03-app-visual table,html body table.cp-table,html body.s01-app-visual table.cp-table,html body.s03-app-visual table.cp-table{width:100%;min-width:560px!important;border-collapse:collapse;font-size:13px;line-height:1.6}
+:where(.tscroll,.autofit-table-wrap,.table-wrap,.table-scroll,.cp-tablewrap,.cp-table-wrap) table{min-width:560px!important}
+html body th,html body td{min-width:96px;padding:10px 12px;border-bottom:1px solid var(--brand-line,#d7e3f2);text-align:left;vertical-align:top;white-space:normal;word-break:keep-all;overflow-wrap:break-word}
+table.tbl-wide{min-width:600px!important}
+html body table.cp-table{display:table}
