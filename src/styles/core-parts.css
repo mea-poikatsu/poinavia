@@ -181,3 +181,6 @@ html body table,html body.s01-app-visual table,html body.s03-app-visual table,ht
 html body th,html body td{min-width:96px;padding:10px 12px;border-bottom:1px solid var(--brand-line,#d7e3f2);text-align:left;vertical-align:top;white-space:normal;word-break:keep-all;overflow-wrap:break-word}
 table.tbl-wide{min-width:600px!important}
 html body table.cp-table{display:table}
+/* S01トップ7列比較表 列潰れ修正（2026-12-12）: 7列×セル96px=672px以上を保証 */
+html body .table-wrap table{min-width:672px!important}
+html body .table-wrap th,html body .table-wrap td{min-width:96px!important}
