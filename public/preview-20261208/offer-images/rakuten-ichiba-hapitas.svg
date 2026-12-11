@@ -1,21 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="楽天市場">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="450" fill="url(#bg)"/>
-  <circle cx="90" cy="70" r="110" fill="#ffffff" opacity="0.14"/>
-  <circle cx="720" cy="60" r="140" fill="#ffffff" opacity="0.12"/>
-  <circle cx="680" cy="360" r="90" fill="#ffffff" opacity="0.10"/>
-  <ellipse cx="400" cy="352" rx="300" ry="34" fill="#000000" opacity="0.16"/>
-  <circle cx="400" cy="205" r="150" fill="#ffffff" opacity="0.92"/>
-  <path d="M215 120 h45 l42 175 h255 l38-140 H285" fill="none" stroke="#0f766e" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <g stroke="#0f766e" stroke-width="9" opacity="0.55"><line x1="300" y1="185" x2="580" y2="185"/><line x1="312" y1="240" x2="565" y2="240"/><line x1="360" y1="155" x2="380" y2="295"/><line x1="455" y1="155" x2="455" y2="295"/><line x1="545" y1="155" x2="525" y2="295"/></g>
-  <path d="M350 155 l28-62 h88 l28 62 z" fill="#f59e0b"/>
-  <path d="M385 95 q37-42 74 0" fill="none" stroke="#f59e0b" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="335" cy="335" r="24" fill="#1f2937"/><circle cx="545" cy="335" r="24" fill="#1f2937"/>
-  <circle cx="335" cy="335" r="9" fill="#ffffff"/><circle cx="545" cy="335" r="9" fill="#ffffff"/>
-  <rect x="110" y="368" width="580" height="62" rx="31" fill="#ffffff" opacity="0.96"/>
-  <text x="400" y="410" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="56" font-weight="800" fill="#c2410c">楽天市場</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="楽天市場">
+<title>楽天市場</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="735" cy="35" r="95" fill="#ffffff" opacity=".16"/><circle cx="45" cy="305" r="60" fill="#ffffff" opacity=".12"/>
+<rect x="45" y="44" width="710" height="262" rx="26" fill="#000000" opacity=".18"/>
+<rect x="45" y="32" width="710" height="262" rx="26" fill="#ffffff"/>
+<rect x="45" y="32" width="14" height="262" rx="7" fill="#ea580c"/>
+<g transform="translate(75,75)" fill="none" stroke="#ea580c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78" fill="#ea580c" stroke="none"/><text x="100" y="132" text-anchor="middle" font-family="sans-serif" font-size="92" font-weight="900" fill="#ffffff" stroke="none">P</text></g>
+<text x="310" y="193" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="50" font-weight="800" fill="#172033">楽天市場</text>
+<polygon points="0,424 800,358 800,450 0,450" fill="#f97316"/>
+<line x1="0" y1="424" x2="800" y2="358" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+<circle cx="712" cy="392" r="34" fill="#fbbf24" stroke="#ffffff" stroke-width="5"/>
+<text x="712" y="408" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="900" fill="#92400e">P</text>
 </svg>
