@@ -665,6 +665,11 @@ html body.s01-app-visual .to-top{width:40px;height:40px;right:10px;bottom:calc(1
 /* S01 service cards one-picture unify 2026-12-12: all 21 images 1600x900 same frame */
 .service-card .card-thumb{aspect-ratio:16/9;height:auto}
 .service-card .card-thumb img{inset:0;width:100%;height:100%;padding:0;background:transparent;border-radius:0;object-fit:contain;margin:0}
+/* S01 badge overlap fix 2026-12-12: reserve top strip outside one-picture so category/deadline badges never cover logo */
+.service-card .card-thumb{aspect-ratio:4/3;background:var(--soft)}
+.service-card .card-thumb img{inset:36px 0 0 0;width:100%;height:calc(100% - 36px)}
+.service-card .card-badge{top:6px;left:6px;z-index:2;font-size:11px;padding:2px 7px;max-width:62%}
+.service-card .days-left{top:6px;right:6px;z-index:2;font-size:11px;padding:2px 7px}
 </style></head><body class="s01-app-visual" data-app-visual="s01">
 <div class="utility"><div class="container"><span>ポイ活の総合ポータル</span><span><a href="#ranking">締切が近い順</a>　<a href="#services">全21サービス</a></span></div></div>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="/poinavia/" aria-label="POINAVIA トップへ"><span class="brand-logo-frame"><span class="brand-logo-plate"><img src="/poinavia/logo-header-20261208.png" alt="POINAVIA" width="640" height="150"></span></span><span class="brand-tagline">ポイ活の<br>総合ポータル</span></a>
