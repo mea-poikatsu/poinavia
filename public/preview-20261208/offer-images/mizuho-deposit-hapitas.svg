@@ -1,9 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="みずほ銀行">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="みずほ銀行口座開設「10万円以上入金」">
+<title>みずほ銀行口座開設「10万円以上入金」</title>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2d57"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
 <rect width="800" height="450" fill="url(#bg)"/>
-<circle cx="700" cy="40" r="150" fill="#fff" opacity=".16"/><circle cx="60" cy="424" r="130" fill="#fff" opacity=".13"/>
-<path d="M400 60 L640 160 H160 Z" fill="#fff"/><rect x="185" y="185" width="42" height="130" fill="#fff"/><rect x="285" y="185" width="42" height="130" fill="#fff"/><rect x="379" y="185" width="42" height="130" fill="#fff"/><rect x="473" y="185" width="42" height="130" fill="#fff"/><rect x="573" y="185" width="42" height="130" fill="#fff"/><rect x="150" y="325" width="500" height="24" rx="8" fill="#60a5fa"/>
-<rect x="40" y="360" width="720" height="70" rx="16" fill="#ffffff" opacity=".96"/>
-<text x="400" y="400" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="46" font-weight="800" fill="#0c2d57">みずほ銀行</text>
-<text x="400" y="424" text-anchor="middle" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#555">口座開設＋入金</text>
+<circle cx="735" cy="35" r="95" fill="#ffffff" opacity=".16"/><circle cx="45" cy="305" r="60" fill="#ffffff" opacity=".12"/>
+<rect x="45" y="44" width="710" height="262" rx="26" fill="#000000" opacity=".18"/>
+<rect x="45" y="32" width="710" height="262" rx="26" fill="#ffffff"/>
+<rect x="45" y="32" width="14" height="262" rx="7" fill="#60a5fa"/>
+<g transform="translate(75,75)" fill="none" stroke="#60a5fa" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="38" width="184" height="124" rx="20" fill="#60a5fa" stroke="none"/><rect x="8" y="68" width="184" height="26" fill="#ffffff" opacity=".85" stroke="none"/><rect x="34" y="112" width="42" height="32" rx="7" fill="#ffffff" stroke="none"/><circle cx="152" cy="128" r="17" fill="#ffffff" opacity=".9" stroke="none"/><circle cx="172" cy="128" r="17" fill="#ffffff" opacity=".55" stroke="none"/></g>
+<text x="310" y="164" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="41" font-weight="800" fill="#172033">みずほ銀行口座開設「</text><text x="310" y="216" font-family="'Hiragino Sans','Noto Sans JP',sans-serif" font-size="41" font-weight="800" fill="#172033">10万円以上入金」</text>
+<polygon points="0,424 800,358 800,450 0,450" fill="#f97316"/>
+<line x1="0" y1="424" x2="800" y2="358" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+<circle cx="712" cy="392" r="34" fill="#fbbf24" stroke="#ffffff" stroke-width="5"/>
+<text x="712" y="408" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="900" fill="#92400e">P</text>
 </svg>
