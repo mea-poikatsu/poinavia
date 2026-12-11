@@ -68,7 +68,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "Freecashの紹介コード 3BQLXB｜1,430円分＋毎日のルーレットで無条件ボーナス",
     "description": "毎日のルーレットで無条件ボーナス、ログインするだけでもらえる報酬、高額案件も沢山。海外発の人気ポイ活サービス。スマホで簡単、初めての方も気軽にチャレンジできます。",
-    "image": "/assets/logo-freecash.png",
+    "image": "/assets/cards/s01-card-freecash.webp",
     "icon": "F",
     "color": "#01b763"
   },
@@ -93,7 +93,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "ワラウの紹介コード bEs7｜2,500円分・1pt＝1円の老舗ポイントサイト",
     "description": "1pt＝1円で分かりやすい老舗ポイントサイト。300ptから交換でき、交換先はVポイント・dポイント・ギフトカード・現金など約40種類。紹介経由なら初回ボーナスが300円分→500円分にアップ。",
-    "image": "/assets/logo-warau.png",
+    "image": "/assets/cards/s01-card-warau.webp",
     "icon": "ワ",
     "color": "#e03131"
   },
@@ -118,7 +118,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "ハピタスの紹介コード INXAHV｜条件達成で2,400円分",
     "description": "1P＝1円、登録・利用は無料。お買い物以外にもゲームやアプリでもポイントが貯まります。登録＋条件達成で2,400円分。",
-    "image": "/assets/logo-hapitas.png",
+    "image": "/assets/cards/s01-card-hapitas.webp",
     "icon": "ハ",
     "color": "#f59f00"
   },
@@ -141,7 +141,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "モッピーの紹介コード 7xaGA123｜7,000円分・累計利用者1,400万人突破",
     "description": "累計利用者1,400万人突破、20年以上の運営実績、東証プライム上場企業のセレスが運営する人気ポイントサイト。登録＋広告利用5,000円分以上で7,000円分。",
-    "image": "/assets/logo-moppy.png",
+    "image": "/assets/cards/s01-card-moppy.webp",
     "icon": "モ",
     "color": "#12b886"
   },
@@ -166,7 +166,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "SNS・動画",
     "title": "TikTokの招待コード 284097117｜新規登録で6,000円分の報酬獲得チャンス",
     "description": "世界中で人気のショート動画アプリ。新規登録＋条件達成で6,000円分の報酬獲得チャンスがあります。登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開くのがコツ。",
-    "image": "/assets/logo-tiktok.jpg",
+    "image": "/assets/cards/s01-card-tiktok.webp",
     "icon": "T",
     "color": "#111111"
   },
@@ -191,7 +191,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "SNS・動画",
     "title": "TikTok Liteの招待コード 890270647｜1,400円分（登録のみ）／2,750円分（14日連続チェックイン・併用不可）",
     "description": "TikTokの軽量版。動画視聴などでコツコツポイントが貯まるポイ活向きアプリです。本家TikTokと両方登録するのもOK。",
-    "image": "/assets/logo-tiktok-lite.jpg",
+    "image": "/assets/cards/s01-card-tiktok-lite.webp",
     "icon": "L",
     "color": "#495057"
   },
@@ -216,7 +216,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "決済・銀行",
     "title": "楽天モバイルの紹介キャンペーン｜乗り換えなら13,000円分・乗り換え以外なら12,000円分",
     "description": "初めてお申し込みされる方限定の紹介キャンペーン。料金が安くて電波も良い！と評判のプランです。他社から乗り換え（MNP）なら13,000円分、乗り換え以外なら12,000円分。",
-    "image": "/assets/svc-rakuten-mobile.webp",
+    "image": "/assets/cards/s01-card-rakuten-mobile.webp",
     "icon": "楽",
     "color": "#bf0000"
   },
@@ -243,7 +243,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "決済・銀行",
     "title": "PayPayの紹介コード 02-49XLFP8｜紹介者・被紹介者それぞれ300円分",
     "description": "国内最大級のスマホ決済。コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300円分。どちらも新規登録から60日以内が条件です。",
-    "image": "/assets/logo-paypay.png",
+    "image": "/assets/cards/s01-card-paypay.webp",
     "icon": "P",
     "color": "#e8112d"
   },
@@ -269,7 +269,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "決済・銀行",
     "title": "エアウォレットの紹介コード 6nzih9k｜2,300円分（UFJ口座あり5,300円分）",
     "description": "銀行口座間の送金が手数料無料でできる便利なアプリ。登録は無料、スマホひとつで簡単に利用できます。紹介リンクから登録すると2,300円分（UFJ口座あり5,300円分）がもらえます（招待300円分＋初回登録2,000Ponta、UFJ口座ありは5,300円分）。",
-    "image": "/assets/logo-coinplus.png",
+    "image": "/assets/cards/s01-card-airwallet.webp",
     "icon": "エ",
     "color": "#1c6fe8"
   },
@@ -294,7 +294,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "決済・銀行",
     "title": "メルカリの招待コード HKRDNM｜500円分お得にお買い物できる招待特典",
     "description": "国内最大級のフリマアプリ。アプリをインストールして登録時に招待コードを入力するだけで500円分お得にお買い物できます。",
-    "image": "/assets/logo-mercari.png",
+    "image": "/assets/cards/s01-card-mercari.webp",
     "icon": "メ",
     "color": "#e64980"
   },
@@ -317,7 +317,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "その他",
     "title": "オリくじの招待コード AZ3pOY｜入力で500円分",
     "description": "0円でも楽しめるオンラインオリパ。招待コード入力で500円分プレゼント。さらに友達がショップで何かを購入すると、追加で引けるチャンスもあります。",
-    "image": "/assets/logo-orikuji.png",
+    "image": "/assets/cards/s01-card-orikuji.webp",
     "icon": "オ",
     "color": "#f76707"
   },
@@ -344,7 +344,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "その他",
     "title": "ポケカツの招待コード 2BGZ325P｜初回チャージ90%OFFのオンラインオリパ",
     "description": "新規オープンしたオンラインオリパ。目玉はスロットガチャ。登録は無料、初回チャージは90%OFF。7日間ガチャも実施中です。",
-    "image": "/assets/logo-pokekatsu.png",
+    "image": "/assets/cards/s01-card-pokekatsu.webp",
     "icon": "ポ",
     "color": "#7048e8"
   },
@@ -367,7 +367,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "新アプリ",
     "title": "サンポの招待コード GTKZ6E｜歩くだけで4,000pt・1,000歩ごとに宝箱",
     "description": "歩くだけでポイントが貯まる無料アプリ。毎日の通勤・通学・お散歩がそのままポイ活になります。1,000歩ごとに宝箱が届くので、歩くのが楽しみになります。",
-    "image": "/assets/logo-sampo.png",
+    "image": "/assets/cards/s01-card-sampo.webp",
     "icon": "サ",
     "color": "#2f9e44"
   },
@@ -389,7 +389,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "新アプリ",
     "title": "ぶたまるの招待コード JUTN9FH｜500pt・歩かなくてもできるポイ活",
     "description": "ぶたの風船をタップして短いCMを見るだけでポイントが貯まるアプリ。歩かなくてもOKなので、スキマ時間に気軽にポイ活できます。",
-    "image": "/assets/tiles/s01-tile-butamaru.jpg",
+    "image": "/assets/cards/s01-card-butamaru.webp",
     "icon": "ぶ",
     "color": "#f06595"
   },
@@ -413,7 +413,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "新アプリ",
     "title": "dipsファームの公式インフルエンサーコード MEAPOI＋友達コード 9RNR7N｜水1,000g＋高級肥料15個＋コイン10枚・育ててギフトカードに挑戦",
     "description": "好きな作物を選んで毎日水をあげて育てると本物のギフトカードに挑戦できる無料ゲーム。公式インフルエンサーコードMEAPOIと友達コード9RNR7Nの両方入力で、水1,000g＋高級肥料15個＋コイン10枚（MEAPOIで水1,000g＋高級肥料10個、友達コードで高級肥料5個＋コイン10枚）。登録から24時間以内にコードを入力してください。",
-    "image": "/assets/svc-dips.webp",
+    "image": "/assets/cards/s01-card-dips.webp",
     "icon": "d",
     "color": "#66a80f"
   },
@@ -437,7 +437,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "ECナビの紹介コード 4o3cz｜1,150円相当",
     "description": "紹介経由で登録し、90日以内に本人認証を完了すると1,500pt（150円相当、10pt＝1円）。12月登録＋翌月末までのポイント交換でAmazonギフトカード1,000円分が付き、合計1,150円相当です。",
-    "image": "/assets/logo-ecnavi.png",
+    "image": "/assets/cards/s01-card-ecnavi.webp",
     "icon": "E",
     "color": "#f08c00"
   },
@@ -461,7 +461,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "ポイントタウンの紹介コード jYVXibYALfx2P｜2,000円分",
     "description": "入会月の翌々月末までに承認済み対象案件で5,000円分以上を獲得すると、友達に2,000円分のミッション特典。1pt＝1円で、紹介コードはアプリ用です。",
-    "image": "/assets/logo-pointtown.png",
+    "image": "/assets/cards/s01-card-pointtown.webp",
     "icon": "ポ",
     "color": "#e64980"
   },
@@ -484,7 +484,7 @@ export const SERVICES: HubService[] = [
     "categoryLabel": "ポイントサイト",
     "title": "げん玉の紹介コード 4djvrxd2｜600円分（入会100円分＋ミッション500円分）",
     "description": "入会で即時1,000pt（100円分）、登録後30日以内のミッションクリアで5,000pt（500円分）、合計600円分（10pt＝1円）。紹介コード入力にはメールアドレスでの登録が必要です。",
-    "image": "/assets/logo-gendama.png",
+    "image": "/assets/cards/s01-card-gendama.webp",
     "icon": "げ",
     "color": "#2f9e44"
   },
@@ -508,7 +508,7 @@ export const SERVICES: HubService[] = [
       "categoryLabel": "新アプリ",
       "title": "うさポの招待コード KJQLYYWF｜2,050円相当（登録50円相当＋条件達成2,000円相当）",
       "description": "歩数やゲーム、案件でコインが貯まるポイ活アプリ。招待コード入力と会員登録で50円相当、条件達成で2,000円相当、合計2,050円相当です。コードは初回起動時に入力してください。",
-      "image": "/assets/logo-usapo.png",
+      "image": "/assets/cards/s01-card-usapo.webp",
       "icon": "う",
       "color": "#e8590c"
   },
@@ -531,7 +531,7 @@ export const SERVICES: HubService[] = [
       "categoryLabel": "新アプリ",
       "title": "トリマの招待コード vqSvgsY5T｜5,000マイル",
       "description": "移動や歩数でマイルが貯まるポイ活アプリ。招待コード入力と会員登録・電話番号認証で5,000マイルがもらえます。コードは初回起動時に入力してください。",
-      "image": "/assets/logo-trima.png",
+      "image": "/assets/cards/s01-card-trima.webp",
       "icon": "ト",
       "color": "#1971c2"
   },
@@ -554,7 +554,7 @@ export const SERVICES: HubService[] = [
       "categoryLabel": "新アプリ",
       "title": "ンポポの招待コード 418940｜2,000pt",
       "description": "歩数や移動でポイントが貯まるポイ活アプリ。会員登録から3日以内に招待コードを入力すると2,000ptがもらえます。",
-      "image": "/assets/logo-npopo.png",
+      "image": "/assets/cards/s01-card-npopo.webp",
       "icon": "ン",
       "color": "#2b8a3e"
   }
