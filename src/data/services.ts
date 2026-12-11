@@ -1,4 +1,4 @@
-// このファイルは正本 ~/workspace/site-migration/work/services-data.json（surfaces.site=true の18件）から
+// このファイルは正本 ~/workspace/site-migration/work/services-data.json（surfaces.site=true の21件）から
 // 生成したハブ用データ（2026-12-07 再生成：全排除のミラポイ・トクエルを除去し、
 // ECナビ・ポイントタウン・げん玉を追加。コード・URL・特典・条件・期限・確認日は正本値）。
 // 正本を直したら再生成すること（事実項目をここで直接編集しない）。
@@ -487,5 +487,75 @@ export const SERVICES: HubService[] = [
     "image": "/assets/logo-gendama.png",
     "icon": "げ",
     "color": "#2f9e44"
+  },
+  {
+      "slug": "usapo",
+      "name": "うさポ",
+      "code": "KJQLYYWF",
+      "friendCode": null,
+      "url": "https://usapo.go.link?adj_t=1x12x5nh_1xwcb02d",
+      "officialSite": null,
+      "benefit": "2,050円相当",
+      "conditions": [
+          "会員登録で50円相当",
+          "条件達成で2,000円相当（「お得」案件で累計5,000円相当を獲得）",
+          "招待コードは初回起動時に入力（後からは入力できません）",
+          "Web版の紹介リンクとは併用できません"
+      ],
+      "deadline": null,
+      "verified": "2026-12-11",
+      "category": "new-apps",
+      "categoryLabel": "新アプリ",
+      "title": "うさポの招待コード KJQLYYWF｜2,050円相当（登録50円相当＋条件達成2,000円相当）",
+      "description": "歩数やゲーム、案件でコインが貯まるポイ活アプリ。招待コード入力と会員登録で50円相当、条件達成で2,000円相当、合計2,050円相当です。コードは初回起動時に入力してください。",
+      "image": "/assets/logo-usapo.png",
+      "icon": "う",
+      "color": "#e8590c"
+  },
+  {
+      "slug": "trima",
+      "name": "トリマ",
+      "code": "vqSvgsY5T",
+      "friendCode": null,
+      "url": "https://trima.go.link/get",
+      "officialSite": null,
+      "benefit": "5,000マイル",
+      "conditions": [
+          "招待コード入力＋会員登録・電話番号認証で5,000マイル",
+          "電話番号認証必須",
+          "招待コードは初回起動時に入力"
+      ],
+      "deadline": null,
+      "verified": "2026-12-11",
+      "category": "new-apps",
+      "categoryLabel": "新アプリ",
+      "title": "トリマの招待コード vqSvgsY5T｜5,000マイル",
+      "description": "移動や歩数でマイルが貯まるポイ活アプリ。招待コード入力と会員登録・電話番号認証で5,000マイルがもらえます。コードは初回起動時に入力してください。",
+      "image": "/assets/logo-trima.png",
+      "icon": "ト",
+      "color": "#1971c2"
+  },
+  {
+      "slug": "npopo",
+      "name": "ンポポ",
+      "code": "418940",
+      "friendCode": null,
+      "url": "https://app.adjust.com/24i1qk6k",
+      "officialSite": null,
+      "benefit": "2,000pt",
+      "conditions": [
+          "招待コード入力で2,000pt",
+          "会員登録から3日以内にコード入力",
+          "100pt＝1円"
+      ],
+      "deadline": null,
+      "verified": "2026-12-11",
+      "category": "new-apps",
+      "categoryLabel": "新アプリ",
+      "title": "ンポポの招待コード 418940｜2,000pt",
+      "description": "歩数や移動でポイントが貯まるポイ活アプリ。会員登録から3日以内に招待コードを入力すると2,000ptがもらえます。",
+      "image": "/assets/logo-npopo.png",
+      "icon": "ン",
+      "color": "#2b8a3e"
   }
 ];
