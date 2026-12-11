@@ -137,6 +137,17 @@ const steps = s.url
       <p class="sd-note">条件・金額・期限は確認日時点の公式情報です。登録前に公式ページで最新情報をご確認ください。</p>
     </section>
 
+    {s.slug === 'hapitas' && (
+      <section class="sd-card cp-card" id="kanshasai" aria-label="秋の特別大感謝祭" hidden style="display:none" aria-hidden="true" data-kanshasai-notice data-hide-after="2026-12-16T00:00:00+09:00">
+        <h2>秋の特別大感謝祭：対象FX広告ごとに3,000円分上乗せ（公式表記+3,000pt）</h2>
+        <p>期間は2026年11月16日0:00〜12月15日23:59です。公式ページからエントリー必須で、エントリー前の申込は対象外です。</p>
+        <p>対象広告は、「〖みんなのFX〗初回入金30万円+新規90lot以上の取引」「〖みんなのFX〗（新規90lot以上のお取引）/トレイダーズ証券」、LIGHT FX「LIGHT FX〖初回入金30万円+新規90lot〗取引」「LIGHT FX〖新規90lot取引〗」の4広告で、各ブランドいずれか1案件までです。紹介特典2,400円分とは別枠です。ハピタス公式では基本1pt＝1円相当と案内されています。</p>
+        <p>キャンペーン期間中にハピタス経由で対象広告を利用し、その利用が2026年12月31日23:59までに通帳に「有効」と記載されることが条件です。付与は2027年4月下旬予定です。同時申込チェックを外して個別に申し込んでください。各広告のポイント獲得条件および却下条件を必ずご確認ください。</p>
+        <p><a href="https://hapitas.jp/special/traderscp" target="_blank" rel="noopener">ハピタス公式ページで確認する</a>（確認日：2026年12月11日）</p>
+<script is:inline>(function(){var e=document.currentScript&&document.currentScript.parentElement;if(!e)return;var t=Date.parse('2026-12-16T00:00:00+09:00');var timer=0;function h(){e.hidden=true;e.style.display='none';e.setAttribute('aria-hidden','true');}function c(){clearTimeout(timer);var d=t-Date.now();if(d<=0){h();return;}e.hidden=false;e.style.display='';e.removeAttribute('aria-hidden');timer=setTimeout(c,Math.min(d,2147483647));}window.addEventListener('pageshow',c);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')c();});window.addEventListener('focus',c);c();})();</script>
+      </section>
+    )}
+
     <section class="sd-card cp-card" aria-label="始め方">
       <h2>始め方（3ステップ）</h2>
       <ol class="sd-steps">
