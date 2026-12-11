@@ -82,8 +82,8 @@ export const SERVICES: HubService[] = [
     "benefit": "2,500円分",
     "conditions": [
       "1pt＝1円、最低交換300pt（300円分）から",
-      "紹介経由なら初回ボーナスが300pt→500ptにアップ",
-      "最大2,500ptの内訳：はじめての方限定500pt＋はじめてのお買い物500pt＋アプリ広告最大500pt＋あんしん保証1,000pt",
+      "紹介経由なら初回ボーナスが300円分→500円分にアップ",
+      "2,500円分の内訳：はじめての方限定500円分＋はじめてのお買い物500円分＋アプリ広告500円分＋あんしん保証1,000円分",
       "ワラウコインは別物で10コイン＝1pt",
       "ポイントの有効期限は最終獲得から1年"
     ],
@@ -91,8 +91,8 @@ export const SERVICES: HubService[] = [
     "verified": "2026-12-03",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
-    "title": "ワラウの紹介コード bEs7｜最大2,500pt・1pt＝1円の老舗ポイントサイト",
-    "description": "1pt＝1円で分かりやすい老舗ポイントサイト。300ptから交換でき、交換先はVポイント・dポイント・ギフトカード・現金など約40種類。紹介経由なら初回ボーナスが300pt→500ptにアップ。",
+    "title": "ワラウの紹介コード bEs7｜2,500円分・1pt＝1円の老舗ポイントサイト",
+    "description": "1pt＝1円で分かりやすい老舗ポイントサイト。300ptから交換でき、交換先はVポイント・dポイント・ギフトカード・現金など約40種類。紹介経由なら初回ボーナスが300円分→500円分にアップ。",
     "image": "/assets/logo-warau.png",
     "icon": "ワ",
     "color": "#e03131"
@@ -153,7 +153,7 @@ export const SERVICES: HubService[] = [
     "officialSite": null,
     "benefit": "6,000円分",
     "conditions": [
-      "新規登録＋条件達成で最大6,000円分の報酬獲得チャンス",
+      "新規登録＋条件達成で6,000円分の報酬獲得チャンス",
       "登録時はWi-FiをOFFにしてモバイル通信で招待URLを直接開く",
       "新規ユーザー限定",
       "日本に居住している方が対象",
@@ -201,9 +201,9 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://r10.to/hgZk3d",
     "officialSite": null,
-    "benefit": "13,000円分",
+    "benefit": "13,000円分（乗り換え）／12,000円分（乗り換え以外）",
     "conditions": [
-      "他社から乗り換え（MNP）なら13,000ポイント、乗り換え以外なら12,000ポイント",
+      "他社から乗り換え（MNP）なら13,000円分、乗り換え以外なら12,000円分",
       "初めてお申し込みされる方限定",
       "紹介リンクから楽天IDでログインし、翌々月末日までに申し込み、利用開始後に、申し込んだ回線で Rakuten Link アプリから10秒以上の発信通話",
       "ポイントは期間限定・6か月有効・3回分割で付与"
@@ -212,8 +212,8 @@ export const SERVICES: HubService[] = [
     "verified": "2026-11-28",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
-    "title": "楽天モバイルの紹介キャンペーン｜MNPなら13,000ポイント・新規なら12,000ポイント",
-    "description": "初めてお申し込みされる方限定の紹介キャンペーン。料金が安くて電波も良い！と評判のプランです。他社から乗り換え（MNP）なら13,000ポイント、乗り換え以外なら12,000ポイント。",
+    "title": "楽天モバイルの紹介キャンペーン｜乗り換えなら13,000円分・乗り換え以外なら12,000円分",
+    "description": "初めてお申し込みされる方限定の紹介キャンペーン。料金が安くて電波も良い！と評判のプランです。他社から乗り換え（MNP）なら13,000円分、乗り換え以外なら12,000円分。",
     "image": "/assets/svc-rakuten-mobile.webp",
     "icon": "楽",
     "color": "#bf0000"
@@ -227,19 +227,19 @@ export const SERVICES: HubService[] = [
     "officialSite": null,
     "benefit": "300円分",
     "conditions": [
-      "紹介コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300pt",
+      "紹介コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300円分",
       "コード入力と決済はどちらも新規登録から60日以内（期限は登録日時の59日23時間59分後）",
       "特典は、紹介された側の条件達成の翌日から起算して30日後に付与",
       "1,000円以上の決済は1回で行うこと（複数回の合算は対象外）",
       "対象の支払い方法は PayPay残高・PayPayポイント・PayPay残高カード・PayPayクレジット",
-      "紹介した側は最大10名・3,000ポイント／月まで"
+      "紹介した側は最大10名・3,000円分／月まで"
     ],
     "deadline": null,
     "verified": "2026-11-28",
     "category": "payment-bank",
     "categoryLabel": "決済・銀行",
-    "title": "PayPayの紹介コード 02-49XLFP8｜紹介者・被紹介者それぞれ300pt",
-    "description": "国内最大級のスマホ決済。コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300pt。どちらも新規登録から60日以内が条件です。",
+    "title": "PayPayの紹介コード 02-49XLFP8｜紹介者・被紹介者それぞれ300円分",
+    "description": "国内最大級のスマホ決済。コード入力と1,000円以上の決済で、紹介者・被紹介者それぞれ300円分。どちらも新規登録から60日以内が条件です。",
     "image": "/assets/logo-paypay.png",
     "icon": "P",
     "color": "#e8112d"
@@ -302,7 +302,7 @@ export const SERVICES: HubService[] = [
     "officialSite": null,
     "benefit": "500円分",
     "conditions": [
-      "新規登録後24時間以内に招待コードを入力すると、招待した人・された人の両方に500pt",
+      "新規登録後24時間以内に招待コードを入力すると、招待した人・された人の両方に500円分",
       "コード入力成功後にショップでコインを購入すると、友達招待限定コイン100コインがもらえる。紹介した側も、友達の初回購入で100コイン",
       "ポイントの有効期限は獲得日から30日間"
     ],
@@ -310,8 +310,8 @@ export const SERVICES: HubService[] = [
     "verified": "2026-11-24",
     "category": "others",
     "categoryLabel": "その他",
-    "title": "オリくじの招待コード AZ3pOY｜入力で500pt",
-    "description": "0円でも楽しめるオンラインオリパ。招待コード入力で500ptプレゼント。さらに友達がショップで何かを購入すると、追加で引けるチャンスもあります。",
+    "title": "オリくじの招待コード AZ3pOY｜入力で500円分",
+    "description": "0円でも楽しめるオンラインオリパ。招待コード入力で500円分プレゼント。さらに友達がショップで何かを購入すると、追加で引けるチャンスもあります。",
     "image": "/assets/logo-orikuji.png",
     "icon": "オ",
     "color": "#f76707"
@@ -352,7 +352,7 @@ export const SERVICES: HubService[] = [
     "officialSite": "https://www.sampo.cash/ja",
     "benefit": "4,000pt",
     "conditions": [
-      "招待コード入力で4,000pt（約36円分、110pt≒1円）",
+      "招待コード入力で4,000pt（110pt≒1円）",
       "1,000歩ごとに宝箱",
       "交換は33,000pt（300円分）からPayPay・楽天ポイント・Amazonギフト券など"
     ],
@@ -420,16 +420,16 @@ export const SERVICES: HubService[] = [
     "officialSite": "https://ecnavi.jp/",
     "benefit": "1,500pt",
     "conditions": [
-      "紹介経由で登録し、90日以内に本人認証をすると、紹介した人・された人の両方に1,500ポイント",
+      "紹介経由で登録し、90日以内に本人認証をすると、紹介した人・された人の両方に1,500pt",
       "ポイント加算は、友達は本人認証完了後すぐ、紹介者は翌月中旬",
-      "10pts＝1円"
+      "10pt＝1円"
     ],
     "deadline": null,
     "verified": "2026-11-29",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
-    "title": "ECナビの紹介コード 4o3cz｜本人認証で1,500ポイント",
-    "description": "紹介経由で登録し、90日以内に本人認証を完了すると紹介した人・された人の両方に1,500ポイント。10pts＝1円で、友達への加算は本人認証完了後すぐです。",
+    "title": "ECナビの紹介コード 4o3cz｜本人認証で1,500pt",
+    "description": "紹介経由で登録し、90日以内に本人認証を完了すると紹介した人・された人の両方に1,500pt。10pt＝1円で、友達への加算は本人認証完了後すぐです。",
     "image": "/assets/logo-ecnavi.png",
     "icon": "E",
     "color": "#f08c00"
@@ -441,10 +441,10 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://www.pointtown.com/registration?intrid=jYVXib8GpEBSJ",
     "officialSite": "https://www.pointtown.com/",
-    "benefit": "ミッション達成で2,000円分",
+    "benefit": "2,000円分",
     "conditions": [
-      "友達が登録から60日以内に電話番号認証＋300pt以上獲得すると、紹介者に300pt",
-      "友達が入会月の翌々月末までに承認済み対象案件で5,000pt以上獲得すると、紹介者500pt／友達2,000ptのミッション特典",
+      "友達が登録から60日以内に電話番号認証＋300円分以上獲得すると、紹介者に300円分",
+      "友達が入会月の翌々月末までに承認済み対象案件で5,000円分以上獲得すると、紹介者500円分／友達2,000円分のミッション特典",
       "レートは1pt＝1円",
       "紹介投稿には「#PR」等の広告表記が必須"
     ],
@@ -452,8 +452,8 @@ export const SERVICES: HubService[] = [
     "verified": "2026-11-29",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
-    "title": "ポイントタウンの紹介コード jYVXibYALfx2P｜ミッション達成で2,000円分",
-    "description": "入会月の翌々月末までに承認済み対象案件で5,000pt以上を獲得すると、友達に2,000ptのミッション特典。1pt＝1円で、紹介コードはアプリ用です。",
+    "title": "ポイントタウンの紹介コード jYVXibYALfx2P｜2,000円分",
+    "description": "入会月の翌々月末までに承認済み対象案件で5,000円分以上を獲得すると、友達に2,000円分のミッション特典。1pt＝1円で、紹介コードはアプリ用です。",
     "image": "/assets/logo-pointtown.png",
     "icon": "ポ",
     "color": "#e64980"
@@ -465,18 +465,18 @@ export const SERVICES: HubService[] = [
     "friendCode": null,
     "url": "https://www.gendama.jp/invite/?frid=7578477&ref=90000-url",
     "officialSite": "https://www.gendama.jp/",
-    "benefit": "入会で1,000円分＋ミッションクリアで5,000円分",
+    "benefit": "6,000円分（内訳：入会で1,000円分＋ミッションクリアで5,000円分）",
     "conditions": [
-      "入会で即時1,000pt",
-      "登録後30日以内のミッションクリアで5,000pt",
+      "入会で即時1,000円分",
+      "登録後30日以内のミッションクリアで5,000円分",
       "SNSアカウントで登録した場合は紹介コードを入力できない（メールアドレス登録が必要）"
     ],
     "deadline": null,
     "verified": "2026-11-29",
     "category": "point-sites",
     "categoryLabel": "ポイントサイト",
-    "title": "げん玉の紹介コード 4djvrxd2｜入会1,000円分＋ミッション5,000円分",
-    "description": "入会で即時1,000pt、登録後30日以内のミッションクリアで5,000pt。紹介コード入力にはメールアドレスでの登録が必要です。",
+    "title": "げん玉の紹介コード 4djvrxd2｜6,000円分（入会1,000円分＋ミッション5,000円分）",
+    "description": "入会で即時1,000円分、登録後30日以内のミッションクリアで5,000円分。紹介コード入力にはメールアドレスでの登録が必要です。",
     "image": "/assets/logo-gendama.png",
     "icon": "げ",
     "color": "#2f9e44"
