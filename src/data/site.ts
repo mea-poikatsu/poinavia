@@ -5,8 +5,8 @@ export const SITE = {
   operator: 'POINAVIA運営事務局',
   siteUrl: 'https://mea-poikatsu.github.io/poinavia',
   description:
-    'POINAVIA（ポイナビア）はポイ活の総合ポータル。Freecash・ワラウ・モッピー・ハピタス・ポイントタウン・げん玉・ECナビ・TikTok・TikTok Lite・ぶたまる・dipsファーム・オリくじ・ポケカツ・サンポ・楽天モバイル・PayPay・エアウォレット・メルカリの全18サービスの紹介コード・特典・条件・締切をまとめています。',
-  dateModified: '2026-12-07',
+    'POINAVIA（ポイナビア）はポイ活の総合ポータル。Freecash・ワラウ・モッピー・ハピタス・ポイントタウン・げん玉・ECナビ・TikTok・TikTok Lite・ぶたまる・dipsファーム・オリくじ・ポケカツ・サンポ・楽天モバイル・PayPay・エアウォレット・メルカリ・うさポ・トリマ・ンポポの全21サービスの紹介コード・特典・条件・締切をまとめています。',
+  dateModified: '2026-12-11',
   gaMeasurementId: 'G-8BB8V3DRW8',
   xAccount: 'https://x.com/Boukansaizin000',
   noteUrl: 'https://note.com/k_n702',
