@@ -15,7 +15,7 @@ interface Props { service: HubService }
 const { service: s } = Astro.props;
 const related = SERVICES.filter((x) => x.category === s.category && x.slug !== s.slug).slice(0, 6);
 const canonicalPath = `/service/${s.slug}/`;
-const codeLabel = s.slug === 'dips' ? 'インフルエンサーコード' : '紹介コード';
+const codeLabel = s.slug === 'dips' ? '公式インフルエンサーコード' : '紹介コード';
 const codeText = s.code ? `${codeLabel} ${s.code}${s.friendCode ? `＋友達招待コード ${s.friendCode}` : ''} と` : '';
 const deadlineText = s.deadline ?? 'キャンペーン期限の定めなし（条件ごとの期限は下記・変更や終了の可能性あり）';
 const [verifiedYear, verifiedMonth, verifiedDay] = s.verified.split('-').map(Number);
@@ -79,7 +79,7 @@ const steps = s.url
       <h2>紹介コード・登録先</h2>
       {s.code ? (
         <div class="code-row cp-code">
-          <span class="code-label">{s.slug === 'dips' ? 'インフルエンサーコード' : '紹介コード'}</span>
+          <span class="code-label">{s.slug === 'dips' ? '公式インフルエンサーコード' : '紹介コード'}</span>
           <code>{s.code}</code>
           <button class="copy-btn cp-cta cp-cta--sub" type="button" data-copy={s.code} data-service={s.slug}><span class="copy-label">コピー</span></button>
         </div>
