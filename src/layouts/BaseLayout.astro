@@ -14,7 +14,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const { title, description = SITE.description, canonicalPath = '/', ogImage = '/images/ogp-d1c-coinb-20261205.jpg', jsonLd, noindex = false } = Astro.props;
+const { title, description = SITE.description, canonicalPath = '/', ogImage = '/images/ogp-poinavia-20261212.jpg', jsonLd, noindex = false } = Astro.props;
 const canonical = SITE.siteUrl + canonicalPath;
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : SITE.siteUrl + ogImage;
 const organizationLd = {
